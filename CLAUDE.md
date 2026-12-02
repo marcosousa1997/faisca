@@ -10,6 +10,6 @@ App de microaprendizagem em português de Portugal (PT-PT, nunca PT-BR), tipo De
 
 ## Regras
 - Uma só fonte de código para as duas versões. O que usa IA (`.ai`, capacidade `sample`) só aparece no claude.ai; a versão instalada não tem IA ao vivo.
-- Não gastar API paga: a geração de conteúdo usa o Claude Code (`claude -p`) no plano do Marco.
+- Não gastar API paga: a geração de conteúdo usa o Claude Code (`claude -p`) no plano do Marco, ou o GitHub Copilot CLI (`generate.py --motor copilot`).
 - Sincronização: nunca marcar um estado vazio como mais recente que o da nuvem (já causou perda de dados).
 - Responder em português de Portugal, direto e prático.

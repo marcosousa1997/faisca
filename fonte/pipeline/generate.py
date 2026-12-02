@@ -2,9 +2,11 @@
 """Gera ideias para a Faísca a partir de catalog.json e verifica-as na web.
 
 Uso:
-  Requer o Claude Code instalado e com sessão iniciada no teu plano (comando: claude).
-  Não usa a API nem chave: gasta o limite de uso do teu plano.
-  python generate.py                # gera + verifica tudo o que falta
+  Requer o Claude Code (comando: claude) ou o GitHub Copilot CLI (comando: copilot), com sessão iniciada.
+  Não usa a API nem chave: gasta o limite de uso do teu plano (Claude) ou os pedidos premium do Copilot.
+  python generate.py                # gera + verifica tudo o que falta (usa o claude se existir, senão o copilot)
+  python generate.py --motor copilot             # força o GitHub Copilot CLI
+  python generate.py --motor copilot --modelo X  # escolhe o modelo do Copilot (por omissão, o predefinido)
   python generate.py --limit 5      # só as 5 primeiras entradas (teste)
   python generate.py --batch 10     # processa no máximo 10 entradas novas e pára
   python generate.py --no-verify    # só gera (as ideias ficam por verificar)
@@ -44,7 +46,9 @@ def load_cats(path):
 
 CATS = dict(DEFAULT_CATS)
 CLAUDE = shutil.which("claude") or shutil.which("claude.cmd")
-WORK = tempfile.mkdtemp(prefix="faisca-")  # pasta vazia: o Claude não vê os teus ficheiros
+COPILOT = shutil.which("copilot") or shutil.which("copilot.cmd")
+ENGINE = {"motor": "claude", "modelo": None}
+WORK = tempfile.mkdtemp(prefix="faisca-")  # pasta vazia: o assistente não vê os teus ficheiros
 
 
 class LimitReached(Exception):
@@ -52,6 +56,8 @@ class LimitReached(Exception):
 
 
 def ask(prompt, web=False, max_tokens=None):
+    if ENGINE["motor"] == "copilot":
+        return ask_copilot(prompt, web)
     if not CLAUDE:
         sys.exit("Claude Code não encontrado. Instala-o e corre `claude` uma vez para iniciar sessão.")
     cmd = [CLAUDE, "-p", "--model", MODEL, "--no-session-persistence", "--output-format", "text"]
@@ -61,6 +67,29 @@ def ask(prompt, web=False, max_tokens=None):
     if re.search(r"authentication|not logged in|please run /login|invalid api key", out, re.I) and not r.stdout.strip():
         sys.exit("O Claude Code não tem sessão iniciada. Corre `claude`, faz login com a tua conta e tenta de novo.")
     if r.returncode != 0 or re.search(r"usage limit|rate limit|limit reached|resets? at", out, re.I) and "{" not in r.stdout and "[" not in r.stdout:
+        raise LimitReached(out.strip()[:300])
+    return r.stdout
+
+
+def ask_copilot(prompt, web=False):
+    if not COPILOT:
+        sys.exit("GitHub Copilot CLI não encontrado. Instala-o (npm install -g @github/copilot) e corre `copilot` uma vez para iniciar sessão.")
+    # Sem shell nem escrita de ficheiros; a web só é permitida na verificação.
+    cmd = [COPILOT, "-s", "--no-color", "--no-custom-instructions", "--deny-tool", "shell", "--deny-tool", "write"]
+    cmd += ["--allow-all-urls"] if web else ["--deny-tool", "url"]
+    if ENGINE["modelo"]:
+        cmd += ["--model", ENGINE["modelo"]]
+    if COPILOT.lower().endswith((".cmd", ".bat")):
+        # No Windows, um .cmd estraga argumentos com quebras de linha, aspas ou |: o pedido vai num ficheiro.
+        (Path(WORK) / "pedido.txt").write_text(prompt, encoding="utf-8")
+        cmd += ["-p", "Le o ficheiro pedido.txt desta pasta e cumpre exatamente o que ele pede. Responde so com o resultado pedido, sem comentarios."]
+    else:
+        cmd += ["-p", prompt]
+    r = subprocess.run(cmd, stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8", cwd=WORK, timeout=900)
+    out = (r.stdout or "") + (r.stderr or "")
+    if re.search(r"not (authenticated|logged in)|please (log ?in|authenticate)|copilot login|/login|no (active )?copilot", out, re.I) and not r.stdout.strip():
+        sys.exit("O Copilot CLI não tem sessão iniciada. Corre `copilot`, faz /login com a tua conta GitHub e tenta de novo.")
+    if r.returncode != 0 or re.search(r"rate limit|quota|premium request|limit reached|exceeded", out, re.I) and "{" not in r.stdout and "[" not in r.stdout:
         raise LimitReached(out.strip()[:300])
     return r.stdout
 
@@ -105,7 +134,15 @@ def main():
     ap.add_argument("--no-verify", action="store_true")
     ap.add_argument("--cats", help="caminho para o categorias.json (por omissão, o que estiver ao lado do script)")
     ap.add_argument("--batch", type=int, help="máximo de entradas novas por corrida")
+    ap.add_argument("--motor", choices=("claude", "copilot"), help="assistente a usar (por omissão: claude se existir, senão copilot)")
+    ap.add_argument("--modelo", help="modelo a usar (Claude: por omissão sonnet; Copilot: por omissão o predefinido)")
     args = ap.parse_args()
+    ENGINE["motor"] = args.motor or ("claude" if CLAUDE or not COPILOT else "copilot")
+    ENGINE["modelo"] = args.modelo
+    if args.modelo and ENGINE["motor"] == "claude":
+        global MODEL
+        MODEL = args.modelo
+    print(f"A usar: {ENGINE['motor']}" + (f" · modelo {args.modelo}" if args.modelo else ""), flush=True)
     CATS.clear()
     CATS.update(load_cats(args.cats))
     cat = json.loads((HERE / "catalog.json").read_text(encoding="utf-8"))[: args.limit]

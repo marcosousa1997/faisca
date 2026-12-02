@@ -26,5 +26,8 @@ O `supabase.sql` já cria as duas tabelas necessárias (`faisca_state` e `faisca
 - **Mais simples:** Definições > Importar ideias > escolhe o `ideias.json`. Fica guardado na tua conta e sincroniza.
 - **Para todos os dispositivos de raiz:** corre `python atualizar_conteudo.py caminho/ideias.json` nesta pasta e faz push.
 
+## Gerar ideias no PC (Claude ou Copilot)
+Na pasta `fonte/pipeline/`: `python generate.py --limit 2` (usa o Claude Code se estiver instalado). Para usar o GitHub Copilot CLI: `python generate.py --motor copilot --limit 2` (opcional: `--modelo NOME`). Cada pedido gasta pedidos premium do Copilot. O resultado é o `ideias.json`.
+
 ## O que não existe aqui
 Saber mais, sugestões de categorias e geração de ideias precisam do Claude e só funcionam na versão dentro do claude.ai. O áudio usa a voz do telemóvel.

@@ -50,6 +50,7 @@ Alternativa mais simples: carregar o `conteudo.json` diretamente em Definições
 ## 6b. Implementado a 2026-12-02 (depois do plano acima)
 - Categorias novas têm chave legível (slug do nome, ex.: `saude-bem-estar`); as antigas `x…` mantêm-se.
 - Definições → "Levar conteúdo para a app instalável": descarregar/copiar `conteudo.json` (`{v,cats,ideas}`, ideias com `ver`,`d`,`r`) e `categorias.json` (`[{k,n,d}]`). "Importar ideias" aceita array (pipeline) ou o objeto do `conteudo.json` (cria também as categorias em falta).
+- `pipeline/generate.py --motor copilot [--modelo X]` usa o GitHub Copilot CLI (`copilot -p`, sem shell nem escrita; URLs só na verificação) em vez do Claude Code; por omissão usa o `claude` se existir, senão o `copilot`. Ainda não testado com o Copilot real.
 - `pipeline/generate.py` lê `categorias.json` ao lado do script (senão as 5 de origem) e falha com mensagem clara se o catálogo usar uma chave desconhecida.
 - `pipeline/publicar.py conteudo.json [ideias.json]` → login Supabase (email/palavra-passe) → upsert na tabela `faisca_content` (`user_id`, `content jsonb`; RLS por utilizador). Usa só a biblioteca padrão.
 - PWA: capacidade `content` no shim; ao abrir (após o login) e no botão "Sincronizar conteúdo" lê `faisca_content`, junta categorias (marcadas `remote`, não apagáveis) e ideias ao catálogo (sem as guardar no estado) e guarda cache em `localStorage "faisca-content"` para offline. `supabase.sql` cria as duas tabelas.

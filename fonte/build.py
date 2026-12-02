@@ -43,7 +43,9 @@ head = '''<meta name="theme-color" content="#d63a1b">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Faísca">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style>@media (display-mode:standalone){html{background:var(--card)}html,body{height:100%}body{position:fixed;inset:0;height:auto}html.iosapp body{bottom:auto;height:var(--app-h)}}</style>
+<style>@media (display-mode:standalone){html{background:var(--card)}html,body{height:100%}body{position:fixed;inset:0;height:auto}}
+html.iosapp{background:var(--card);height:var(--app-h)}html.iosapp body{position:fixed;top:0;left:0;right:0;bottom:auto;height:var(--app-h)}</style>
+<script>window.FAISCA_V="__PV__";addEventListener("DOMContentLoaded",function(){var w=document.querySelector("#settings .wrap");if(w){var p=document.createElement("p");p.className="note";p.textContent="Versão "+window.FAISCA_V;w.appendChild(p)}})</script>
 <script>/* iPhone instalado com black-translucent: 100%/inset:0 ficam curtos na altura da barra de estado, deixando uma faixa por baixo da navegação */
 (function(){var d=document.documentElement;if(!/iPhone|iPod/.test(navigator.userAgent)||!(navigator.standalone||matchMedia("(display-mode:standalone)").matches))return;
 function f(){var s=screen,l=matchMedia("(orientation:landscape)").matches;d.style.setProperty("--app-h",(l?Math.min(s.width,s.height):Math.max(s.width,s.height))+"px");d.classList.add("iosapp")}
@@ -63,5 +65,6 @@ shim = (H / "pwa-src" / "shim.js").read_text(encoding="utf-8")
 if not (ROOT / "config.js").exists():
     (ROOT / "config.js").write_text('window.FAISCA_CFG={\n  url:"COLA_AQUI_O_URL_DO_SUPABASE",\n  key:"COLA_AQUI_A_CHAVE_ANON"\n};\n', encoding="utf-8")
 v = hashlib.md5((html + json.dumps(content) + shim).encode()).hexdigest()[:8]
+(ROOT / "index.html").write_text(html.replace("__PV__", v), encoding="utf-8")
 (ROOT / "sw.js").write_text((H / "pwa-src" / "sw.js").read_text(encoding="utf-8").replace("__V__", v), encoding="utf-8")
 print(f"Pronto · {len(content)} ideias de conteúdo · versão {v}\nPublica com: git add -A && git commit -m \"...\" && git push")

@@ -43,7 +43,11 @@ head = '''<meta name="theme-color" content="#d63a1b">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Faísca">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style>@media (display-mode:standalone){html{background:var(--card)}html,body{height:100%}body{position:fixed;inset:0;height:auto}}</style>
+<style>@media (display-mode:standalone){html{background:var(--card)}html,body{height:100%}body{position:fixed;inset:0;height:auto}html.iosapp body{bottom:auto;height:var(--app-h)}}</style>
+<script>/* iPhone instalado com black-translucent: 100%/inset:0 ficam curtos na altura da barra de estado, deixando uma faixa por baixo da navegação */
+(function(){var d=document.documentElement;if(!/iPhone|iPod/.test(navigator.userAgent)||!(navigator.standalone||matchMedia("(display-mode:standalone)").matches))return;
+function f(){var s=screen,l=matchMedia("(orientation:landscape)").matches;d.style.setProperty("--app-h",(l?Math.min(s.width,s.height):Math.max(s.width,s.height))+"px");d.classList.add("iosapp")}
+f();addEventListener("resize",f);addEventListener("orientationchange",function(){setTimeout(f,300)})})();</script>
 <script src="config.js"></script>
 <script src="content.js"></script>
 <script src="shim.js"></script>

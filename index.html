@@ -12,7 +12,6 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Faísca">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<style>@media (display-mode:standalone){html,body{height:100vh;height:100dvh}}</style>
 <script src="config.js"></script>
 <script src="content.js"></script>
 <script src="shim.js"></script>
@@ -447,18 +446,13 @@ gear:'<circle cx="12" cy="12" r="3"/>',
 flame:'<path d="M12 2c1 4-4 6-4 11a4 4 0 0 0 8 0c0-1.200-.4-2.200-1-3 3 1.500 5 4.200 5 7a8 8 0 0 1-16 0c0-6 6-8 8-15z"/>'
 };
 const ico=(n,c="")=>`<svg class="i ${c}" viewBox="0 0 24 24" aria-hidden="true">${IC[n]}</svg>`;
-const fresh=()=>({saved:{},seen:{},known:{},deep:{},streak:{d:"",n:0},day:"",feed:[],t:0,off:{},cats:[],gen:[],del:[]});
+const fresh=()=>({saved:{},seen:{},known:{},deep:{},streak:{d:"",n:0},day:"",feed:[],t:0,off:{},cats:[],gen:[]});
 let S=fresh();
 try{const r=localStorage.getItem("faisca");if(r)S=Object.assign(fresh(),JSON.parse(r))}catch(e){}
 const local=()=>{try{localStorage.setItem("faisca",JSON.stringify(S))}catch(e){}};
 const DBX={ref:null,busy:false,dirty:false,tm:0};
 const save=()=>{S.t=Date.now();local();if(DBX.ref){clearTimeout(DBX.tm);DBX.tm=setTimeout(push,1200)}};
 async function push(){if(!DBX.ref)return;if(DBX.busy){DBX.dirty=true;return}DBX.busy=true;try{await DBX.ref.set({s:JSON.stringify(S)})}catch(e){if(e&&(e.code==="invalid_argument"||e.code==="revoked"||e.code==="not_granted"))DBX.ref=null}DBX.busy=false;if(DBX.dirty){DBX.dirty=false;push()}}
-function mergeAdd(d,s){
-  let ch=false;const del=new Set([...(d.del||[]),...(s.del||[])]);d.del=[...del];
-  ["cats","gen"].forEach(k=>{const have=new Set((d[k]||[]).map(x=>x.id));(s[k]||[]).forEach(x=>{if(x&&x.id&&!have.has(x.id)&&!del.has(x.id)&&!del.has(x.k)){d[k]=(d[k]||[]).concat([x]);ch=true}})});
-  return ch;
-}
 async function initDB(){
   try{
     const db=await window.claude?.use("db"),u=await window.claude?.use("user");if(!db||!u)return;
@@ -467,11 +461,7 @@ async function initDB(){
     const snap=await Promise.race([ref.get(),new Promise((_,r)=>setTimeout(()=>r(0),10000))]);
     DBX.ref=ref;
     const d=snap&&snap.exists?snap.data():null;
-    if(d&&typeof d.s==="string"){
-      const R=JSON.parse(d.s);
-      if((R.t||0)>(S.t||0)){const L=S;S=Object.assign(fresh(),R);const ch=mergeAdd(S,L);applyCustom();local();if(S.day!==day()){S.day=day();S.feed=build(PER,[]);save()}else if(ch)save();renderFeed();route()}
-      else if((S.t||0)>(R.t||0)){const ch=mergeAdd(S,R);if(ch){applyCustom();local();renderFeed();route()}push()}
-    }
+    if(d&&typeof d.s==="string"){const R=JSON.parse(d.s);if((R.t||0)>(S.t||0)){S=Object.assign(fresh(),R);applyCustom();local();if(S.day!==day()){S.day=day();S.feed=build(PER,[]);save()}renderFeed();route()}else if((S.t||0)>(R.t||0))push()}
     else if(S.t)push();
   }catch(e){}
 }
@@ -516,7 +506,7 @@ function applyRemote(ct){
 }
 try{applyRemote(JSON.parse(localStorage.getItem("faisca-content")))}catch(e){}
 applyCustom();
-if(S.day!==day()){S.day=day();S.feed=build(PER,[]);local()}
+if(S.day!==day()){S.day=day();S.feed=build(PER,[]);save()}
 const dueList=()=>Object.keys(S.saved).filter(id=>byId[id]&&S.saved[id].due<=day());
 const extras=c=>`${c.x?`<details class="ctx"><summary>Contexto</summary><p>${esc(c.x)}</p></details>`:""}<div data-deep="${c.id}"></div>`;
 const shownD={};
@@ -785,7 +775,7 @@ function addCat(n,pid,icon,d){
 }
 function delCat(k){
   const ids=C.filter(c=>c.k===k).map(c=>c.id);
-  S.del=(S.del||[]).concat([k]);S.cats=S.cats.filter(x=>x.id!==k);S.gen=S.gen.filter(g=>g.k!==k);
+  S.cats=S.cats.filter(x=>x.id!==k);S.gen=S.gen.filter(g=>g.k!==k);
   for(let i=C.length-1;i>=0;i--)if(C[i].k===k)C.splice(i,1);
   ids.forEach(id=>{delete byId[id];delete S.saved[id];delete S.seen[id];delete S.known[id];delete S.deep[id]});
   delete K[k];delete S.off[k];

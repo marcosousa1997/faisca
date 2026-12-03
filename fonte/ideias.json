@@ -13787,7 +13787,7 @@
   "k": "tempo-e-clima",
   "s": "Tempo e clima · clima de Portugal",
   "t": "As tempestades passaram a ter nomes",
-  "b": "Desde 2017, o IPMA dá nomes às tempestades fortes, em conjunto com os serviços meteorológicos de Espanha, França, Bélgica e Luxemburgo. Os nomes facilitam os avisos.",
+  "b": "Desde 2017, o IPMA dá nomes às tempestades fortes, em conjunto com os serviços meteorológicos de Espanha e França, a que se juntaram depois outros países. Os nomes facilitam os avisos.",
   "p": "Quando ouvires o nome de uma tempestade, consulta os avisos do IPMA.",
   "q": "Desde quando dá o IPMA nomes às tempestades?",
   "a": "Desde 2017.",
@@ -13970,7 +13970,7 @@
   "x": null,
   "d": [
    "Os tornados formam-se em nuvens de trovoada com ventos que rodam.",
-   "Em 2018, um tornado em Silves, no Algarve, causou estragos.",
+   "Em 2012, um tornado em Silves, no Algarve, causou grandes estragos.",
    "Os tornados sobre o mar chamam-se trombas de água."
   ],
   "r": [
@@ -14352,6 +14352,1106 @@
    "Tema: Katalin Karikó"
   ],
   "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b19-mt1",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · maratona",
+  "t": "A distância da maratona foi fixada por causa de uma família real",
+  "b": "Nos Jogos de Londres de 1908, a maratona foi desenhada para partir do Castelo de Windsor e acabar em frente ao camarote real, o que deu 42,195 km. Essa distância tornou-se oficial em 1921.",
+  "p": "Na próxima vez que ouvires falar em 42 km, lembra-te dos 195 metros extra.",
+  "q": "Porque tem a maratona 42,195 km?",
+  "a": "Por causa do percurso dos Jogos de Londres de 1908, que se tornou oficial.",
+  "x": null,
+  "d": [
+   "Antes de 1908, as maratonas olímpicas tinham distâncias à volta dos 40 km.",
+   "Os 195 metros finais terão servido para acabar em frente ao camarote real.",
+   "A Federação Internacional de Atletismo adotou a distância em 1921."
+  ],
+  "r": [
+   "Tema: Jogos de Londres de 1908",
+   "Tema: atletismo"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b19-mt2",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · maratona",
+  "t": "A lenda de Fidípides inspirou a maratona",
+  "b": "Diz a lenda que, em 490 a.C., o mensageiro Fidípides correu de Maratona a Atenas para anunciar a vitória sobre os persas e morreu ao chegar. O historiador Heródoto conta uma corrida diferente.",
+  "p": "Repara como uma lenda pode dar origem a um desporto real.",
+  "q": "Que lenda está na origem da maratona?",
+  "a": "A corrida de Fidípides de Maratona a Atenas para anunciar uma vitória.",
+  "x": null,
+  "d": [
+   "Segundo Heródoto, Fidípides correu de Atenas a Esparta, cerca de 240 km, para pedir ajuda.",
+   "A ultramaratona Spartathlon, na Grécia, recria essa corrida.",
+   "A maratona foi incluída nos primeiros Jogos Olímpicos modernos, em 1896."
+  ],
+  "r": [
+   "Livro: Histórias · Heródoto",
+   "Tema: Spartathlon"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b19-mt3",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · maratona",
+  "t": "Carlos Lopes ganhou a maratona olímpica aos 37 anos",
+  "b": "Em 1984, em Los Angeles, Carlos Lopes ganhou a primeira medalha de ouro olímpica de Portugal, na maratona, aos 37 anos. O seu recorde olímpico durou 24 anos.",
+  "p": "Lembra-te de que o auge no desporto nem sempre chega cedo.",
+  "q": "Que português ganhou a primeira medalha de ouro olímpica para Portugal?",
+  "a": "Carlos Lopes, na maratona de 1984.",
+  "x": null,
+  "d": [
+   "Dias antes de partir para Los Angeles, foi atropelado em Lisboa, sem ferimentos graves.",
+   "Em 1985 bateu o recorde mundial da maratona, em Roterdão.",
+   "Foi também campeão mundial de corta-mato três vezes."
+  ],
+  "r": [
+   "Tema: atletismo português",
+   "Tema: Jogos de Los Angeles 1984"
+  ],
+  "m": "target",
+  "ver": true
+ },
+ {
+  "id": "b19-mt4",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · maratona",
+  "t": "Rosa Mota foi a primeira campeã olímpica portuguesa",
+  "b": "Em 1988, em Seul, Rosa Mota ganhou a maratona olímpica, tornando-se a primeira mulher portuguesa campeã olímpica. A maratona feminina só tinha entrado nos Jogos em 1984.",
+  "p": "Pensa que as mulheres só podem correr a maratona olímpica desde 1984.",
+  "q": "Quem foi a primeira mulher portuguesa campeã olímpica?",
+  "a": "Rosa Mota, na maratona de 1988.",
+  "x": null,
+  "d": [
+   "Rosa Mota ganhou também o bronze em 1984 e foi campeã do mundo em 1987.",
+   "Durante muito tempo achava-se que as mulheres não aguentavam correr distâncias longas.",
+   "Em 1967, Kathrine Switzer correu a maratona de Boston inscrita só com as iniciais e um organizador tentou arrancar-lhe o dorsal."
+  ],
+  "r": [
+   "Tema: Kathrine Switzer",
+   "Tema: mulheres no desporto"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b19-jo1",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · Jogos Olímpicos",
+  "t": "Os Jogos antigos duraram mais de mil anos",
+  "b": "Os Jogos Olímpicos da Grécia antiga começaram, segundo a tradição, em 776 a.C., em Olímpia, e realizaram-se de quatro em quatro anos durante mais de um milénio. Durante os Jogos havia tréguas entre cidades.",
+  "p": "Repara que o período de quatro anos entre Jogos se chama olimpíada.",
+  "q": "Quando começaram, segundo a tradição, os Jogos Olímpicos antigos?",
+  "a": "Em 776 a.C.",
+  "x": null,
+  "d": [
+   "Os atletas competiam nus e só homens livres gregos podiam participar.",
+   "As mulheres casadas não podiam assistir, mas havia jogos femininos dedicados à deusa Hera.",
+   "Os Jogos terão acabado no fim do século IV, sob o imperador Teodósio."
+  ],
+  "r": [
+   "Tema: Olímpia",
+   "Tema: Grécia antiga"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b19-jo2",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · Jogos Olímpicos",
+  "t": "Coubertin fez renascer os Jogos em 1896",
+  "b": "O francês Pierre de Coubertin fundou o Comité Olímpico Internacional e organizou os primeiros Jogos modernos, em Atenas, em 1896. Participaram cerca de 240 atletas, todos homens.",
+  "p": "Compara com os mais de dez mil atletas dos Jogos atuais.",
+  "q": "Quem organizou os primeiros Jogos Olímpicos modernos?",
+  "a": "Pierre de Coubertin, em Atenas, em 1896.",
+  "x": null,
+  "d": [
+   "As mulheres participaram pela primeira vez em 1900, em Paris.",
+   "Os anéis olímpicos, desenhados por Coubertin, representam os continentes unidos.",
+   "Portugal participou pela primeira vez em 1912, em Estocolmo."
+  ],
+  "r": [
+   "Tema: Comité Olímpico Internacional",
+   "Tema: anéis olímpicos"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b19-jo3",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · Jogos Olímpicos",
+  "t": "Um maratonista morreu nos primeiros Jogos de Portugal",
+  "b": "Em 1912, em Estocolmo, o maratonista português Francisco Lázaro desmaiou durante a corrida, com o calor, e morreu no dia seguinte. Foi o primeiro atleta a morrer numa prova olímpica moderna.",
+  "p": "Lembra-te de beber água e proteger-te do calor em provas de longa duração.",
+  "q": "O que aconteceu a Francisco Lázaro em 1912?",
+  "a": "Desmaiou na maratona olímpica, com o calor, e morreu no dia seguinte.",
+  "x": null,
+  "d": [
+   "Lázaro tinha coberto o corpo com sebo para evitar queimaduras solares, o que terá impedido a transpiração.",
+   "Era o porta-bandeira de Portugal nesses Jogos.",
+   "A sua morte levou a mais atenção à hidratação e ao calor nas provas."
+  ],
+  "r": [
+   "Tema: golpe de calor",
+   "Tema: história olímpica portuguesa"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b19-jo4",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · Jogos Olímpicos",
+  "t": "Há vantagem em jogar em casa",
+  "b": "Equipas e atletas ganham mais em casa. Durante a pandemia, com jogos sem público, a vantagem diminuiu, o que sugere que o público influencia, sobretudo os árbitros.",
+  "p": "Repara nas decisões dos árbitros em jogos com estádio cheio.",
+  "q": "Que mostrou o período de jogos sem público durante a pandemia?",
+  "a": "Que a vantagem de jogar em casa diminuiu, sugerindo influência do público.",
+  "x": null,
+  "d": [
+   "Vários estudos encontraram menos faltas marcadas contra a equipa visitante sem público.",
+   "Os países anfitriões dos Jogos Olímpicos costumam ganhar mais medalhas.",
+   "Conhecer o campo e não viajar também contam."
+  ],
+  "r": [
+   "Tema: arbitragem",
+   "Livro: Scorecasting · Moskowitz e Wertheim"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b19-rc1",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · recordes",
+  "t": "A milha em menos de quatro minutos parecia impossível",
+  "b": "Em 1954, Roger Bannister correu uma milha em menos de quatro minutos, algo que muitos achavam impossível. Pouco depois, outros atletas conseguiram o mesmo.",
+  "p": "Pergunta-te que limites aceitas só porque ninguém à tua volta os ultrapassou.",
+  "q": "Quem correu pela primeira vez uma milha em menos de quatro minutos?",
+  "a": "Roger Bannister, em 1954.",
+  "x": null,
+  "d": [
+   "O recorde de Bannister durou só 46 dias, batido por John Landy.",
+   "Bannister era estudante de medicina e tornou-se neurologista.",
+   "A ideia de uma barreira psicológica é discutida: outros atletas já estavam perto."
+  ],
+  "r": [
+   "Tema: barreiras psicológicas",
+   "Tema: atletismo"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b19-rc2",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · recordes",
+  "t": "Usain Bolt correu a mais de 40 km/h",
+  "b": "Em 2009, Usain Bolt correu os 100 metros em 9,58 segundos, um recorde que ainda se mantém. No troço mais rápido, atingiu mais de 44 km/h.",
+  "p": "Pensa que poucos ciclistas amadores chegam a essa velocidade em plano.",
+  "q": "Qual é o recorde dos 100 metros de Usain Bolt?",
+  "a": "9,58 segundos.",
+  "x": null,
+  "d": [
+   "O recorde foi batido nos Mundiais de Berlim, em 2009.",
+   "Bolt era alto para um velocista, o que lhe dava passadas mais longas.",
+   "Os velocistas atingem a velocidade máxima a meio da corrida e abrandam ligeiramente no fim."
+  ],
+  "r": [
+   "Tema: velocidade",
+   "Tema: biomecânica"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b19-rc3",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · recordes",
+  "t": "Eliud Kipchoge correu uma maratona em menos de duas horas",
+  "b": "Em 2019, em Viena, Eliud Kipchoge correu a maratona em 1:59:40. Não conta como recorde oficial, porque teve lebres rotativas e um carro a marcar o ritmo.",
+  "p": "Repara como a preparação e as condições contam tanto como o atleta.",
+  "q": "Porque não é oficial a maratona de Kipchoge em menos de duas horas?",
+  "a": "Porque teve lebres rotativas e um carro a marcar o ritmo.",
+  "x": null,
+  "d": [
+   "O percurso foi escolhido por ser plano e protegido do vento.",
+   "Kipchoge disse que nenhum ser humano é limitado.",
+   "O recorde oficial já foi batido várias vezes depois, mas ainda acima das duas horas."
+  ],
+  "r": [
+   "Tema: maratona",
+   "Tema: Eliud Kipchoge"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b19-rc4",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · recordes",
+  "t": "Os supersapatos mudaram o atletismo",
+  "b": "Sapatilhas com placas de carbono e espumas novas tornaram os corredores mais eficientes. Desde 2017, muitos recordes de longa distância caíram, e as regras passaram a limitar a espessura das solas.",
+  "p": "Lembra-te de que a tecnologia também entra nas comparações entre épocas.",
+  "q": "Que inovação contribuiu para a queda de muitos recordes de longa distância desde 2017?",
+  "a": "As sapatilhas com placas de carbono e espumas novas.",
+  "x": null,
+  "d": [
+   "Estudos estimaram poupanças de energia de alguns por cento.",
+   "A World Athletics limitou a espessura máxima das solas em 2020.",
+   "O mesmo debate aconteceu com os fatos de banho de poliuretano na natação, proibidos em 2010."
+  ],
+  "r": [
+   "Tema: tecnologia no desporto",
+   "Tema: World Athletics"
+  ],
+  "m": "bounce",
+  "ver": true
+ },
+ {
+  "id": "b19-ct1",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · ciência do treino",
+  "t": "A «parede» da maratona é falta de glicogénio",
+  "b": "Muitos maratonistas sentem uma quebra brusca por volta do quilómetro 30. É quando as reservas de glicogénio nos músculos e no fígado se esgotam.",
+  "p": "Numa prova longa, come e bebe hidratos de carbono desde cedo, antes de sentires fome.",
+  "q": "O que causa a «parede» na maratona?",
+  "a": "O esgotamento das reservas de glicogénio.",
+  "x": null,
+  "d": [
+   "O corpo guarda glicogénio suficiente para cerca de duas horas de esforço intenso.",
+   "Depois, depende mais da gordura, que dá energia mais devagar.",
+   "Treinar com géis e bebidas habitua o estômago a comer durante o esforço."
+  ],
+  "r": [
+   "Tema: nutrição desportiva",
+   "Tema: metabolismo"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b19-ct2",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · ciência do treino",
+  "t": "As cãibras não se explicam só pela falta de sal",
+  "b": "Pensava-se que as cãibras eram causadas por desidratação e falta de sais. Estudos recentes sugerem que a fadiga muscular e o controlo nervoso pesam muito.",
+  "p": "Se tiveres cãibras, alonga suavemente o músculo afetado.",
+  "q": "Que fator, além da falta de sal, se pensa causar as cãibras no exercício?",
+  "a": "A fadiga muscular e alterações no controlo nervoso.",
+  "x": null,
+  "d": [
+   "Corredores com cãibras nem sempre têm valores de sais diferentes dos outros.",
+   "Alongar o músculo costuma aliviar a cãibra em segundos.",
+   "Treinar para a intensidade da prova reduz a fadiga e as cãibras."
+  ],
+  "r": [
+   "Tema: fisiologia do exercício",
+   "Tema: hidratação"
+  ],
+  "m": "bounce",
+  "ver": true
+ },
+ {
+  "id": "b19-ct3",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · ciência do treino",
+  "t": "Treinar em altitude aumenta os glóbulos vermelhos",
+  "b": "Com menos oxigénio no ar, o corpo produz mais glóbulos vermelhos para o transportar. Muitos atletas de resistência treinam em altitude ou dormem em tendas de baixo oxigénio.",
+  "p": "Se fores fazer exercício em montanha alta, vai devagar nos primeiros dias.",
+  "q": "Porque treinam muitos atletas em altitude?",
+  "a": "Porque o corpo produz mais glóbulos vermelhos com menos oxigénio no ar.",
+  "x": null,
+  "d": [
+   "O efeito depende de semanas de exposição.",
+   "Os atletas do Quénia e da Etiópia vivem e treinam em zonas altas.",
+   "A EPO sintética, usada como doping, tem um efeito semelhante e é proibida."
+  ],
+  "r": [
+   "Tema: doping",
+   "Tema: atletas do Quénia"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b19-ct4",
+  "k": "desporto-e-movimento",
+  "s": "Desporto · ciência do treino",
+  "t": "Dormir mais melhora o desempenho",
+  "b": "Num estudo de Stanford, jogadores de basquetebol que dormiram mais durante várias semanas ficaram mais rápidos e acertaram mais lançamentos.",
+  "p": "Antes de uma prova importante, protege as noites de sono da semana anterior.",
+  "q": "O que mostrou o estudo com jogadores de basquetebol que dormiram mais?",
+  "a": "Que ficaram mais rápidos e acertaram mais lançamentos.",
+  "x": null,
+  "d": [
+   "O estudo, de Cheri Mah, foi publicado em 2011.",
+   "Os jogadores tentaram dormir dez horas por noite durante várias semanas.",
+   "Os alongamentos estáticos antes do exercício não parecem prevenir lesões; o aquecimento dinâmico é mais recomendado."
+  ],
+  "r": [
+   "Livro: Porque Dormimos · Matthew Walker",
+   "Tema: recuperação"
+  ],
+  "m": "sleep",
+  "ver": true
+ },
+ {
+  "id": "b19-fi1",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · conceitos",
+  "t": "As falhas seguem uma curva em forma de banheira",
+  "b": "Muitos produtos falham mais no início, por defeitos de fabrico, depois têm um longo período de falhas raras e aleatórias, e no fim falham mais por desgaste. O gráfico parece uma banheira.",
+  "p": "Se um aparelho novo avaria logo, é provável que seja um defeito de fabrico, coberto pela garantia.",
+  "q": "Que forma tem a curva típica da taxa de falhas ao longo da vida de um produto?",
+  "a": "A forma de uma banheira.",
+  "x": null,
+  "d": [
+   "A fase inicial chama-se mortalidade infantil e a final desgaste.",
+   "Os fabricantes usam ensaios de rodagem para apanhar os defeitos iniciais antes da venda.",
+   "A eletrónica tende a ter um período plano longo; as peças mecânicas desgastam-se mais."
+  ],
+  "r": [
+   "Tema: engenharia de fiabilidade",
+   "Tema: garantias"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b19-fi2",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · conceitos",
+  "t": "Um MTBF de 100 mil horas não quer dizer 11 anos de vida",
+  "b": "O tempo médio entre falhas, ou MTBF, é uma medida estatística para um grande número de aparelhos no período de vida útil. Não diz quanto tempo dura cada aparelho.",
+  "p": "Desconfia de quem converte o MTBF diretamente em anos de vida.",
+  "q": "O MTBF indica quanto tempo dura cada aparelho?",
+  "a": "Não, é uma média estatística para muitos aparelhos durante a vida útil.",
+  "x": null,
+  "d": [
+   "Com 100 mil horas de MTBF, em 1000 aparelhos a funcionar, espera-se cerca de uma falha a cada 100 horas.",
+   "O MTBF não considera o desgaste no fim de vida.",
+   "A taxa de falhas anual dá uma ideia mais intuitiva."
+  ],
+  "r": [
+   "Tema: estatística de falhas",
+   "Tema: discos rígidos"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b19-fi3",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · conceitos",
+  "t": "O calor acelera o envelhecimento dos componentes",
+  "b": "Muitos mecanismos de falha aceleram com a temperatura, segundo a equação de Arrhenius. Como regra aproximada, cada dez graus a mais pode fazer envelhecer bem mais depressa alguns componentes, como os condensadores.",
+  "p": "Mantém os aparelhos eletrónicos ventilados e longe de fontes de calor.",
+  "q": "Que equação descreve como a temperatura acelera muitas reações de envelhecimento?",
+  "a": "A equação de Arrhenius.",
+  "x": null,
+  "d": [
+   "Os ensaios acelerados usam temperaturas altas para simular anos de uso em semanas.",
+   "A regra dos dez graus é uma aproximação e depende muito do mecanismo.",
+   "Svante Arrhenius, o mesmo químico, calculou também o efeito do CO₂ no clima."
+  ],
+  "r": [
+   "Tema: ensaios acelerados",
+   "Tema: Svante Arrhenius"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b19-fi4",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · conceitos",
+  "t": "Duas peças redundantes falham menos do que uma",
+  "b": "Se dois sistemas independentes fazem o mesmo trabalho, o conjunto só falha se ambos falharem. Os aviões têm vários sistemas hidráulicos e elétricos por isso.",
+  "p": "Guarda cópias de segurança dos teus ficheiros em dois sítios diferentes.",
+  "q": "Porque aumenta a redundância a fiabilidade?",
+  "a": "Porque o sistema só falha se todas as partes redundantes falharem.",
+  "x": null,
+  "d": [
+   "A redundância só funciona se as falhas forem independentes.",
+   "Uma causa comum, como um incêndio, pode destruir as duas cópias ao mesmo tempo.",
+   "A regra 3-2-1 das cópias de segurança recomenda três cópias, em dois meios, com uma fora de casa."
+  ],
+  "r": [
+   "Tema: cópias de segurança",
+   "Tema: aviação"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b19-ea1",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · ensaios ambientais",
+  "t": "O código IP diz quanta água e pó um aparelho aguenta",
+  "b": "No código IP, o primeiro algarismo indica a proteção contra sólidos, como pó, e o segundo contra água. Um telemóvel IP68 é estanque ao pó e aguenta imersão nas condições indicadas pelo fabricante.",
+  "p": "Antes de levar um aparelho para a praia ou piscina, confirma o código IP.",
+  "q": "O que indicam os dois algarismos do código IP?",
+  "a": "O primeiro, a proteção contra sólidos; o segundo, contra água.",
+  "x": null,
+  "d": [
+   "O código está definido na norma internacional IEC 60529.",
+   "IP67 significa imersão até um metro durante 30 minutos; IP68 depende do fabricante, mas é mais exigente.",
+   "Os ensaios são feitos com água doce; água salgada e química podem estragar as vedações."
+  ],
+  "r": [
+   "Tema: norma IEC 60529",
+   "Tema: vedações"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b19-ea2",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · ensaios ambientais",
+  "t": "Aquecer e arrefecer repetidamente parte as soldaduras",
+  "b": "Quando um aparelho aquece e arrefece, os materiais dilatam de forma diferente. Com o tempo, essas tensões repetidas causam fissuras nas soldaduras. Os ensaios de ciclos térmicos procuram este tipo de falha.",
+  "p": "Evita deixar aparelhos eletrónicos em carros ao sol.",
+  "q": "Que tipo de falha procuram os ensaios de ciclos térmicos?",
+  "a": "Fissuras por fadiga, por exemplo em soldaduras.",
+  "x": null,
+  "d": [
+   "O fenómeno é fadiga térmica, semelhante a dobrar um clip várias vezes até partir.",
+   "As soldaduras sem chumbo, obrigatórias na UE desde 2006, comportam-se de forma diferente das antigas.",
+   "Câmaras climáticas fazem centenas de ciclos entre temperaturas muito baixas e altas."
+  ],
+  "r": [
+   "Tema: fadiga térmica",
+   "Tema: diretiva RoHS"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b19-ea3",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · ensaios ambientais",
+  "t": "A humidade e a condensação corroem a eletrónica",
+  "b": "A humidade, sobretudo quando condensa, provoca corrosão e curtos-circuitos. Os ensaios de calor húmido mantêm os aparelhos dias ou semanas a temperatura e humidade altas.",
+  "p": "Se trouxeres um aparelho do frio para casa, espera antes de o ligar, para a condensação desaparecer.",
+  "q": "Que problema causa a condensação na eletrónica?",
+  "a": "Corrosão e curtos-circuitos.",
+  "x": null,
+  "d": [
+   "Revestimentos conformes, finas camadas de proteção, protegem as placas eletrónicas.",
+   "Câmaras de segurança no exterior enfrentam chuva, nevoeiro e variações de temperatura.",
+   "Pó combinado com humidade pode criar caminhos condutores entre pistas."
+  ],
+  "r": [
+   "Tema: revestimento conforme",
+   "Tema: corrosão"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b19-ea4",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · ensaios ambientais",
+  "t": "A vibração encontra os pontos fracos",
+  "b": "Os ensaios de vibração sacodem os produtos com frequências e intensidades controladas, para descobrir peças soltas e frequências de ressonância. Simulam transportes, motores ou o vento.",
+  "p": "Repara como uma peça solta num carro só faz barulho a certas velocidades: é ressonância.",
+  "q": "Para que servem os ensaios de vibração?",
+  "a": "Para encontrar peças soltas, ressonâncias e falhas por fadiga.",
+  "x": null,
+  "d": [
+   "Há ensaios com vibração sinusoidal, que varre frequências, e aleatória, mais próxima da realidade.",
+   "Uma peça a vibrar na frequência de ressonância pode partir muito mais depressa.",
+   "Os ensaios de choque simulam quedas e pancadas."
+  ],
+  "r": [
+   "Tema: ressonância",
+   "Tema: ensaios de choque"
+  ],
+  "m": "quake",
+  "ver": true
+ },
+ {
+  "id": "b19-me1",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · métodos",
+  "t": "Os ensaios HALT tentam partir o produto de propósito",
+  "b": "Nos ensaios acelerados de vida extrema, ou HALT, aumenta-se o calor, o frio e a vibração até o produto falhar. O objetivo é encontrar os pontos fracos e corrigi-los antes da produção.",
+  "p": "Aplica a ideia: testa um plano nas piores condições antes de confiar nele.",
+  "q": "Qual é o objetivo de um ensaio HALT?",
+  "a": "Levar o produto aos limites para encontrar os pontos fracos e corrigi-los.",
+  "x": null,
+  "d": [
+   "O HALT não estima a vida do produto; serve para descobrir falhas.",
+   "Combina temperaturas extremas, variações rápidas e vibração forte.",
+   "A versão para produção chama-se HASS e é menos agressiva."
+  ],
+  "r": [
+   "Tema: HASS",
+   "Tema: desenvolvimento de produto"
+  ],
+  "m": "bounce",
+  "ver": true
+ },
+ {
+  "id": "b19-me2",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · métodos",
+  "t": "A FMEA pergunta o que pode correr mal antes de acontecer",
+  "b": "A análise de modos de falha e efeitos, ou FMEA, lista as formas como cada parte pode falhar, os efeitos e a gravidade. Ajuda a decidir onde investir em prevenção.",
+  "p": "Faz uma mini FMEA de um projeto: lista três formas de falhar e o que fazer em cada uma.",
+  "q": "O que faz uma análise FMEA?",
+  "a": "Lista os modos de falha possíveis, os efeitos e a gravidade, para priorizar a prevenção.",
+  "x": null,
+  "d": [
+   "A técnica nasceu no exército americano nos anos 1940 e foi usada no programa espacial.",
+   "Cada falha recebe notas de gravidade, probabilidade e deteção.",
+   "É obrigatória em setores como o automóvel e o aeroespacial."
+  ],
+  "r": [
+   "Tema: análise de risco",
+   "Tema: indústria automóvel"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b19-me3",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · métodos",
+  "t": "A lei de Murphy nasceu num teste de travagem",
+  "b": "A frase «se algo pode correr mal, vai correr» é associada ao engenheiro Edward Murphy, em testes de desaceleração com foguetes da Força Aérea americana, em 1949. Um sensor tinha sido montado ao contrário.",
+  "p": "Usa a lei de Murphy para desenhar peças que só encaixem da forma certa.",
+  "q": "Onde terá nascido a lei de Murphy?",
+  "a": "Em testes de desaceleração da Força Aérea americana, em 1949.",
+  "x": null,
+  "d": [
+   "O espírito original era de engenharia: desenhar para que o erro seja impossível.",
+   "Os japoneses chamam poka-yoke a sistemas que evitam erros, como fichas que só entram de uma maneira.",
+   "A versão popular ganhou um tom humorístico de azar."
+  ],
+  "r": [
+   "Tema: poka-yoke",
+   "Tema: design à prova de erro"
+  ],
+  "m": "bug",
+  "ver": true
+ },
+ {
+  "id": "b19-me4",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · métodos",
+  "t": "Um cartel combinou lâmpadas que duravam menos",
+  "b": "Nos anos 1920, grandes fabricantes formaram o cartel Phoebus e acordaram limitar a vida das lâmpadas a mil horas, multando quem fizesse lâmpadas mais duradouras.",
+  "p": "Quando comprares lâmpadas, compara a vida útil indicada na embalagem.",
+  "q": "Que acordo fez o cartel Phoebus?",
+  "a": "Limitar a vida das lâmpadas a mil horas.",
+  "x": null,
+  "d": [
+   "O cartel foi criado em 1924 e durou até à Segunda Guerra Mundial.",
+   "Há lâmpadas antigas que funcionam há mais de cem anos, como uma num quartel de bombeiros na Califórnia.",
+   "Hoje, a UE tem regras sobre durabilidade e reparação de alguns produtos."
+  ],
+  "r": [
+   "Tema: obsolescência programada",
+   "Tema: direito à reparação"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b19-fc1",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · falhas célebres",
+  "t": "O Challenger explodiu por causa do frio",
+  "b": "Em 1986, o vaivém Challenger desintegrou-se pouco depois do lançamento. Os anéis de vedação dos propulsores perderam elasticidade com o frio, e engenheiros tinham avisado do risco.",
+  "p": "Se um técnico disser que algo não é seguro, ouve antes de decidir.",
+  "q": "Que componente falhou no desastre do Challenger?",
+  "a": "Os anéis de vedação dos propulsores, que endureceram com o frio.",
+  "x": null,
+  "d": [
+   "Na noite anterior, engenheiros da empresa que fazia os propulsores recomendaram adiar o lançamento.",
+   "O físico Richard Feynman demonstrou o problema mergulhando um anel em água gelada numa audição pública.",
+   "Morreram os sete tripulantes, incluindo a professora Christa McAuliffe."
+  ],
+  "r": [
+   "Livro: What Do You Care What Other People Think? · Richard Feynman",
+   "Tema: normalização do desvio"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b19-fc2",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · falhas célebres",
+  "t": "Um erro de software causou overdoses de radiação",
+  "b": "Nos anos 1980, a máquina de radioterapia Therac-25 deu doses enormes de radiação a vários doentes, alguns dos quais morreram. A causa foi um erro de software que aparecia com certas sequências de teclas.",
+  "p": "Lembra-te de que o software também precisa de proteções físicas e testes independentes.",
+  "q": "Que causou as overdoses da máquina Therac-25?",
+  "a": "Um erro de software ativado por certas sequências de teclas.",
+  "x": null,
+  "d": [
+   "Modelos anteriores tinham travões físicos de segurança, que foram retirados por se confiar no software.",
+   "As mensagens de erro eram vagas, e os operadores continuavam o tratamento.",
+   "O caso é estudado em cursos de engenharia de software e ética."
+  ],
+  "r": [
+   "Tema: segurança de software",
+   "Tema: ética na engenharia"
+  ],
+  "m": "bug",
+  "ver": true
+ },
+ {
+  "id": "b19-fc3",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · falhas célebres",
+  "t": "Um telemóvel foi retirado por baterias que se incendiavam",
+  "b": "Em 2016, a Samsung retirou o Galaxy Note 7 do mercado depois de várias baterias se incendiarem. Problemas de fabrico e de espaço dentro do telemóvel causavam curtos-circuitos.",
+  "p": "Se uma bateria inchar ou aquecer muito, deixa de a usar.",
+  "q": "Porque foi retirado o Galaxy Note 7?",
+  "a": "Porque as baterias se incendiavam por defeitos que causavam curtos-circuitos.",
+  "x": null,
+  "d": [
+   "A empresa fez uma primeira troca, mas os telemóveis de substituição também tiveram problemas.",
+   "Companhias aéreas proibiram o telemóvel a bordo.",
+   "Depois, a Samsung criou um processo de verificação de baterias em oito passos."
+  ],
+  "r": [
+   "Tema: segurança de baterias",
+   "Tema: recolhas de produtos"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b19-fc4",
+  "k": "fiabilidade-e-testes",
+  "s": "Fiabilidade · falhas célebres",
+  "t": "Dois acidentes ligaram-se a um sistema que dependia de um só sensor",
+  "b": "Em 2018 e 2019, dois Boeing 737 MAX caíram. Um sistema de controlo automático, o MCAS, baixava o nariz do avião com base num único sensor de ângulo, que deu leituras erradas.",
+  "p": "Lembra-te de que um sistema crítico não deve depender de uma única medição.",
+  "q": "Que problema de conceção esteve ligado aos acidentes do Boeing 737 MAX?",
+  "a": "Um sistema automático que dependia de um único sensor.",
+  "x": null,
+  "d": [
+   "Morreram 346 pessoas nos dois acidentes, na Indonésia e na Etiópia.",
+   "Os pilotos não tinham sido bem informados sobre o sistema.",
+   "Os aviões ficaram em terra no mundo inteiro durante cerca de 20 meses."
+  ],
+  "r": [
+   "Tema: redundância",
+   "Livro: Flying Blind · Peter Robison"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b20-rc1",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica clássica",
+  "t": "A credibilidade convence antes dos argumentos",
+  "b": "Aristóteles chamou ethos ao apelo baseado no carácter e na credibilidade de quem fala. Antes de ouvirmos os argumentos, avaliamos se confiamos na pessoa.",
+  "p": "Antes de uma apresentação, mostra porque tens conhecimento ou experiência no tema.",
+  "q": "O que é o ethos, segundo Aristóteles?",
+  "a": "O apelo à credibilidade e ao carácter de quem fala.",
+  "x": null,
+  "d": [
+   "Aristóteles descreveu os três apelos na obra Retórica, no século IV a.C.",
+   "O ethos constrói-se com competência, honestidade e boa vontade para com o público.",
+   "Admitir os limites do que se sabe pode aumentar a credibilidade."
+  ],
+  "r": [
+   "Livro: Retórica · Aristóteles",
+   "Livro: Thank You for Arguing · Jay Heinrichs"
+  ],
+  "m": "hat",
+  "ver": true
+ },
+ {
+  "id": "b20-rc2",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica clássica",
+  "t": "As emoções movem as pessoas a agir",
+  "b": "O pathos é o apelo às emoções do público. Aristóteles não o via como manipulação, mas como parte legítima da persuasão, desde que adequado ao assunto.",
+  "p": "Pergunta-te que emoção o teu argumento desperta e se é adequada.",
+  "q": "O que é o pathos?",
+  "a": "O apelo às emoções do público.",
+  "x": null,
+  "d": [
+   "Histórias concretas despertam mais emoção do que dados abstratos.",
+   "Usado em excesso ou de forma enganosa, o pathos torna-se manipulação.",
+   "As campanhas de saúde pública usam muitas vezes o medo, com resultados mistos."
+  ],
+  "r": [
+   "Livro: Retórica · Aristóteles",
+   "Tema: comunicação persuasiva"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b20-rc3",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica clássica",
+  "t": "Os argumentos precisam de lógica e de provas",
+  "b": "O logos é o apelo à razão: dados, exemplos e raciocínio. Aristóteles valorizava sobretudo o entimema, um raciocínio em que uma premissa fica subentendida.",
+  "p": "Ao defender uma ideia, apresenta pelo menos uma prova concreta.",
+  "q": "O que é o logos?",
+  "a": "O apelo à razão, através de dados e raciocínio.",
+  "x": null,
+  "d": [
+   "Exemplo de entimema: «É mortal, porque é humano» deixa implícito que todos os humanos são mortais.",
+   "As premissas implícitas podem esconder pressupostos discutíveis.",
+   "Os bons oradores combinam ethos, pathos e logos."
+  ],
+  "r": [
+   "Livro: Retórica · Aristóteles",
+   "Tema: silogismo"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b20-rc4",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica clássica",
+  "t": "Escolher o momento certo também é retórica",
+  "b": "Os gregos chamavam kairos ao momento oportuno. O mesmo argumento pode convencer num momento e falhar noutro.",
+  "p": "Antes de um pedido importante, escolhe um momento em que a pessoa esteja disponível e calma.",
+  "q": "O que é o kairos?",
+  "a": "O momento oportuno para dizer algo.",
+  "x": null,
+  "d": [
+   "Pedir um aumento depois de um bom resultado é um exemplo de kairos.",
+   "Na mitologia grega, Kairos era representado com um tufo de cabelo à frente, para ser agarrado quando passa.",
+   "Também inclui adaptar a mensagem ao contexto e ao público."
+  ],
+  "r": [
+   "Tema: comunicação estratégica",
+   "Livro: Thank You for Arguing · Jay Heinrichs"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b20-fa1",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · falácias",
+  "t": "O espantalho ataca uma versão distorcida",
+  "b": "Na falácia do espantalho, alguém deforma o argumento do outro para o tornar mais fácil de atacar. Responde-se a algo que ninguém disse.",
+  "p": "Antes de responder, resume a posição do outro e pergunta se é isso que ele defende.",
+  "q": "O que é a falácia do espantalho?",
+  "a": "Distorcer o argumento do outro para o atacar mais facilmente.",
+  "x": null,
+  "d": [
+   "Exemplo: «Queres menos carros no centro? Então queres proibir toda a gente de conduzir.»",
+   "É muito comum em debates políticos e nas redes sociais.",
+   "A resposta é pedir que se discuta o argumento real."
+  ],
+  "r": [
+   "Tema: debate",
+   "Livro: Uma Introdução ao Pensamento Crítico · vários"
+  ],
+  "m": "fence",
+  "ver": true
+ },
+ {
+  "id": "b20-fa2",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · falácias",
+  "t": "Atacar a pessoa não refuta o argumento",
+  "b": "Na falácia ad hominem, critica-se quem fala em vez do que diz. Um argumento pode ser certo mesmo vindo de alguém de quem não gostamos.",
+  "p": "Quando alguém atacar a pessoa, volta a perguntar: e o argumento em si?",
+  "q": "O que é a falácia ad hominem?",
+  "a": "Atacar a pessoa em vez do argumento.",
+  "x": null,
+  "d": [
+   "Nem toda a referência à pessoa é falácia: um conflito de interesses pode ser relevante para avaliar a credibilidade.",
+   "Uma variante é o «tu também»: rejeitar uma crítica porque quem a faz também erra.",
+   "A expressão latina significa «contra a pessoa»."
+  ],
+  "r": [
+   "Tema: tu quoque",
+   "Tema: conflito de interesses"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b20-fa3",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · falácias",
+  "t": "Raramente há só duas opções",
+  "b": "O falso dilema apresenta duas opções como se fossem as únicas, quando há outras. «Ou estás connosco ou contra nós» é o exemplo clássico.",
+  "p": "Quando te apresentarem só duas opções, procura uma terceira.",
+  "q": "O que é a falácia do falso dilema?",
+  "a": "Apresentar só duas opções quando existem outras.",
+  "x": null,
+  "d": [
+   "Também se chama falsa dicotomia.",
+   "É usada para forçar decisões rápidas.",
+   "Muitos problemas têm soluções intermédias ou combinações."
+  ],
+  "r": [
+   "Tema: pensamento crítico",
+   "Tema: tomada de decisão"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b20-fa4",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · falácias",
+  "t": "Um passo não leva necessariamente ao abismo",
+  "b": "A falácia do declive escorregadio afirma que um pequeno passo levará inevitavelmente a consequências extremas, sem mostrar porquê.",
+  "p": "Quando ouvires «isto vai levar a…», pede as provas de cada passo da cadeia.",
+  "q": "O que é a falácia do declive escorregadio?",
+  "a": "Afirmar que um pequeno passo levará inevitavelmente a consequências extremas, sem provas.",
+  "x": null,
+  "d": [
+   "Nem toda a preocupação com consequências é falaciosa: às vezes há boas razões para temer a escalada.",
+   "O problema está em não justificar cada passo da cadeia.",
+   "É muito usada em debates sobre mudanças sociais e leis."
+  ],
+  "r": [
+   "Tema: argumentos de consequências",
+   "Tema: debate público"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b20-fa5",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · falácias",
+  "t": "Ser famoso não torna alguém especialista",
+  "b": "O apelo à autoridade é falacioso quando a pessoa citada não é especialista no assunto, ou quando os especialistas discordam. Citar quem sabe é legítimo; citar quem é famoso, não.",
+  "p": "Antes de aceitar uma opinião, pergunta se a pessoa é especialista naquele tema.",
+  "q": "Quando é o apelo à autoridade uma falácia?",
+  "a": "Quando a autoridade não é especialista no tema ou não representa o consenso.",
+  "x": null,
+  "d": [
+   "Anúncios com atores vestidos de médico exploram este efeito.",
+   "O consenso de muitos especialistas vale mais do que a opinião de um só.",
+   "Um prémio numa área não dá autoridade noutra."
+  ],
+  "r": [
+   "Tema: círculo de competência",
+   "Tema: consenso científico"
+  ],
+  "m": "hat",
+  "ver": true
+ },
+ {
+  "id": "b20-fa6",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · falácias",
+  "t": "Depois não quer dizer por causa de",
+  "b": "A falácia post hoc assume que, se algo aconteceu depois de outra coisa, foi causado por ela. É a base de muitas superstições.",
+  "p": "Antes de concluir que A causou B, pergunta que outras causas poderiam explicar B.",
+  "q": "O que é a falácia post hoc?",
+  "a": "Assumir que algo foi causado por outra coisa só porque aconteceu depois.",
+  "x": null,
+  "d": [
+   "A expressão completa em latim é post hoc ergo propter hoc: depois disto, logo por causa disto.",
+   "Muitas pessoas melhoram de constipações depois de qualquer remédio, porque a doença passa sozinha.",
+   "Correlação também não prova causa: ambas podem depender de um terceiro fator."
+  ],
+  "r": [
+   "Tema: correlação e causalidade",
+   "Tema: efeito placebo"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b20-ab1",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · argumentar bem",
+  "t": "Interpreta o outro da forma mais razoável",
+  "b": "O princípio da caridade pede que se interprete o argumento do outro na sua versão mais forte e razoável antes de o criticar. Evita discutir com espantalhos.",
+  "p": "Antes de discordar, pergunta: «Estás a dizer que…?», com a versão mais sensata.",
+  "q": "O que pede o princípio da caridade?",
+  "a": "Interpretar o argumento do outro na sua versão mais forte e razoável.",
+  "x": null,
+  "d": [
+   "Melhora o debate e aumenta a hipótese de o outro te ouvir também.",
+   "Não significa concordar: significa criticar a melhor versão.",
+   "Os filósofos usam-no para interpretar textos antigos."
+  ],
+  "r": [
+   "Tema: steelmanning",
+   "Tema: filosofia analítica"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b20-ab2",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · argumentar bem",
+  "t": "Refutar uma mentira dá muito mais trabalho do que criá-la",
+  "b": "O programador italiano Alberto Brandolini formulou em 2013 a lei da assimetria da treta: a energia para refutar um disparate é muito maior do que a necessária para o produzir.",
+  "p": "Escolhe as batalhas: nem todo o disparate merece resposta longa.",
+  "q": "O que diz a lei de Brandolini?",
+  "a": "Que refutar um disparate exige muito mais energia do que produzi-lo.",
+  "x": null,
+  "d": [
+   "Por isso a desinformação se espalha com tanta facilidade.",
+   "Fontes fiáveis e pré-desmentidos ajudam a poupar esforço.",
+   "Uma ideia parecida já tinha sido expressa por outros, de formas diferentes."
+  ],
+  "r": [
+   "Tema: desinformação",
+   "Tema: verificação de factos"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b20-ab3",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · argumentar bem",
+  "t": "Quem afirma é que tem de provar",
+  "b": "O ónus da prova cabe a quem faz uma afirmação. O jornalista Christopher Hitchens resumiu: o que se afirma sem provas pode ser rejeitado sem provas.",
+  "p": "Quando alguém fizer uma afirmação forte, pede as provas antes de a discutir.",
+  "q": "A quem cabe o ónus da prova?",
+  "a": "A quem faz a afirmação.",
+  "x": null,
+  "d": [
+   "A frase é conhecida como navalha de Hitchens.",
+   "Afirmações extraordinárias exigem provas extraordinárias, como dizia Carl Sagan.",
+   "Não conseguir provar que algo é falso não o torna verdadeiro."
+  ],
+  "r": [
+   "Livro: O Mundo Assombrado pelos Demónios · Carl Sagan",
+   "Tema: ónus da prova"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b20-ab4",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · argumentar bem",
+  "t": "Antes de criticar, diz o que aprendeste com o outro",
+  "b": "O psicólogo Anatol Rapoport propôs regras para uma crítica construtiva: reformular a posição do outro tão bem que ele diga «gostava de a ter dito assim», assinalar os pontos de acordo e o que se aprendeu, e só depois criticar.",
+  "p": "Na próxima discordância, começa por dizer em que concordas.",
+  "q": "Qual é o primeiro passo das regras de Rapoport?",
+  "a": "Reformular a posição do outro de forma tão clara que ele a aceite.",
+  "x": null,
+  "d": [
+   "O filósofo Daniel Dennett divulgou estas regras no livro Intuition Pumps.",
+   "Seguir estas regras torna o outro mais recetivo à crítica.",
+   "Também obriga quem critica a perceber de facto o que critica."
+  ],
+  "r": [
+   "Livro: Intuition Pumps · Daniel Dennett",
+   "Tema: debate construtivo"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b20-rm1",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica no mundo real",
+  "t": "A repetição no início das frases marca um discurso",
+  "b": "A anáfora é repetir as mesmas palavras no início de várias frases. Martin Luther King usou-a em 1963, repetindo «I have a dream», eu tenho um sonho.",
+  "p": "Num discurso, repete uma frase-chave três ou quatro vezes para a fixar.",
+  "q": "Que figura de retórica usou Martin Luther King ao repetir «I have a dream»?",
+  "a": "A anáfora.",
+  "x": null,
+  "d": [
+   "O discurso foi feito em Washington, a 28 de agosto de 1963.",
+   "Parte da passagem mais famosa foi improvisada, depois de a cantora Mahalia Jackson lhe pedir que falasse do sonho.",
+   "A repetição cria ritmo e ajuda a memória."
+  ],
+  "r": [
+   "Tema: Martin Luther King",
+   "Tema: figuras de estilo"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b20-rm2",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica no mundo real",
+  "t": "Três é o número mágico da retórica",
+  "b": "Listas de três parecem completas e ficam na memória: «vim, vi, venci», atribuída a Júlio César. Os oradores usam muitas vezes a regra de três.",
+  "p": "Organiza a tua próxima mensagem em três pontos.",
+  "q": "Porque se usam tantas listas de três em discursos?",
+  "a": "Porque parecem completas e ficam bem na memória.",
+  "x": null,
+  "d": [
+   "«Liberdade, igualdade, fraternidade» é outro exemplo célebre.",
+   "Duas coisas parecem um contraste; quatro já são difíceis de lembrar.",
+   "A regra também aparece em histórias, piadas e títulos."
+  ],
+  "r": [
+   "Tema: tricolon",
+   "Livro: Made to Stick · Chip e Dan Heath"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b20-rm3",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica no mundo real",
+  "t": "Cícero ensinou a organizar um discurso",
+  "b": "O orador romano Cícero descreveu as partes de um discurso: introdução, narração dos factos, argumentos, refutação das objeções e conclusão. A estrutura ainda é útil hoje.",
+  "p": "Usa as cinco partes de Cícero para preparar uma apresentação importante.",
+  "q": "Que parte do discurso clássico responde às objeções do outro lado?",
+  "a": "A refutação.",
+  "x": null,
+  "d": [
+   "Cícero foi um dos maiores oradores e advogados de Roma, no século I a.C.",
+   "Os seus discursos contra Catilina ainda são estudados nas aulas de latim.",
+   "Responder às objeções antes de o público as levantar aumenta a credibilidade."
+  ],
+  "r": [
+   "Livro: Do Orador · Cícero",
+   "Tema: retórica romana"
+  ],
+  "m": "board",
+  "ver": true
+ },
+ {
+  "id": "b20-rm4",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica no mundo real",
+  "t": "Os factos sozinhos raramente mudam opiniões",
+  "b": "Quando um tema está ligado à identidade de alguém, apresentar só factos pode não chegar. Ouvir, encontrar pontos comuns e fazer perguntas costuma funcionar melhor.",
+  "p": "Numa conversa difícil, começa por perguntar porque a pessoa pensa assim.",
+  "q": "Porque é que os factos sozinhos raramente mudam opiniões fortes?",
+  "a": "Porque muitas opiniões estão ligadas à identidade e aos valores.",
+  "x": null,
+  "d": [
+   "Investigação sobre conversas com perguntas abertas mostrou mudanças de opinião duradouras em alguns temas.",
+   "A ideia de que corrigir alguém reforça sempre a crença errada não se confirmou em estudos maiores.",
+   "Mostrar respeito pela pessoa facilita a mudança de ideia."
+  ],
+  "r": [
+   "Livro: How Minds Change · David McRaney",
+   "Livro: Think Again · Adam Grant"
+  ],
+  "m": "hub",
   "ver": true
  }
 ]

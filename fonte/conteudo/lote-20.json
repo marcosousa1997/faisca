@@ -1,0 +1,398 @@
+[
+ {
+  "id": "b20-rc1",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica clássica",
+  "t": "A credibilidade convence antes dos argumentos",
+  "b": "Aristóteles chamou ethos ao apelo baseado no carácter e na credibilidade de quem fala. Antes de ouvirmos os argumentos, avaliamos se confiamos na pessoa.",
+  "p": "Antes de uma apresentação, mostra porque tens conhecimento ou experiência no tema.",
+  "q": "O que é o ethos, segundo Aristóteles?",
+  "a": "O apelo à credibilidade e ao carácter de quem fala.",
+  "x": null,
+  "d": [
+   "Aristóteles descreveu os três apelos na obra Retórica, no século IV a.C.",
+   "O ethos constrói-se com competência, honestidade e boa vontade para com o público.",
+   "Admitir os limites do que se sabe pode aumentar a credibilidade."
+  ],
+  "r": [
+   "Livro: Retórica · Aristóteles",
+   "Livro: Thank You for Arguing · Jay Heinrichs"
+  ],
+  "m": "hat",
+  "ver": true
+ },
+ {
+  "id": "b20-rc2",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica clássica",
+  "t": "As emoções movem as pessoas a agir",
+  "b": "O pathos é o apelo às emoções do público. Aristóteles não o via como manipulação, mas como parte legítima da persuasão, desde que adequado ao assunto.",
+  "p": "Pergunta-te que emoção o teu argumento desperta e se é adequada.",
+  "q": "O que é o pathos?",
+  "a": "O apelo às emoções do público.",
+  "x": null,
+  "d": [
+   "Histórias concretas despertam mais emoção do que dados abstratos.",
+   "Usado em excesso ou de forma enganosa, o pathos torna-se manipulação.",
+   "As campanhas de saúde pública usam muitas vezes o medo, com resultados mistos."
+  ],
+  "r": [
+   "Livro: Retórica · Aristóteles",
+   "Tema: comunicação persuasiva"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b20-rc3",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica clássica",
+  "t": "Os argumentos precisam de lógica e de provas",
+  "b": "O logos é o apelo à razão: dados, exemplos e raciocínio. Aristóteles valorizava sobretudo o entimema, um raciocínio em que uma premissa fica subentendida.",
+  "p": "Ao defender uma ideia, apresenta pelo menos uma prova concreta.",
+  "q": "O que é o logos?",
+  "a": "O apelo à razão, através de dados e raciocínio.",
+  "x": null,
+  "d": [
+   "Exemplo de entimema: «É mortal, porque é humano» deixa implícito que todos os humanos são mortais.",
+   "As premissas implícitas podem esconder pressupostos discutíveis.",
+   "Os bons oradores combinam ethos, pathos e logos."
+  ],
+  "r": [
+   "Livro: Retórica · Aristóteles",
+   "Tema: silogismo"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b20-rc4",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica clássica",
+  "t": "Escolher o momento certo também é retórica",
+  "b": "Os gregos chamavam kairos ao momento oportuno. O mesmo argumento pode convencer num momento e falhar noutro.",
+  "p": "Antes de um pedido importante, escolhe um momento em que a pessoa esteja disponível e calma.",
+  "q": "O que é o kairos?",
+  "a": "O momento oportuno para dizer algo.",
+  "x": null,
+  "d": [
+   "Pedir um aumento depois de um bom resultado é um exemplo de kairos.",
+   "Na mitologia grega, Kairos era representado com um tufo de cabelo à frente, para ser agarrado quando passa.",
+   "Também inclui adaptar a mensagem ao contexto e ao público."
+  ],
+  "r": [
+   "Tema: comunicação estratégica",
+   "Livro: Thank You for Arguing · Jay Heinrichs"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b20-fa1",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · falácias",
+  "t": "O espantalho ataca uma versão distorcida",
+  "b": "Na falácia do espantalho, alguém deforma o argumento do outro para o tornar mais fácil de atacar. Responde-se a algo que ninguém disse.",
+  "p": "Antes de responder, resume a posição do outro e pergunta se é isso que ele defende.",
+  "q": "O que é a falácia do espantalho?",
+  "a": "Distorcer o argumento do outro para o atacar mais facilmente.",
+  "x": null,
+  "d": [
+   "Exemplo: «Queres menos carros no centro? Então queres proibir toda a gente de conduzir.»",
+   "É muito comum em debates políticos e nas redes sociais.",
+   "A resposta é pedir que se discuta o argumento real."
+  ],
+  "r": [
+   "Tema: debate",
+   "Livro: Uma Introdução ao Pensamento Crítico · vários"
+  ],
+  "m": "fence",
+  "ver": true
+ },
+ {
+  "id": "b20-fa2",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · falácias",
+  "t": "Atacar a pessoa não refuta o argumento",
+  "b": "Na falácia ad hominem, critica-se quem fala em vez do que diz. Um argumento pode ser certo mesmo vindo de alguém de quem não gostamos.",
+  "p": "Quando alguém atacar a pessoa, volta a perguntar: e o argumento em si?",
+  "q": "O que é a falácia ad hominem?",
+  "a": "Atacar a pessoa em vez do argumento.",
+  "x": null,
+  "d": [
+   "Nem toda a referência à pessoa é falácia: um conflito de interesses pode ser relevante para avaliar a credibilidade.",
+   "Uma variante é o «tu também»: rejeitar uma crítica porque quem a faz também erra.",
+   "A expressão latina significa «contra a pessoa»."
+  ],
+  "r": [
+   "Tema: tu quoque",
+   "Tema: conflito de interesses"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b20-fa3",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · falácias",
+  "t": "Raramente há só duas opções",
+  "b": "O falso dilema apresenta duas opções como se fossem as únicas, quando há outras. «Ou estás connosco ou contra nós» é o exemplo clássico.",
+  "p": "Quando te apresentarem só duas opções, procura uma terceira.",
+  "q": "O que é a falácia do falso dilema?",
+  "a": "Apresentar só duas opções quando existem outras.",
+  "x": null,
+  "d": [
+   "Também se chama falsa dicotomia.",
+   "É usada para forçar decisões rápidas.",
+   "Muitos problemas têm soluções intermédias ou combinações."
+  ],
+  "r": [
+   "Tema: pensamento crítico",
+   "Tema: tomada de decisão"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b20-fa4",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · falácias",
+  "t": "Um passo não leva necessariamente ao abismo",
+  "b": "A falácia do declive escorregadio afirma que um pequeno passo levará inevitavelmente a consequências extremas, sem mostrar porquê.",
+  "p": "Quando ouvires «isto vai levar a…», pede as provas de cada passo da cadeia.",
+  "q": "O que é a falácia do declive escorregadio?",
+  "a": "Afirmar que um pequeno passo levará inevitavelmente a consequências extremas, sem provas.",
+  "x": null,
+  "d": [
+   "Nem toda a preocupação com consequências é falaciosa: às vezes há boas razões para temer a escalada.",
+   "O problema está em não justificar cada passo da cadeia.",
+   "É muito usada em debates sobre mudanças sociais e leis."
+  ],
+  "r": [
+   "Tema: argumentos de consequências",
+   "Tema: debate público"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b20-fa5",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · falácias",
+  "t": "Ser famoso não torna alguém especialista",
+  "b": "O apelo à autoridade é falacioso quando a pessoa citada não é especialista no assunto, ou quando os especialistas discordam. Citar quem sabe é legítimo; citar quem é famoso, não.",
+  "p": "Antes de aceitar uma opinião, pergunta se a pessoa é especialista naquele tema.",
+  "q": "Quando é o apelo à autoridade uma falácia?",
+  "a": "Quando a autoridade não é especialista no tema ou não representa o consenso.",
+  "x": null,
+  "d": [
+   "Anúncios com atores vestidos de médico exploram este efeito.",
+   "O consenso de muitos especialistas vale mais do que a opinião de um só.",
+   "Um prémio numa área não dá autoridade noutra."
+  ],
+  "r": [
+   "Tema: círculo de competência",
+   "Tema: consenso científico"
+  ],
+  "m": "hat",
+  "ver": true
+ },
+ {
+  "id": "b20-fa6",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · falácias",
+  "t": "Depois não quer dizer por causa de",
+  "b": "A falácia post hoc assume que, se algo aconteceu depois de outra coisa, foi causado por ela. É a base de muitas superstições.",
+  "p": "Antes de concluir que A causou B, pergunta que outras causas poderiam explicar B.",
+  "q": "O que é a falácia post hoc?",
+  "a": "Assumir que algo foi causado por outra coisa só porque aconteceu depois.",
+  "x": null,
+  "d": [
+   "A expressão completa em latim é post hoc ergo propter hoc: depois disto, logo por causa disto.",
+   "Muitas pessoas melhoram de constipações depois de qualquer remédio, porque a doença passa sozinha.",
+   "Correlação também não prova causa: ambas podem depender de um terceiro fator."
+  ],
+  "r": [
+   "Tema: correlação e causalidade",
+   "Tema: efeito placebo"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b20-ab1",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · argumentar bem",
+  "t": "Interpreta o outro da forma mais razoável",
+  "b": "O princípio da caridade pede que se interprete o argumento do outro na sua versão mais forte e razoável antes de o criticar. Evita discutir com espantalhos.",
+  "p": "Antes de discordar, pergunta: «Estás a dizer que…?», com a versão mais sensata.",
+  "q": "O que pede o princípio da caridade?",
+  "a": "Interpretar o argumento do outro na sua versão mais forte e razoável.",
+  "x": null,
+  "d": [
+   "Melhora o debate e aumenta a hipótese de o outro te ouvir também.",
+   "Não significa concordar: significa criticar a melhor versão.",
+   "Os filósofos usam-no para interpretar textos antigos."
+  ],
+  "r": [
+   "Tema: steelmanning",
+   "Tema: filosofia analítica"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b20-ab2",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · argumentar bem",
+  "t": "Refutar uma mentira dá muito mais trabalho do que criá-la",
+  "b": "O programador italiano Alberto Brandolini formulou em 2013 a lei da assimetria da treta: a energia para refutar um disparate é muito maior do que a necessária para o produzir.",
+  "p": "Escolhe as batalhas: nem todo o disparate merece resposta longa.",
+  "q": "O que diz a lei de Brandolini?",
+  "a": "Que refutar um disparate exige muito mais energia do que produzi-lo.",
+  "x": null,
+  "d": [
+   "Por isso a desinformação se espalha com tanta facilidade.",
+   "Fontes fiáveis e pré-desmentidos ajudam a poupar esforço.",
+   "Uma ideia parecida já tinha sido expressa por outros, de formas diferentes."
+  ],
+  "r": [
+   "Tema: desinformação",
+   "Tema: verificação de factos"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b20-ab3",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · argumentar bem",
+  "t": "Quem afirma é que tem de provar",
+  "b": "O ónus da prova cabe a quem faz uma afirmação. O jornalista Christopher Hitchens resumiu: o que se afirma sem provas pode ser rejeitado sem provas.",
+  "p": "Quando alguém fizer uma afirmação forte, pede as provas antes de a discutir.",
+  "q": "A quem cabe o ónus da prova?",
+  "a": "A quem faz a afirmação.",
+  "x": null,
+  "d": [
+   "A frase é conhecida como navalha de Hitchens.",
+   "Afirmações extraordinárias exigem provas extraordinárias, como dizia Carl Sagan.",
+   "Não conseguir provar que algo é falso não o torna verdadeiro."
+  ],
+  "r": [
+   "Livro: O Mundo Assombrado pelos Demónios · Carl Sagan",
+   "Tema: ónus da prova"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b20-ab4",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · argumentar bem",
+  "t": "Antes de criticar, diz o que aprendeste com o outro",
+  "b": "O psicólogo Anatol Rapoport propôs regras para uma crítica construtiva: reformular a posição do outro tão bem que ele diga «gostava de a ter dito assim», assinalar os pontos de acordo e o que se aprendeu, e só depois criticar.",
+  "p": "Na próxima discordância, começa por dizer em que concordas.",
+  "q": "Qual é o primeiro passo das regras de Rapoport?",
+  "a": "Reformular a posição do outro de forma tão clara que ele a aceite.",
+  "x": null,
+  "d": [
+   "O filósofo Daniel Dennett divulgou estas regras no livro Intuition Pumps.",
+   "Seguir estas regras torna o outro mais recetivo à crítica.",
+   "Também obriga quem critica a perceber de facto o que critica."
+  ],
+  "r": [
+   "Livro: Intuition Pumps · Daniel Dennett",
+   "Tema: debate construtivo"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b20-rm1",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica no mundo real",
+  "t": "A repetição no início das frases marca um discurso",
+  "b": "A anáfora é repetir as mesmas palavras no início de várias frases. Martin Luther King usou-a em 1963, repetindo «I have a dream», eu tenho um sonho.",
+  "p": "Num discurso, repete uma frase-chave três ou quatro vezes para a fixar.",
+  "q": "Que figura de retórica usou Martin Luther King ao repetir «I have a dream»?",
+  "a": "A anáfora.",
+  "x": null,
+  "d": [
+   "O discurso foi feito em Washington, a 28 de agosto de 1963.",
+   "Parte da passagem mais famosa foi improvisada, depois de a cantora Mahalia Jackson lhe pedir que falasse do sonho.",
+   "A repetição cria ritmo e ajuda a memória."
+  ],
+  "r": [
+   "Tema: Martin Luther King",
+   "Tema: figuras de estilo"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b20-rm2",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica no mundo real",
+  "t": "Três é o número mágico da retórica",
+  "b": "Listas de três parecem completas e ficam na memória: «vim, vi, venci», atribuída a Júlio César. Os oradores usam muitas vezes a regra de três.",
+  "p": "Organiza a tua próxima mensagem em três pontos.",
+  "q": "Porque se usam tantas listas de três em discursos?",
+  "a": "Porque parecem completas e ficam bem na memória.",
+  "x": null,
+  "d": [
+   "«Liberdade, igualdade, fraternidade» é outro exemplo célebre.",
+   "Duas coisas parecem um contraste; quatro já são difíceis de lembrar.",
+   "A regra também aparece em histórias, piadas e títulos."
+  ],
+  "r": [
+   "Tema: tricolon",
+   "Livro: Made to Stick · Chip e Dan Heath"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b20-rm3",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica no mundo real",
+  "t": "Cícero ensinou a organizar um discurso",
+  "b": "O orador romano Cícero descreveu as partes de um discurso: introdução, narração dos factos, argumentos, refutação das objeções e conclusão. A estrutura ainda é útil hoje.",
+  "p": "Usa as cinco partes de Cícero para preparar uma apresentação importante.",
+  "q": "Que parte do discurso clássico responde às objeções do outro lado?",
+  "a": "A refutação.",
+  "x": null,
+  "d": [
+   "Cícero foi um dos maiores oradores e advogados de Roma, no século I a.C.",
+   "Os seus discursos contra Catilina ainda são estudados nas aulas de latim.",
+   "Responder às objeções antes de o público as levantar aumenta a credibilidade."
+  ],
+  "r": [
+   "Livro: Do Orador · Cícero",
+   "Tema: retórica romana"
+  ],
+  "m": "board",
+  "ver": true
+ },
+ {
+  "id": "b20-rm4",
+  "k": "argumentacao-e-retorica",
+  "s": "Argumentação · retórica no mundo real",
+  "t": "Os factos sozinhos raramente mudam opiniões",
+  "b": "Quando um tema está ligado à identidade de alguém, apresentar só factos pode não chegar. Ouvir, encontrar pontos comuns e fazer perguntas costuma funcionar melhor.",
+  "p": "Numa conversa difícil, começa por perguntar porque a pessoa pensa assim.",
+  "q": "Porque é que os factos sozinhos raramente mudam opiniões fortes?",
+  "a": "Porque muitas opiniões estão ligadas à identidade e aos valores.",
+  "x": null,
+  "d": [
+   "Investigação sobre conversas com perguntas abertas mostrou mudanças de opinião duradouras em alguns temas.",
+   "A ideia de que corrigir alguém reforça sempre a crença errada não se confirmou em estudos maiores.",
+   "Mostrar respeito pela pessoa facilita a mudança de ideia."
+  ],
+  "r": [
+   "Livro: How Minds Change · David McRaney",
+   "Livro: Think Again · Adam Grant"
+  ],
+  "m": "hub",
+  "ver": true
+ }
+]

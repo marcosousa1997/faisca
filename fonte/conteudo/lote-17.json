@@ -1,0 +1,706 @@
+[
+ {
+  "id": "b17-fb1",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · feedback",
+  "t": "Bom feedback descreve a situação, o comportamento e o impacto",
+  "b": "O modelo SBI, do Center for Creative Leadership, organiza o feedback em três partes: a situação, o comportamento concreto e o impacto que teve. Evita julgamentos vagos sobre a pessoa.",
+  "p": "No próximo feedback, diz quando aconteceu, o que a pessoa fez e que efeito teve.",
+  "q": "Quais são as três partes do modelo SBI de feedback?",
+  "a": "Situação, comportamento e impacto.",
+  "x": null,
+  "d": [
+   "Exemplo: «Na reunião de ontem, interrompeste a Ana três vezes, e ela deixou de partilhar ideias.»",
+   "Falar do comportamento, e não do carácter, torna o feedback mais fácil de aceitar.",
+   "Funciona tanto para elogios como para críticas."
+  ],
+  "r": [
+   "Livro: Radical Candor · Kim Scott",
+   "Tema: Center for Creative Leadership"
+  ],
+  "m": "mail",
+  "ver": true
+ },
+ {
+  "id": "b17-fb2",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · feedback",
+  "t": "A sanduíche de elogios pode esconder a mensagem",
+  "b": "Pôr uma crítica entre dois elogios parece suavizar, mas muitas vezes a pessoa só ouve os elogios, ou deixa de confiar neles. Feedback claro e respeitoso costuma funcionar melhor.",
+  "p": "Separa os elogios das críticas e diz cada um com clareza.",
+  "q": "Que problema tem a técnica da sanduíche de elogios?",
+  "a": "A crítica pode passar despercebida e os elogios perdem credibilidade.",
+  "x": null,
+  "d": [
+   "Kim Scott propõe a franqueza radical: importar-se com a pessoa e desafiá-la diretamente.",
+   "Elogios sinceros e específicos têm valor próprio, não só como embrulho.",
+   "O tom e a relação de confiança contam mais do que a fórmula."
+  ],
+  "r": [
+   "Livro: Radical Candor · Kim Scott",
+   "Tema: comunicação direta"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b17-fb3",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · feedback",
+  "t": "Pedir feedback funciona melhor do que esperar por ele",
+  "b": "Quem pede feedback de forma específica recebe respostas mais úteis. Perguntar «o que posso fazer melhor na próxima apresentação?» funciona melhor do que «gostaste?».",
+  "p": "Pede a um colega uma coisa concreta que poderias melhorar.",
+  "q": "Como se obtém feedback mais útil?",
+  "a": "Pedindo-o de forma específica, sobre algo concreto.",
+  "x": null,
+  "d": [
+   "Pedir conselhos, em vez de avaliações, tende a dar respostas mais construtivas.",
+   "Agradecer o feedback, mesmo quando custa ouvir, incentiva os outros a continuar a dá-lo.",
+   "No livro Thanks for the Feedback, os autores explicam porque é difícil receber críticas."
+  ],
+  "r": [
+   "Livro: Thanks for the Feedback · Stone e Heen",
+   "Tema: crescimento profissional"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b17-fb4",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · feedback",
+  "t": "Feedback dado tarde perde força",
+  "b": "O feedback é mais útil quando está próximo do acontecimento, enquanto todos se lembram bem. Guardar tudo para a avaliação anual reduz o seu valor.",
+  "p": "Dá um feedback pequeno esta semana, em vez de o guardares para mais tarde.",
+  "q": "Porque é importante dar feedback perto do acontecimento?",
+  "a": "Porque a memória está fresca e a pessoa pode ajustar logo.",
+  "x": null,
+  "d": [
+   "Muitas empresas trocaram as avaliações anuais por conversas regulares.",
+   "Críticas devem ser dadas em privado; elogios podem ser públicos.",
+   "Feedback frequente e pequeno parece menos ameaçador do que raro e grande."
+  ],
+  "r": [
+   "Tema: avaliações de desempenho",
+   "Tema: reuniões individuais"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b17-re1",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · reuniões",
+  "t": "A Amazon começa reuniões com um texto em silêncio",
+  "b": "Em muitas reuniões da Amazon, em vez de apresentações de diapositivos, os participantes leem em silêncio um memorando de várias páginas no início. Só depois se discute.",
+  "p": "Envia um documento curto antes da reunião, ou começa com cinco minutos de leitura.",
+  "q": "Como começam muitas reuniões na Amazon?",
+  "a": "Com a leitura silenciosa de um memorando.",
+  "x": null,
+  "d": [
+   "Jeff Bezos defendia que escrever em texto corrido obriga a pensar melhor do que diapositivos.",
+   "Ler em conjunto garante que todos chegam à discussão com a mesma informação.",
+   "O memorando costuma ter até seis páginas."
+  ],
+  "r": [
+   "Livro: Working Backwards · Bryar e Carr",
+   "Tema: escrita no trabalho"
+  ],
+  "m": "board",
+  "ver": true
+ },
+ {
+  "id": "b17-re2",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · reuniões",
+  "t": "Uma equipa não deve ser maior do que duas pizzas",
+  "b": "Jeff Bezos defendia equipas pequenas o suficiente para serem alimentadas com duas pizzas. Equipas grandes comunicam pior e decidem mais devagar.",
+  "p": "Limita as reuniões às pessoas que precisam mesmo de estar.",
+  "q": "O que é a regra das duas pizzas?",
+  "a": "Uma equipa deve ser pequena o suficiente para ser alimentada com duas pizzas.",
+  "x": null,
+  "d": [
+   "O número de ligações entre pessoas cresce muito depressa com o tamanho do grupo.",
+   "Com 10 pessoas há 45 pares possíveis de conversa.",
+   "Em reuniões grandes, muitas pessoas deixam de participar."
+  ],
+  "r": [
+   "Tema: tamanho das equipas",
+   "Tema: lei de Brooks"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b17-re3",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · reuniões",
+  "t": "Uma reunião sem decisão é uma conversa cara",
+  "b": "Uma boa reunião tem objetivo claro, agenda e termina com decisões, responsáveis e prazos. Sem isso, o tempo de todos soma-se e perde-se.",
+  "p": "No fim da próxima reunião, resume em voz alta o que ficou decidido e quem faz o quê.",
+  "q": "Com que deve terminar uma boa reunião?",
+  "a": "Com decisões, responsáveis e prazos claros.",
+  "x": null,
+  "d": [
+   "Multiplicar a duração pelo número de pessoas mostra o custo real de uma reunião.",
+   "Algumas empresas proíbem reuniões sem agenda.",
+   "Muitas reuniões de informação podiam ser um email."
+  ],
+  "r": [
+   "Livro: Death by Meeting · Patrick Lencioni",
+   "Tema: gestão do tempo"
+  ],
+  "m": "target",
+  "ver": true
+ },
+ {
+  "id": "b17-re4",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · reuniões",
+  "t": "Quem fala primeiro influencia o resto",
+  "b": "Numa reunião, a primeira opinião, sobretudo do chefe, tende a puxar as outras. Pedir ideias antes, por escrito, ou fazer o chefe falar no fim reduz esse efeito.",
+  "p": "Se lideras uma reunião, guarda a tua opinião para o fim.",
+  "q": "Porque deve o líder falar no fim de uma discussão?",
+  "a": "Para não influenciar as opiniões dos outros.",
+  "x": null,
+  "d": [
+   "É uma forma de ancoragem e de conformidade social.",
+   "Técnicas como o brainwriting pedem ideias por escrito antes da discussão.",
+   "Kahneman recomendava recolher avaliações independentes antes de as discutir em grupo."
+  ],
+  "r": [
+   "Livro: Noise · Kahneman, Sibony e Sunstein",
+   "Tema: brainwriting"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b17-ar1",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · apresentações",
+  "t": "A regra 10-20-30 simplifica apresentações",
+  "b": "Guy Kawasaki propôs a regra 10-20-30 para apresentações de negócio: 10 diapositivos, 20 minutos e letra com pelo menos 30 pontos.",
+  "p": "Na próxima apresentação, corta para metade os diapositivos e aumenta a letra.",
+  "q": "O que diz a regra 10-20-30 de Guy Kawasaki?",
+  "a": "10 diapositivos, 20 minutos e letra de pelo menos 30 pontos.",
+  "x": null,
+  "d": [
+   "Letra grande obriga a escrever menos e a falar mais.",
+   "Kawasaki pensou na regra para apresentações a investidores.",
+   "Diapositivos cheios de texto fazem o público ler em vez de ouvir."
+  ],
+  "r": [
+   "Livro: Slide:ology · Nancy Duarte",
+   "Tema: apresentações a investidores"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b17-ar2",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · apresentações",
+  "t": "O famoso 7-38-55 da comunicação é mal interpretado",
+  "b": "Diz-se muitas vezes que só 7% da comunicação vem das palavras, 38% do tom e 55% da linguagem corporal. Os estudos de Albert Mehrabian eram sobre palavras soltas ligadas a emoções, e ele próprio alerta contra generalizar.",
+  "p": "Prepara bem o conteúdo: as palavras contam muito mais do que 7%.",
+  "q": "O que mediam os estudos de Mehrabian que deram origem ao 7-38-55?",
+  "a": "Como as pessoas interpretam emoções com palavras soltas, tom e expressão em contradição.",
+  "x": null,
+  "d": [
+   "Os estudos são dos anos 1960.",
+   "Mehrabian diz que a regra só se aplica quando as palavras e o tom se contradizem.",
+   "O tom e a postura importam, mas não substituem o conteúdo."
+  ],
+  "r": [
+   "Tema: comunicação não verbal",
+   "Tema: Albert Mehrabian"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b17-ar3",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · apresentações",
+  "t": "As histórias lembram-se melhor do que os números",
+  "b": "Num exercício da Universidade de Stanford, depois de apresentações curtas, os alunos lembravam-se muito mais das histórias do que das estatísticas. As histórias dão contexto e emoção aos dados.",
+  "p": "Junta a cada número importante uma história ou um exemplo concreto.",
+  "q": "Porque se recordam melhor as histórias do que as estatísticas?",
+  "a": "Porque dão contexto e emoção, facilitando a memória.",
+  "x": null,
+  "d": [
+   "O exercício é descrito por Chip e Dan Heath no livro Made to Stick.",
+   "Uma história com uma pessoa concreta comove mais do que números sobre milhares.",
+   "Os dados continuam a ser essenciais; a história ajuda a que fiquem."
+  ],
+  "r": [
+   "Livro: Made to Stick · Chip e Dan Heath",
+   "Tema: storytelling"
+  ],
+  "m": "book",
+  "ver": true
+ },
+ {
+  "id": "b17-ar4",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · apresentações",
+  "t": "O medo de falar em público passa com prática",
+  "b": "O medo de falar em público é muito comum. Ensaiar em voz alta, sobretudo o início, e expor-se aos poucos a públicos maiores reduz a ansiedade.",
+  "p": "Ensaia em voz alta os dois primeiros minutos até os saberes de cor.",
+  "q": "O que ajuda a reduzir o medo de falar em público?",
+  "a": "Ensaiar em voz alta e expor-se gradualmente a públicos maiores.",
+  "x": null,
+  "d": [
+   "Interpretar o nervosismo como entusiasmo, em vez de tentar acalmar-se, melhorou o desempenho em estudos de Alison Wood Brooks.",
+   "O público nota muito menos o nervosismo do que o orador pensa.",
+   "Grupos como o Toastmasters permitem praticar num ambiente seguro."
+  ],
+  "r": [
+   "Tema: ilusão de transparência",
+   "Livro: Talk Like TED · Carmine Gallo"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b17-li1",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · liderança",
+  "t": "As melhores equipas sentem que podem errar",
+  "b": "O projeto Aristóteles, da Google, estudou centenas de equipas e concluiu que o fator mais importante era a segurança psicológica: sentir que se pode arriscar e falar sem ser humilhado.",
+  "p": "Quando alguém admitir um erro, agradece em vez de criticar.",
+  "q": "Que fator a Google identificou como mais importante nas equipas eficazes?",
+  "a": "A segurança psicológica.",
+  "x": null,
+  "d": [
+   "O conceito foi desenvolvido pela investigadora Amy Edmondson, de Harvard.",
+   "Em hospitais, Edmondson viu que as melhores equipas reportavam mais erros, porque não tinham medo de o fazer.",
+   "Segurança psicológica não é falta de exigência: combina-se com padrões elevados."
+  ],
+  "r": [
+   "Livro: The Fearless Organization · Amy Edmondson",
+   "Tema: projeto Aristóteles"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b17-li2",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · liderança",
+  "t": "As pessoas sobem até ao nível da sua incompetência",
+  "b": "O princípio de Peter, de 1969, diz que numa hierarquia as pessoas são promovidas enquanto fazem bem o trabalho, até chegarem a um cargo para o qual já não são competentes.",
+  "p": "Antes de uma promoção, pergunta que competências o novo cargo exige.",
+  "q": "O que diz o princípio de Peter?",
+  "a": "Que as pessoas tendem a ser promovidas até ao nível da sua incompetência.",
+  "x": null,
+  "d": [
+   "Laurence Peter escreveu-o com humor, mas um estudo de 2018 encontrou evidência em vendedores promovidos a gestores.",
+   "Um bom técnico não é necessariamente um bom gestor.",
+   "Algumas empresas criam carreiras técnicas paralelas para evitar este problema."
+  ],
+  "r": [
+   "Livro: The Peter Principle · Laurence Peter",
+   "Tema: carreiras técnicas"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b17-li3",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · liderança",
+  "t": "Delegar é dar o resultado, não só a tarefa",
+  "b": "Delegar bem é explicar o resultado esperado e o porquê, e dar liberdade sobre como o atingir. Delegar só passos impede a pessoa de pensar e crescer.",
+  "p": "Na próxima tarefa que delegares, explica o objetivo e deixa a pessoa escolher o caminho.",
+  "q": "Como se delega bem?",
+  "a": "Explicando o resultado e o porquê, e dando liberdade sobre o como.",
+  "x": null,
+  "d": [
+   "Os militares chamam a isto intenção do comandante.",
+   "Combinar momentos de acompanhamento evita surpresas sem controlar cada passo.",
+   "Delegar também significa aceitar que a pessoa faça de forma diferente da tua."
+  ],
+  "r": [
+   "Livro: Turn the Ship Around! · L. David Marquet",
+   "Tema: intenção do comandante"
+  ],
+  "m": "target",
+  "ver": true
+ },
+ {
+  "id": "b17-li4",
+  "k": "comunicacao-e-lideranca",
+  "s": "Comunicação · liderança",
+  "t": "As conversas a dois constroem a confiança",
+  "b": "As reuniões individuais regulares entre chefe e colaborador são uma das ferramentas mais recomendadas na gestão. São o tempo do colaborador, para falar do que lhe importa.",
+  "p": "Se geres pessoas, marca uma conversa individual quinzenal com cada uma.",
+  "q": "De quem deve ser a agenda de uma reunião individual, segundo muitos especialistas?",
+  "a": "Do colaborador.",
+  "x": null,
+  "d": [
+   "Andy Grove, da Intel, defendia-as no livro High Output Management.",
+   "Perguntas abertas, como «o que te está a travar?», funcionam bem.",
+   "Cancelar repetidamente estas reuniões passa a mensagem de que a pessoa não importa."
+  ],
+  "r": [
+   "Livro: High Output Management · Andy Grove",
+   "Livro: The Manager's Path · Camille Fournier"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b17-fu1",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · fundação",
+  "t": "Afonso Henriques venceu a mãe em São Mamede",
+  "b": "Em 1128, na batalha de São Mamede, perto de Guimarães, D. Afonso Henriques derrotou as tropas da mãe, D. Teresa, e tomou o governo do Condado Portucalense. É vista como o início da independência.",
+  "p": "Visita o Castelo de Guimarães, ligado ao nascimento de Portugal.",
+  "q": "Que batalha de 1128 é vista como o início da independência de Portugal?",
+  "a": "A batalha de São Mamede.",
+  "x": null,
+  "d": [
+   "Guimarães é chamada berço da nação, e uma muralha da cidade diz «Aqui nasceu Portugal».",
+   "D. Teresa governava o condado aliada a nobres galegos.",
+   "Afonso Henriques começou a usar o título de rei por volta de 1139."
+  ],
+  "r": [
+   "Tema: Guimarães",
+   "Tema: Condado Portucalense"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b17-fu2",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · fundação",
+  "t": "Em 1143, Leão reconheceu Portugal como reino",
+  "b": "No Tratado de Zamora, em 1143, Afonso VII de Leão e Castela reconheceu Afonso Henriques como rei. O reconhecimento do papa só veio em 1179.",
+  "p": "Lembra-te de que a independência foi um processo de décadas, não um dia.",
+  "q": "Que tratado de 1143 reconheceu Afonso Henriques como rei?",
+  "a": "O Tratado de Zamora.",
+  "x": null,
+  "d": [
+   "A bula Manifestis Probatum, de 1179, do papa Alexandre III, reconheceu o reino.",
+   "Afonso Henriques prometeu pagar um tributo anual à Santa Sé.",
+   "O apoio do papa era importante para a legitimidade na Europa medieval."
+  ],
+  "r": [
+   "Tema: bula Manifestis Probatum",
+   "Tema: Afonso VII"
+  ],
+  "m": "link",
+  "ver": true
+ },
+ {
+  "id": "b17-fu3",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · fundação",
+  "t": "Lisboa foi conquistada com ajuda de cruzados",
+  "b": "Em 1147, Afonso Henriques conquistou Lisboa aos mouros com a ajuda de cruzados do norte da Europa que iam a caminho da Terra Santa. O cerco durou vários meses.",
+  "p": "No Castelo de São Jorge, imagina o cerco de 1147.",
+  "q": "Quem ajudou Afonso Henriques a conquistar Lisboa em 1147?",
+  "a": "Cruzados do norte da Europa a caminho da Terra Santa.",
+  "x": null,
+  "d": [
+   "Os cruzados eram ingleses, flamengos e alemães, entre outros.",
+   "Uma carta de um cruzado descreve o cerco em pormenor.",
+   "A lenda de Martim Moniz diz que se sacrificou entalado numa porta do castelo para a manter aberta."
+  ],
+  "r": [
+   "Tema: Martim Moniz",
+   "Tema: Segunda Cruzada"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b17-fu4",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · fundação",
+  "t": "O Algarve só foi conquistado em 1249",
+  "b": "A conquista do território demorou mais de um século. Com a tomada de Faro, em 1249, no reinado de D. Afonso III, o território português ficou com contornos parecidos com os de hoje.",
+  "p": "Repara que os reis passaram a usar o título de rei de Portugal e do Algarve.",
+  "q": "Quando terminou a conquista do Algarve?",
+  "a": "Em 1249, com a tomada de Faro.",
+  "x": null,
+  "d": [
+   "O Tratado de Alcanizes, de 1297, fixou grande parte da fronteira com Castela.",
+   "O título «rei de Portugal e dos Algarves» manteve-se até ao fim da monarquia.",
+   "A fronteira portuguesa é das mais antigas e estáveis da Europa."
+  ],
+  "r": [
+   "Tema: Tratado de Alcanizes",
+   "Tema: D. Afonso III"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b17-al1",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · Aljubarrota",
+  "t": "Em Aljubarrota, um exército menor venceu Castela",
+  "b": "A 14 de agosto de 1385, as tropas portuguesas de D. João I e de Nuno Álvares Pereira venceram em Aljubarrota um exército castelhano muito maior. A vitória garantiu a independência.",
+  "p": "Visita o Centro de Interpretação da Batalha de Aljubarrota e o Mosteiro da Batalha.",
+  "q": "Quando foi a batalha de Aljubarrota?",
+  "a": "A 14 de agosto de 1385.",
+  "x": null,
+  "d": [
+   "Os portugueses usaram uma posição defensiva, com fossos e arqueiros, incluindo ingleses.",
+   "D. João I mandou construir o Mosteiro da Batalha em agradecimento.",
+   "A lenda da padeira de Aljubarrota fala de uma mulher que matou castelhanos escondidos no forno."
+  ],
+  "r": [
+   "Tema: Nuno Álvares Pereira",
+   "Tema: Mosteiro da Batalha"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b17-al2",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · Aljubarrota",
+  "t": "Nuno Álvares Pereira passou de condestável a santo",
+  "b": "Nuno Álvares Pereira, o condestável que comandou em Aljubarrota, acabou a vida como frade carmelita em Lisboa. Foi canonizado em 2009.",
+  "p": "No Convento do Carmo, em Lisboa, lembra-te de que foi fundado por ele.",
+  "q": "Que comandante de Aljubarrota foi canonizado em 2009?",
+  "a": "Nuno Álvares Pereira.",
+  "x": null,
+  "d": [
+   "Fundou o Convento do Carmo, cujas ruínas se mantêm desde o terramoto de 1755.",
+   "Foi um dos homens mais ricos do reino e distribuiu bens antes de entrar no convento.",
+   "É conhecido como Santo Condestável."
+  ],
+  "r": [
+   "Tema: Convento do Carmo",
+   "Tema: crise de 1383-1385"
+  ],
+  "m": "hat",
+  "ver": true
+ },
+ {
+  "id": "b17-al3",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · Aljubarrota",
+  "t": "D. Filipa de Lencastre trouxe uma geração notável",
+  "b": "D. João I casou com a inglesa D. Filipa de Lencastre em 1387. Dos filhos, Camões chamou-lhes ínclita geração: D. Duarte, D. Pedro, o Infante D. Henrique, entre outros.",
+  "p": "Lê sobre o Infante D. Pedro, que viajou pela Europa e trouxe livros e mapas.",
+  "q": "Que nome deu Camões aos filhos de D. João I e D. Filipa?",
+  "a": "Ínclita geração.",
+  "x": null,
+  "d": [
+   "O casamento reforçou a aliança com Inglaterra, firmada no Tratado de Windsor, em 1386.",
+   "D. Filipa terá trazido costumes da corte inglesa para Portugal.",
+   "Os túmulos de D. João I e D. Filipa estão lado a lado no Mosteiro da Batalha, com as mãos dadas."
+  ],
+  "r": [
+   "Tema: Tratado de Windsor",
+   "Tema: Infante D. Henrique"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b17-al4",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · Aljubarrota",
+  "t": "A crise de 1383 começou com a falta de um herdeiro",
+  "b": "Quando D. Fernando morreu em 1383 sem filho varão, a herdeira era a filha, casada com o rei de Castela. Muitos temiam perder a independência, e o Mestre de Avis tornou-se rei em 1385.",
+  "p": "Repara como a falta de herdeiros causou várias crises na história portuguesa.",
+  "q": "Que problema desencadeou a crise de 1383-1385?",
+  "a": "A morte de D. Fernando sem filho varão, com a herdeira casada com o rei de Castela.",
+  "x": null,
+  "d": [
+   "O Mestre de Avis, meio-irmão de D. Fernando, foi aclamado nas Cortes de Coimbra, em 1385.",
+   "João das Regras defendeu nas Cortes os direitos do Mestre.",
+   "Começou assim a dinastia de Avis."
+  ],
+  "r": [
+   "Tema: Cortes de Coimbra",
+   "Tema: dinastia de Avis"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b17-rs1",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · 1580-1640",
+  "t": "Em 1580, Portugal passou a ter um rei espanhol",
+  "b": "Depois da morte de D. Sebastião em Alcácer-Quibir e do cardeal D. Henrique, Filipe II de Espanha tornou-se rei de Portugal, em 1580. As Cortes de Tomar, em 1581, juraram-no rei.",
+  "p": "Repara que Portugal manteve leis e moeda próprias durante a união.",
+  "q": "Como se tornou Filipe II de Espanha rei de Portugal?",
+  "a": "Pela crise de sucessão depois de D. Sebastião e do cardeal D. Henrique.",
+  "x": null,
+  "d": [
+   "Filipe II era neto de D. Manuel I, pelo lado da mãe.",
+   "D. António, prior do Crato, também reclamou o trono e foi derrotado.",
+   "Nas Cortes de Tomar, Filipe II prometeu manter a autonomia de Portugal."
+  ],
+  "r": [
+   "Tema: Cortes de Tomar",
+   "Tema: D. António, prior do Crato"
+  ],
+  "m": "link",
+  "ver": true
+ },
+ {
+  "id": "b17-rs2",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · 1580-1640",
+  "t": "O 1.º de Dezembro de 1640 restaurou a independência",
+  "b": "A 1 de dezembro de 1640, um grupo de nobres revoltou-se em Lisboa, prendeu a duquesa de Mântua e aclamou o duque de Bragança como D. João IV.",
+  "p": "No 1.º de Dezembro, lembra-te de que o feriado celebra a Restauração.",
+  "q": "Quem foi aclamado rei a 1 de dezembro de 1640?",
+  "a": "O duque de Bragança, como D. João IV.",
+  "x": null,
+  "d": [
+   "O secretário de Estado Miguel de Vasconcelos foi morto e atirado por uma janela do paço.",
+   "A revolta aproveitou uma revolta na Catalunha, que ocupava as tropas espanholas.",
+   "O 1.º de Dezembro voltou a ser feriado em 2016."
+  ],
+  "r": [
+   "Tema: Restauração",
+   "Tema: dinastia de Bragança"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b17-rs3",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · 1580-1640",
+  "t": "A guerra da Restauração durou 28 anos",
+  "b": "Depois de 1640, Portugal combateu Espanha até 1668, quando o Tratado de Lisboa reconheceu a independência. As batalhas de Montes Claros e do Ameixial foram decisivas.",
+  "p": "Visita as fortificações de Elvas, Património Mundial, construídas nesta guerra.",
+  "q": "Quando reconheceu Espanha a independência de Portugal depois da Restauração?",
+  "a": "Em 1668, no Tratado de Lisboa.",
+  "x": null,
+  "d": [
+   "As fortificações de Elvas são das maiores de tipo abaluartado do mundo.",
+   "A aliança com Inglaterra foi reforçada pelo casamento de D. Catarina de Bragança com Carlos II.",
+   "D. Catarina terá popularizado o hábito do chá em Inglaterra."
+  ],
+  "r": [
+   "Tema: Elvas",
+   "Tema: Catarina de Bragança"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b17-rs4",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · 1580-1640",
+  "t": "O sebastianismo esperava um rei que nunca voltou",
+  "b": "Depois de Alcácer-Quibir, muitos acreditavam que D. Sebastião voltaria numa manhã de nevoeiro para salvar Portugal. Surgiram até vários impostores que diziam ser ele.",
+  "p": "Lê as trovas do Bandarra ou a Mensagem de Pessoa para sentir o mito.",
+  "q": "O que acreditavam os sebastianistas?",
+  "a": "Que D. Sebastião voltaria para salvar Portugal.",
+  "x": null,
+  "d": [
+   "Pelo menos quatro homens fingiram ser D. Sebastião nos anos seguintes.",
+   "As trovas do sapateiro Bandarra alimentaram profecias sobre um rei salvador.",
+   "O padre António Vieira também escreveu sobre o Quinto Império."
+  ],
+  "r": [
+   "Livro: Mensagem · Fernando Pessoa",
+   "Tema: padre António Vieira"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b17-xx1",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · séculos XIX e XX",
+  "t": "A corte fugiu para o Brasil em 1807",
+  "b": "Perante a invasão francesa, a família real e milhares de pessoas embarcaram para o Brasil em 1807. O Rio de Janeiro tornou-se a capital do império português.",
+  "p": "Repara que esta viagem ajudou a explicar porque o Brasil se manteve unido.",
+  "q": "Para onde fugiu a corte portuguesa em 1807?",
+  "a": "Para o Brasil, instalando-se no Rio de Janeiro.",
+  "x": null,
+  "d": [
+   "A frota partiu escoltada por navios britânicos, pouco antes de as tropas francesas chegarem a Lisboa.",
+   "D. João VI só regressou em 1821.",
+   "O Brasil tornou-se independente em 1822, proclamado pelo filho, D. Pedro."
+  ],
+  "r": [
+   "Tema: invasões francesas",
+   "Tema: independência do Brasil"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b17-xx2",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · séculos XIX e XX",
+  "t": "Dois irmãos lutaram pelo trono numa guerra civil",
+  "b": "Entre 1832 e 1834, D. Pedro, liberal, e o irmão D. Miguel, absolutista, enfrentaram-se numa guerra civil. Os liberais venceram e D. Miguel partiu para o exílio.",
+  "p": "Visita o Porto e repara nos monumentos ao cerco de 1832-1833.",
+  "q": "Quem se enfrentou na guerra civil de 1832-1834?",
+  "a": "D. Pedro, liberal, e D. Miguel, absolutista.",
+  "x": null,
+  "d": [
+   "O Porto resistiu a um longo cerco miguelista, e D. Pedro deixou-lhe o coração.",
+   "A guerra terminou com a Convenção de Évora-Monte, em 1834.",
+   "Com a vitória liberal, as ordens religiosas foram extintas e os seus bens vendidos."
+  ],
+  "r": [
+   "Tema: liberalismo",
+   "Tema: cerco do Porto"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b17-xx3",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · séculos XIX e XX",
+  "t": "A República foi proclamada a 5 de outubro de 1910",
+  "b": "Depois do regicídio de 1908, em que morreram D. Carlos e o príncipe herdeiro, a monarquia enfraqueceu. A 5 de outubro de 1910, a República foi proclamada na varanda da Câmara de Lisboa.",
+  "p": "No 5 de Outubro, repara que o feriado celebra a implantação da República.",
+  "q": "Quando foi proclamada a República em Portugal?",
+  "a": "A 5 de outubro de 1910.",
+  "x": null,
+  "d": [
+   "D. Manuel II, o último rei, partiu para o exílio em Inglaterra.",
+   "A Primeira República foi muito instável, com dezenas de governos em 16 anos.",
+   "Terminou com o golpe militar de 28 de maio de 1926."
+  ],
+  "r": [
+   "Tema: regicídio de 1908",
+   "Tema: Primeira República"
+  ],
+  "m": "votes",
+  "ver": true
+ },
+ {
+  "id": "b17-xx4",
+  "k": "historia-de-portugal",
+  "s": "História de Portugal · séculos XIX e XX",
+  "t": "O Estado Novo controlava o que se podia publicar",
+  "b": "Durante o Estado Novo, de 1933 a 1974, a censura cortava notícias, livros e filmes com o famoso lápis azul. A polícia política, a PIDE, perseguia opositores.",
+  "p": "Visita o Museu do Aljube, em Lisboa, dedicado à resistência e à liberdade.",
+  "q": "Que instrumento ficou como símbolo da censura no Estado Novo?",
+  "a": "O lápis azul.",
+  "x": null,
+  "d": [
+   "António de Oliveira Salazar governou até 1968 e Marcelo Caetano até 1974.",
+   "O campo do Tarrafal, em Cabo Verde, recebeu presos políticos em condições muito duras.",
+   "Em 1958, o general Humberto Delgado candidatou-se contra o regime; foi assassinado pela PIDE em 1965."
+  ],
+  "r": [
+   "Tema: Museu do Aljube",
+   "Tema: Humberto Delgado"
+  ],
+  "m": "fence",
+  "ver": true
+ }
+]

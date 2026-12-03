@@ -242,5 +242,69 @@
   "bg": "#0b7f8a",
   "bgd": "#0a2327",
   "i": "globe"
+ },
+ {
+  "k": "comunicacao-e-lideranca",
+  "n": "Comunicação e Liderança",
+  "d": "Feedback, reuniões, apresentações e liderança de equipas.",
+  "c": "#5aa9ff",
+  "bg": "#1b5fd0",
+  "bgd": "#0f1b33",
+  "i": "liv"
+ },
+ {
+  "k": "historia-de-portugal",
+  "n": "História de Portugal",
+  "d": "Reis, batalhas, revoluções e figuras da história portuguesa.",
+  "c": "#ef4b2b",
+  "bg": "#d63a1b",
+  "bgd": "#2a130e",
+  "i": "his"
+ },
+ {
+  "k": "tempo-e-clima",
+  "n": "Tempo e Clima",
+  "d": "Porque chove, como se formam tempestades e como se faz uma previsão.",
+  "c": "#4fd8e0",
+  "bg": "#0b7f8a",
+  "bgd": "#0a2327",
+  "i": "globe"
+ },
+ {
+  "k": "medicina-e-descobertas",
+  "n": "Medicina e Descobertas",
+  "d": "As descobertas e as pessoas que mudaram a medicina.",
+  "c": "#3ccf91",
+  "bg": "#0f7a56",
+  "bgd": "#0c2219",
+  "i": "heart"
+ },
+ {
+  "k": "desporto-e-movimento",
+  "n": "Desporto e Movimento",
+  "d": "Ciência do desporto, recordes e história olímpica.",
+  "c": "#ffc531",
+  "bg": "#f2b400",
+  "bgd": "#2a2208",
+  "i": "cur",
+  "dark": true
+ },
+ {
+  "k": "fiabilidade-e-testes",
+  "n": "Fiabilidade e Testes",
+  "d": "Como se testa um produto e porque é que as coisas avariam.",
+  "c": "#a9b7c9",
+  "bg": "#3d4f66",
+  "bgd": "#141b24",
+  "i": "chip"
+ },
+ {
+  "k": "argumentacao-e-retorica",
+  "n": "Argumentação e Retórica",
+  "d": "Como se convence, como se argumenta bem e como se detetam falácias.",
+  "c": "#b79bff",
+  "bg": "#5b3fc4",
+  "bgd": "#1a1433",
+  "i": "mod"
  }
 ]

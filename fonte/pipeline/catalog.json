@@ -665,5 +665,173 @@
 "cat": "Arquitetura e Cidades",
 "title": "Arquitetos e movimentos",
 "feito": true
+},
+{
+"k": "comunicacao-e-lideranca",
+"cat": "Comunicação e Liderança",
+"title": "Feedback",
+"feito": true
+},
+{
+"k": "comunicacao-e-lideranca",
+"cat": "Comunicação e Liderança",
+"title": "Reuniões",
+"feito": true
+},
+{
+"k": "comunicacao-e-lideranca",
+"cat": "Comunicação e Liderança",
+"title": "Apresentações",
+"feito": true
+},
+{
+"k": "comunicacao-e-lideranca",
+"cat": "Comunicação e Liderança",
+"title": "Liderança",
+"feito": true
+},
+{
+"k": "historia-de-portugal",
+"cat": "História de Portugal",
+"title": "Fundação do reino",
+"feito": true
+},
+{
+"k": "historia-de-portugal",
+"cat": "História de Portugal",
+"title": "Aljubarrota e a dinastia de Avis",
+"feito": true
+},
+{
+"k": "historia-de-portugal",
+"cat": "História de Portugal",
+"title": "De 1580 à Restauração",
+"feito": true
+},
+{
+"k": "historia-de-portugal",
+"cat": "História de Portugal",
+"title": "Séculos XIX e XX",
+"feito": true
+},
+{
+"k": "tempo-e-clima",
+"cat": "Tempo e Clima",
+"title": "Nuvens e chuva",
+"feito": true
+},
+{
+"k": "tempo-e-clima",
+"cat": "Tempo e Clima",
+"title": "O clima de Portugal",
+"feito": true
+},
+{
+"k": "tempo-e-clima",
+"cat": "Tempo e Clima",
+"title": "Previsões",
+"feito": true
+},
+{
+"k": "tempo-e-clima",
+"cat": "Tempo e Clima",
+"title": "Fenómenos extremos",
+"feito": true
+},
+{
+"k": "medicina-e-descobertas",
+"cat": "Medicina e Descobertas",
+"title": "Cirurgia e higiene",
+"feito": true
+},
+{
+"k": "medicina-e-descobertas",
+"cat": "Medicina e Descobertas",
+"title": "Doenças e tratamentos",
+"feito": true
+},
+{
+"k": "medicina-e-descobertas",
+"cat": "Medicina e Descobertas",
+"title": "Pioneiros",
+"feito": true
+},
+{
+"k": "medicina-e-descobertas",
+"cat": "Medicina e Descobertas",
+"title": "Medicina moderna",
+"feito": true
+},
+{
+"k": "desporto-e-movimento",
+"cat": "Desporto e Movimento",
+"title": "Maratona",
+"feito": true
+},
+{
+"k": "desporto-e-movimento",
+"cat": "Desporto e Movimento",
+"title": "Jogos Olímpicos",
+"feito": true
+},
+{
+"k": "desporto-e-movimento",
+"cat": "Desporto e Movimento",
+"title": "Recordes",
+"feito": true
+},
+{
+"k": "desporto-e-movimento",
+"cat": "Desporto e Movimento",
+"title": "Ciência do treino",
+"feito": true
+},
+{
+"k": "fiabilidade-e-testes",
+"cat": "Fiabilidade e Testes",
+"title": "Fiabilidade",
+"feito": true
+},
+{
+"k": "fiabilidade-e-testes",
+"cat": "Fiabilidade e Testes",
+"title": "Ensaios ambientais",
+"feito": true
+},
+{
+"k": "fiabilidade-e-testes",
+"cat": "Fiabilidade e Testes",
+"title": "Métodos",
+"feito": true
+},
+{
+"k": "fiabilidade-e-testes",
+"cat": "Fiabilidade e Testes",
+"title": "Falhas célebres",
+"feito": true
+},
+{
+"k": "argumentacao-e-retorica",
+"cat": "Argumentação e Retórica",
+"title": "Retórica clássica",
+"feito": true
+},
+{
+"k": "argumentacao-e-retorica",
+"cat": "Argumentação e Retórica",
+"title": "Falácias",
+"feito": true
+},
+{
+"k": "argumentacao-e-retorica",
+"cat": "Argumentação e Retórica",
+"title": "Argumentar bem",
+"feito": true
+},
+{
+"k": "argumentacao-e-retorica",
+"cat": "Argumentação e Retórica",
+"title": "Retórica no mundo real",
+"feito": true
 }
 ]

@@ -1,0 +1,706 @@
+[
+ {
+  "id": "b18-nc1",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · nuvens e chuva",
+  "t": "Cada gota de chuva nasce à volta de um grão de poeira",
+  "b": "O vapor de água só se condensa facilmente sobre pequenas partículas, como poeira, sal do mar ou fumo. Sem esses núcleos de condensação, as nuvens quase não se formariam.",
+  "p": "Repara no nevoeiro junto ao mar: o sal ajuda a condensar a humidade.",
+  "q": "O que precisa o vapor de água para formar gotas nas nuvens?",
+  "a": "Pequenas partículas, chamadas núcleos de condensação.",
+  "x": null,
+  "d": [
+   "As gotas das nuvens são minúsculas; uma gota de chuva junta milhões delas.",
+   "Em nuvens frias, os cristais de gelo crescem à custa das gotas e caem como neve ou chuva.",
+   "Semear nuvens com iodeto de prata é uma técnica para tentar provocar chuva, com resultados discutidos."
+  ],
+  "r": [
+   "Tema: microfísica das nuvens",
+   "Tema: sementeira de nuvens"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b18-nc2",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · nuvens e chuva",
+  "t": "O arco-íris aparece sempre do lado oposto ao Sol",
+  "b": "O arco-íris forma-se quando a luz do Sol entra nas gotas de chuva, se refrata e reflete. Vês o arco com o Sol nas costas, a cerca de 42 graus do ponto oposto ao Sol.",
+  "p": "Depois de um aguaceiro com sol, põe-te de costas para o Sol e procura o arco-íris.",
+  "q": "Onde deve estar o Sol para vermos um arco-íris?",
+  "a": "Atrás de nós.",
+  "x": null,
+  "d": [
+   "Por vezes aparece um segundo arco, mais fraco e com as cores invertidas.",
+   "Cada pessoa vê o seu próprio arco-íris, formado por gotas diferentes.",
+   "De um avião, é possível ver o arco-íris como um círculo completo."
+  ],
+  "r": [
+   "Tema: refração da luz",
+   "Tema: ótica atmosférica"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b18-nc3",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · nuvens e chuva",
+  "t": "Conta os segundos entre o relâmpago e o trovão",
+  "b": "O som viaja cerca de um quilómetro em três segundos. Contando os segundos entre o clarão e o trovão e dividindo por três, tens a distância aproximada da trovoada.",
+  "p": "Na próxima trovoada, conta os segundos: se forem menos de 30, procura abrigo.",
+  "q": "Como se estima a distância de uma trovoada?",
+  "a": "Contando os segundos entre o relâmpago e o trovão e dividindo por três.",
+  "x": null,
+  "d": [
+   "A luz chega quase instantaneamente, por isso o atraso é só do som.",
+   "O trovão é o som do ar aquecido de repente pela descarga, que se expande.",
+   "Se ouves trovões, estás perto o suficiente para ser atingido por um raio."
+  ],
+  "r": [
+   "Tema: segurança em trovoadas",
+   "Tema: velocidade do som"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b18-nc4",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · nuvens e chuva",
+  "t": "O granizo forma-se a subir e descer dentro da nuvem",
+  "b": "Nas grandes nuvens de trovoada, correntes de ar fortes levam gotas para cima, onde congelam. Sobem e descem várias vezes, ganhando camadas de gelo, até ficarem pesadas demais.",
+  "p": "Corta um granizo grande ao meio e repara nas camadas, como numa cebola.",
+  "q": "Como se formam as pedras de granizo?",
+  "a": "Subindo e descendo dentro de nuvens de trovoada e ganhando camadas de gelo.",
+  "x": null,
+  "d": [
+   "As camadas mostram as vezes que a pedra subiu e desceu.",
+   "O granizo maior forma-se nas nuvens com as correntes ascendentes mais fortes.",
+   "Pode causar grandes prejuízos na agricultura, nos carros e nos telhados."
+  ],
+  "r": [
+   "Tema: cumulonimbos",
+   "Tema: seguros agrícolas"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b18-cp1",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · clima de Portugal",
+  "t": "A nortada é o vento de verão da costa portuguesa",
+  "b": "No verão, o anticiclone dos Açores e o calor no interior da Península criam um vento forte de norte ao longo da costa ocidental. A nortada refresca as praias e alimenta o surf e o windsurf.",
+  "p": "Numa tarde de verão na praia, repara como o vento de norte aumenta depois do almoço.",
+  "q": "Que vento sopra de norte na costa portuguesa no verão?",
+  "a": "A nortada.",
+  "x": null,
+  "d": [
+   "A nortada também provoca afloramento costeiro: água fria sobe do fundo e arrefece o mar.",
+   "É por isso que o mar na costa oeste é mais frio do que no Algarve sul.",
+   "Esse afloramento traz nutrientes e explica a riqueza em sardinha."
+  ],
+  "r": [
+   "Tema: afloramento costeiro",
+   "Tema: anticiclone dos Açores"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b18-cp2",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · clima de Portugal",
+  "t": "O anticiclone dos Açores decide muito do nosso tempo",
+  "b": "O anticiclone dos Açores é uma zona de alta pressão no Atlântico. Quando está forte e perto, o tempo fica seco e estável; quando enfraquece, deixa passar as depressões e a chuva.",
+  "p": "Num mapa de pressão, procura o A perto dos Açores e repara onde está.",
+  "q": "Que efeito tem o anticiclone dos Açores quando está forte e perto?",
+  "a": "Tempo seco e estável.",
+  "x": null,
+  "d": [
+   "No verão, desloca-se para norte e protege Portugal da chuva.",
+   "No inverno, costuma descer e deixar passar as depressões do Atlântico.",
+   "A sua posição está ligada a um padrão chamado Oscilação do Atlântico Norte."
+  ],
+  "r": [
+   "Tema: Oscilação do Atlântico Norte",
+   "Tema: depressões"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b18-cp3",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · clima de Portugal",
+  "t": "As tempestades passaram a ter nomes",
+  "b": "Desde 2017, o IPMA dá nomes às tempestades fortes, em conjunto com os serviços meteorológicos de Espanha, França, Bélgica e Luxemburgo. Os nomes facilitam os avisos.",
+  "p": "Quando ouvires o nome de uma tempestade, consulta os avisos do IPMA.",
+  "q": "Desde quando dá o IPMA nomes às tempestades?",
+  "a": "Desde 2017.",
+  "x": null,
+  "d": [
+   "Os nomes são escolhidos antes de cada época, alternando nomes femininos e masculinos.",
+   "Nomes de tempestades muito destrutivas costumam ser retirados.",
+   "O Reino Unido e a Irlanda têm uma lista própria."
+  ],
+  "r": [
+   "Tema: avisos meteorológicos",
+   "Tema: IPMA"
+  ],
+  "m": "mail",
+  "ver": true
+ },
+ {
+  "id": "b18-cp4",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · clima de Portugal",
+  "t": "Um furacão chegou perto de Portugal em 2018",
+  "b": "Em outubro de 2018, a tempestade Leslie, que tinha sido furacão, atingiu a região Centro com ventos muito fortes, arrancando milhares de árvores. É raro, porque o mar perto de Portugal costuma ser frio para furacões.",
+  "p": "Lembra-te de que o aquecimento do mar pode tornar estes casos menos raros.",
+  "q": "Que tempestade, antes furacão, atingiu a região Centro em 2018?",
+  "a": "A tempestade Leslie.",
+  "x": null,
+  "d": [
+   "Quando chegou a terra, Leslie já era uma tempestade pós-tropical, mas mantinha ventos muito fortes.",
+   "A Figueira da Foz e Coimbra foram das zonas mais atingidas.",
+   "Os furacões precisam de água do mar quente, acima de cerca de 26 °C."
+  ],
+  "r": [
+   "Tema: furacões",
+   "Tema: alterações climáticas"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b18-pv1",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · previsões",
+  "t": "Uma borboleta pode mudar o tempo noutro continente",
+  "b": "O meteorologista Edward Lorenz descobriu que pequenas diferenças nos dados iniciais levam a previsões completamente diferentes. Chamou-lhe efeito borboleta.",
+  "p": "Lembra-te disto quando uma previsão a dez dias falhar.",
+  "q": "O que descobriu Edward Lorenz?",
+  "a": "Que pequenas diferenças iniciais mudam muito as previsões do tempo, o efeito borboleta.",
+  "x": null,
+  "d": [
+   "Lorenz descobriu-o nos anos 1960 ao arredondar um número numa simulação.",
+   "A pergunta da sua palestra de 1972 era se o bater de asas de uma borboleta no Brasil pode causar um tornado no Texas.",
+   "Por isso há um limite para a previsão do tempo, mesmo com computadores perfeitos."
+  ],
+  "r": [
+   "Livro: Caos · James Gleick",
+   "Tema: teoria do caos"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b18-pv2",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · previsões",
+  "t": "As previsões são fiáveis até cerca de uma semana",
+  "b": "Hoje, as previsões a três dias são tão boas como eram as de um dia há algumas décadas. A partir de uma semana a dez dias, a fiabilidade cai muito.",
+  "p": "Para planear um evento ao ar livre, olha para a previsão só a partir de três a cinco dias antes.",
+  "q": "Até quantos dias são, em geral, fiáveis as previsões do tempo?",
+  "a": "Até cerca de uma semana.",
+  "x": null,
+  "d": [
+   "A melhoria deve-se a satélites, mais observações e supercomputadores.",
+   "O Centro Europeu de Previsões Meteorológicas a Médio Prazo é considerado um dos melhores do mundo.",
+   "Para meses à frente, só se fazem previsões de tendência, como mais quente ou mais seco que o normal."
+  ],
+  "r": [
+   "Tema: ECMWF",
+   "Tema: previsões sazonais"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b18-pv3",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · previsões",
+  "t": "30% de probabilidade de chuva não significa chuva em 30% do dia",
+  "b": "A probabilidade de precipitação indica a probabilidade de chover num dado ponto da região no período indicado. Não diz quanto vai chover nem durante quanto tempo.",
+  "p": "Ao ver 30% de chuva, leva um guarda-chuva pequeno e decide com o radar.",
+  "q": "O que significa 30% de probabilidade de chuva?",
+  "a": "Que há 30% de probabilidade de chover num ponto da região nesse período.",
+  "x": null,
+  "d": [
+   "Muitas pessoas interpretam mal este número, segundo estudos.",
+   "As aplicações de radar mostram onde está a chover agora e para onde vai.",
+   "As previsões probabilísticas resultam de correr o modelo muitas vezes com pequenas diferenças."
+  ],
+  "r": [
+   "Tema: previsões por conjunto",
+   "Tema: literacia estatística"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b18-pv4",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · previsões",
+  "t": "Uma corrente de vento a 10 km de altura guia as tempestades",
+  "b": "A corrente de jato é um rio de vento muito rápido a cerca de 10 quilómetros de altitude. A sua posição guia as depressões que chegam à Europa e influencia o tempo durante semanas.",
+  "p": "Em voos da América para a Europa, repara que a viagem é mais curta: a corrente de jato ajuda.",
+  "q": "O que é a corrente de jato?",
+  "a": "Uma faixa de vento muito rápido a grande altitude que guia as depressões.",
+  "x": null,
+  "d": [
+   "Os aviões aproveitam-na para poupar tempo e combustível no sentido oeste-leste.",
+   "Quando a corrente de jato ondula muito, pode deixar o mesmo tempo parado vários dias.",
+   "Foi descoberta em parte por pilotos de bombardeiros na Segunda Guerra."
+  ],
+  "r": [
+   "Tema: meteorologia em altitude",
+   "Tema: aviação"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b18-fe1",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · fenómenos",
+  "t": "O El Niño aquece o Pacífico e mexe com o clima do mundo",
+  "b": "De poucos em poucos anos, as águas do Pacífico tropical aquecem mais do que o normal. Este fenómeno, El Niño, altera a chuva e as temperaturas em muitos sítios do planeta.",
+  "p": "Repara nas notícias que ligam anos de El Niño a recordes de temperatura global.",
+  "q": "O que é o El Niño?",
+  "a": "Um aquecimento anormal das águas do Pacífico tropical que altera o clima em muitas regiões.",
+  "x": null,
+  "d": [
+   "O nome, o menino em espanhol, vem de pescadores do Peru, que o notavam perto do Natal.",
+   "A fase oposta, com águas mais frias, chama-se La Niña.",
+   "Na Europa, os efeitos são menores e menos previsíveis do que noutras regiões."
+  ],
+  "r": [
+   "Tema: La Niña",
+   "Tema: temperatura global"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b18-fe2",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · fenómenos",
+  "t": "As ondas de calor são o fenómeno meteorológico mais mortífero na Europa",
+  "b": "As ondas de calor matam mais pessoas na Europa do que tempestades e cheias. A onda de calor de 2003 causou dezenas de milhares de mortes no continente.",
+  "p": "Nas ondas de calor, bebe água, evita as horas de maior calor e vê como estão os vizinhos idosos.",
+  "q": "Que fenómeno meteorológico causa mais mortes na Europa?",
+  "a": "As ondas de calor.",
+  "x": null,
+  "d": [
+   "Os idosos, as crianças pequenas e pessoas com doenças crónicas são os mais vulneráveis.",
+   "O calor é perigoso também à noite, quando o corpo não consegue recuperar.",
+   "Em Portugal, o IPMA e a DGS emitem avisos e conselhos nestas alturas."
+  ],
+  "r": [
+   "Tema: avisos de calor",
+   "Tema: ilha de calor urbana"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b18-fe3",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · fenómenos",
+  "t": "Os tornados também acontecem em Portugal",
+  "b": "Portugal tem vários tornados por ano, sobretudo no outono e inverno, associados a tempestades. Costumam ser fracos e de curta duração, mas alguns causam estragos.",
+  "p": "Se vires uma nuvem em funil, afasta-te de janelas e abriga-te num espaço interior.",
+  "q": "Há tornados em Portugal?",
+  "a": "Sim, vários por ano, geralmente fracos e curtos.",
+  "x": null,
+  "d": [
+   "Os tornados formam-se em nuvens de trovoada com ventos que rodam.",
+   "Em 2018, um tornado em Silves, no Algarve, causou estragos.",
+   "Os tornados sobre o mar chamam-se trombas de água."
+  ],
+  "r": [
+   "Tema: trombas de água",
+   "Tema: tempestades"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b18-fe4",
+  "k": "tempo-e-clima",
+  "s": "Tempo e clima · fenómenos",
+  "t": "O nevoeiro é uma nuvem ao nível do chão",
+  "b": "O nevoeiro forma-se quando o ar junto ao solo arrefece até a humidade condensar. No Porto e na costa, forma-se muitas vezes quando ar húmido do mar passa sobre terra mais fria.",
+  "p": "Ao conduzir com nevoeiro, usa os médios e as luzes de nevoeiro, e reduz a velocidade.",
+  "q": "O que é o nevoeiro?",
+  "a": "Uma nuvem ao nível do solo.",
+  "x": null,
+  "d": [
+   "O nevoeiro de radiação forma-se em noites limpas e calmas, quando o solo arrefece.",
+   "O nevoeiro de advecção forma-se quando ar húmido passa sobre uma superfície fria.",
+   "Nos vales, como no Douro, o nevoeiro acumula-se de manhã e desfaz-se com o sol."
+  ],
+  "r": [
+   "Tema: segurança rodoviária",
+   "Tema: nevoeiro"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b18-ch1",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · cirurgia e higiene",
+  "t": "A anestesia acabou com as cirurgias em agonia",
+  "b": "Em 1846, em Boston, o dentista William Morton demonstrou o uso de éter numa operação. Até aí, as cirurgias faziam-se com o doente acordado, e os cirurgiões eram valorizados pela rapidez.",
+  "p": "Lembra-te de que a anestesia tem menos de 200 anos.",
+  "q": "Que substância foi demonstrada como anestésico em Boston, em 1846?",
+  "a": "O éter.",
+  "x": null,
+  "d": [
+   "A demonstração foi no Hospital Geral de Massachusetts, numa sala hoje chamada Ether Dome.",
+   "O clorofórmio foi usado pouco depois, incluindo pela rainha Vitória num parto.",
+   "Hoje a anestesia é muito segura graças à monitorização contínua."
+  ],
+  "r": [
+   "Tema: história da anestesia",
+   "Tema: rainha Vitória"
+  ],
+  "m": "sleep",
+  "ver": true
+ },
+ {
+  "id": "b18-ch2",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · cirurgia e higiene",
+  "t": "Um médico foi ridicularizado por mandar lavar as mãos",
+  "b": "Em 1847, Ignaz Semmelweis reparou que as mães morriam mais nas enfermarias de médicos que vinham das autópsias. Mandou lavar as mãos com cloro e as mortes caíram muito, mas os colegas rejeitaram-no.",
+  "p": "Lava as mãos com sabão durante pelo menos 20 segundos.",
+  "q": "O que propôs Ignaz Semmelweis em 1847?",
+  "a": "Que os médicos lavassem as mãos com cloro antes de assistir partos.",
+  "x": null,
+  "d": [
+   "Morreu num asilo em 1865, antes de as suas ideias serem aceites.",
+   "A teoria dos germes, de Pasteur e Koch, explicou depois porque tinha razão.",
+   "O reflexo de rejeitar novidades que contradizem crenças é chamado reflexo de Semmelweis."
+  ],
+  "r": [
+   "Tema: teoria dos germes",
+   "Tema: higiene das mãos"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b18-ch3",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · cirurgia e higiene",
+  "t": "Lister tornou as cirurgias menos mortíferas",
+  "b": "Inspirado em Pasteur, o cirurgião Joseph Lister começou nos anos 1860 a usar ácido carbólico para limpar feridas e instrumentos. As infeções e as mortes depois das cirurgias diminuíram muito.",
+  "p": "Ao tratar uma ferida, limpa-a bem antes de a tapar.",
+  "q": "O que usou Joseph Lister para reduzir as infeções nas cirurgias?",
+  "a": "Ácido carbólico.",
+  "x": null,
+  "d": [
+   "Lister pulverizava o ácido no ar da sala de operações.",
+   "O elixir bucal Listerine recebeu o seu nome em homenagem.",
+   "Mais tarde, a assepsia, impedir a entrada de micróbios, substituiu em parte a antissepsia."
+  ],
+  "r": [
+   "Livro: The Butchering Art · Lindsey Fitzharris",
+   "Tema: antissepsia"
+  ],
+  "m": "bug",
+  "ver": true
+ },
+ {
+  "id": "b18-ch4",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · cirurgia e higiene",
+  "t": "Um mapa de mortes descobriu a origem da cólera",
+  "b": "Em 1854, em Londres, o médico John Snow marcou num mapa as mortes por cólera e viu que se concentravam à volta de uma bomba de água. Mandou retirar a manivela e o surto abrandou.",
+  "p": "Repara como um mapa simples pode revelar uma causa escondida.",
+  "q": "Como descobriu John Snow a origem do surto de cólera de 1854?",
+  "a": "Marcando as mortes num mapa, que se concentravam à volta de uma bomba de água.",
+  "x": null,
+  "d": [
+   "Na altura, pensava-se que a cólera se espalhava pelo ar, os chamados miasmas.",
+   "Snow é considerado um dos pais da epidemiologia.",
+   "A bomba de Broad Street tem hoje uma réplica em Londres."
+  ],
+  "r": [
+   "Livro: The Ghost Map · Steven Johnson",
+   "Tema: epidemiologia"
+  ],
+  "m": "target",
+  "ver": true
+ },
+ {
+  "id": "b18-dt1",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · doenças e tratamentos",
+  "t": "Um ensaio com marinheiros descobriu a cura do escorbuto",
+  "b": "Em 1747, o médico James Lind deu tratamentos diferentes a grupos de marinheiros com escorbuto. Os que comeram laranjas e limões recuperaram depressa. É um dos primeiros ensaios clínicos.",
+  "p": "Lembra-te de que comparar grupos é a base da medicina baseada em evidência.",
+  "q": "Que tratamento curou o escorbuto no ensaio de James Lind?",
+  "a": "Laranjas e limões.",
+  "x": null,
+  "d": [
+   "O escorbuto é causado pela falta de vitamina C.",
+   "A marinha britânica só adotou o sumo de limão de forma geral décadas depois.",
+   "Por isso os marinheiros britânicos ganharam a alcunha de limeys."
+  ],
+  "r": [
+   "Tema: ensaios clínicos",
+   "Tema: vitamina C"
+  ],
+  "m": "banana",
+  "ver": true
+ },
+ {
+  "id": "b18-dt2",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · doenças e tratamentos",
+  "t": "A insulina transformou uma doença mortal",
+  "b": "Em 1921, Frederick Banting e Charles Best, em Toronto, isolaram a insulina. Antes, a diabetes tipo 1 era quase sempre fatal; o primeiro doente tratado, em 1922, foi um rapaz de 14 anos.",
+  "p": "Lembra-te de que muitas doenças hoje controláveis eram mortais há cem anos.",
+  "q": "Quem isolou a insulina em 1921?",
+  "a": "Frederick Banting e Charles Best.",
+  "x": null,
+  "d": [
+   "O Prémio Nobel de 1923 foi para Banting e John Macleod, e Banting partilhou-o com Best.",
+   "Os inventores venderam a patente por um dólar, para que a insulina fosse acessível.",
+   "Hoje produz-se insulina humana com bactérias geneticamente modificadas."
+  ],
+  "r": [
+   "Tema: diabetes",
+   "Tema: biotecnologia"
+  ],
+  "m": "link",
+  "ver": true
+ },
+ {
+  "id": "b18-dt3",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · doenças e tratamentos",
+  "t": "As células de Henrietta Lacks ainda vivem",
+  "b": "Em 1951, foram retiradas células de um tumor de Henrietta Lacks, sem o seu conhecimento. Foram as primeiras células humanas a multiplicar-se sem parar em laboratório e ajudaram a criar vacinas e tratamentos.",
+  "p": "Lembra-te de que a ética da investigação também é ciência.",
+  "q": "Porque são famosas as células HeLa?",
+  "a": "Foram as primeiras células humanas a multiplicar-se continuamente em laboratório.",
+  "x": null,
+  "d": [
+   "As células HeLa foram usadas no desenvolvimento da vacina da poliomielite.",
+   "A família só soube décadas depois, o que levantou questões éticas.",
+   "Em 2023, uma empresa chegou a acordo com a família de Henrietta Lacks."
+  ],
+  "r": [
+   "Livro: A Vida Imortal de Henrietta Lacks · Rebecca Skloot",
+   "Tema: ética na investigação"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b18-dt4",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · doenças e tratamentos",
+  "t": "Em 1967 fez-se o primeiro transplante de coração",
+  "b": "O cirurgião Christiaan Barnard fez o primeiro transplante de coração humano em 1967, na Cidade do Cabo. O doente viveu 18 dias; hoje, muitos transplantados vivem décadas.",
+  "p": "Informa-te sobre a doação de órgãos em Portugal.",
+  "q": "Quem fez o primeiro transplante de coração humano?",
+  "a": "Christiaan Barnard, em 1967.",
+  "x": null,
+  "d": [
+   "O doente, Louis Washkansky, morreu de uma pneumonia, porque os medicamentos baixavam as defesas.",
+   "A ciclosporina, a partir dos anos 1980, reduziu muito a rejeição.",
+   "Em Portugal, o primeiro transplante cardíaco foi feito em 1986."
+  ],
+  "r": [
+   "Tema: transplantes",
+   "Tema: rejeição"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b18-pi1",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · pioneiros",
+  "t": "A primeira radiografia mostrou a mão de uma mulher",
+  "b": "Em 1895, Wilhelm Röntgen descobriu os raios X por acaso. Uma das primeiras imagens mostrava os ossos da mão da mulher, com o anel. Ela terá dito que tinha visto a sua morte.",
+  "p": "Lembra-te de que cada radiografia tem uma dose pequena de radiação; faz só as necessárias.",
+  "q": "Quem descobriu os raios X?",
+  "a": "Wilhelm Röntgen, em 1895.",
+  "x": null,
+  "d": [
+   "Röntgen recebeu o primeiro Prémio Nobel da Física, em 1901.",
+   "Recusou patentear a descoberta, para que todos a pudessem usar.",
+   "No início, não se conheciam os perigos da radiação, e houve muitas queimaduras."
+  ],
+  "r": [
+   "Tema: radiologia",
+   "Tema: radiação"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b18-pi2",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · pioneiros",
+  "t": "Um português ganhou o Nobel da Medicina",
+  "b": "Egas Moniz recebeu o Prémio Nobel da Medicina em 1949, pela leucotomia, uma cirurgia ao cérebro para doenças mentais. Antes, tinha desenvolvido a angiografia cerebral, que ainda se usa.",
+  "p": "Repara que a mesma pessoa pode ter contribuições duradouras e outras muito criticadas.",
+  "q": "Por que procedimento recebeu Egas Moniz o Nobel em 1949?",
+  "a": "Pela leucotomia pré-frontal.",
+  "x": null,
+  "d": [
+   "A angiografia cerebral, de 1927, permitiu ver os vasos sanguíneos do cérebro com contraste e raios X.",
+   "A leucotomia, e a lobotomia que dela derivou, foi abandonada por causar danos graves.",
+   "Há quem defenda que o Nobel seja revisto, mas a Fundação Nobel nunca retirou prémios."
+  ],
+  "r": [
+   "Tema: angiografia",
+   "Tema: história da psiquiatria"
+  ],
+  "m": "brain",
+  "ver": true
+ },
+ {
+  "id": "b18-pi3",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · pioneiros",
+  "t": "O estetoscópio nasceu de um papel enrolado",
+  "b": "Em 1816, o médico francês René Laennec, constrangido por encostar o ouvido ao peito de uma doente, enrolou papel num tubo e ouviu o coração melhor do que nunca. Criou depois o estetoscópio de madeira.",
+  "p": "Repara que muitas invenções nascem de constrangimentos práticos.",
+  "q": "Quem inventou o estetoscópio?",
+  "a": "René Laennec, em 1816.",
+  "x": null,
+  "d": [
+   "O nome vem do grego e significa ver o peito.",
+   "Laennec descreveu muitos sons pulmonares e cardíacos que ainda se usam no diagnóstico.",
+   "O estetoscópio de dois tubos, para os dois ouvidos, surgiu mais tarde."
+  ],
+  "r": [
+   "Tema: exame físico",
+   "Tema: René Laennec"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b18-pi4",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · pioneiros",
+  "t": "Florence Nightingale salvou vidas com gráficos",
+  "b": "Na Guerra da Crimeia, Florence Nightingale mostrou que a maioria dos soldados morria de doenças evitáveis e não de ferimentos. Usou gráficos inovadores para convencer o governo a melhorar a higiene.",
+  "p": "Usa um gráfico simples para mostrar um problema em vez de muitas tabelas.",
+  "q": "Que ferramenta usou Florence Nightingale para convencer o governo britânico?",
+  "a": "Gráficos estatísticos.",
+  "x": null,
+  "d": [
+   "Os seus gráficos de área polar ficaram conhecidos como diagramas de rosa.",
+   "Foi a primeira mulher eleita para a Real Sociedade de Estatística, em 1858.",
+   "É considerada a fundadora da enfermagem moderna."
+  ],
+  "r": [
+   "Tema: visualização de dados",
+   "Tema: enfermagem"
+  ],
+  "m": "quad",
+  "ver": true
+ },
+ {
+  "id": "b18-md1",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · medicina moderna",
+  "t": "Rosalind Franklin fotografou a forma do ADN",
+  "b": "A estrutura em dupla hélice do ADN foi publicada por Watson e Crick em 1953. Uma fotografia de raios X tirada no laboratório de Rosalind Franklin foi decisiva, e foi-lhes mostrada sem o seu conhecimento.",
+  "p": "Lê sobre a Fotografia 51, a imagem que revelou a forma do ADN.",
+  "q": "Que cientista fez a investigação por trás da Fotografia 51?",
+  "a": "Rosalind Franklin.",
+  "x": null,
+  "d": [
+   "Franklin morreu em 1958, aos 37 anos, antes do Nobel de 1962, que não se dá a título póstumo.",
+   "Watson, Crick e Maurice Wilkins receberam o prémio.",
+   "Hoje Franklin é reconhecida como figura central da descoberta."
+  ],
+  "r": [
+   "Livro: A Dupla Hélice · James Watson",
+   "Tema: Rosalind Franklin"
+  ],
+  "m": "link",
+  "ver": true
+ },
+ {
+  "id": "b18-md2",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · medicina moderna",
+  "t": "O juramento de Hipócrates tem mais de dois mil anos",
+  "b": "O juramento atribuído a Hipócrates, médico grego, é uma das primeiras declarações de ética médica. Os médicos fazem hoje versões modernas, como a Declaração de Genebra.",
+  "p": "Repara que a ética médica evoluiu, mas mantém princípios antigos.",
+  "q": "Que princípio central se associa à ética hipocrática?",
+  "a": "Não causar dano ao doente.",
+  "x": null,
+  "d": [
+   "A frase «primeiro, não prejudicar» não está no texto original, embora siga o seu espírito.",
+   "Hipócrates defendia que as doenças tinham causas naturais, não divinas.",
+   "A Declaração de Genebra, da Associação Médica Mundial, foi adotada em 1948."
+  ],
+  "r": [
+   "Tema: ética médica",
+   "Tema: Declaração de Genebra"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b18-md3",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · medicina moderna",
+  "t": "Uma tesoura molecular editou genes e ganhou o Nobel",
+  "b": "A técnica CRISPR-Cas9 permite cortar e editar o ADN com precisão. Emmanuelle Charpentier e Jennifer Doudna receberam o Nobel da Química em 2020 por a desenvolverem.",
+  "p": "Acompanha os primeiros tratamentos com CRISPR, como os da anemia falciforme.",
+  "q": "Quem recebeu o Nobel da Química de 2020 pela técnica CRISPR?",
+  "a": "Emmanuelle Charpentier e Jennifer Doudna.",
+  "x": null,
+  "d": [
+   "A técnica vem de um sistema de defesa das bactérias contra vírus.",
+   "Em 2023 foi aprovado o primeiro tratamento com CRISPR, para a anemia falciforme.",
+   "A edição de embriões humanos levanta grandes questões éticas."
+  ],
+  "r": [
+   "Livro: The Code Breaker · Walter Isaacson",
+   "Tema: edição genética"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b18-md4",
+  "k": "medicina-e-descobertas",
+  "s": "Medicina · medicina moderna",
+  "t": "As vacinas de ARN mensageiro chegaram depois de décadas de investigação",
+  "b": "As vacinas de ARN mensageiro contra a covid-19 foram desenvolvidas em menos de um ano, mas assentaram em décadas de investigação. Katalin Karikó e Drew Weissman receberam o Nobel da Medicina em 2023.",
+  "p": "Lembra-te de que avanços rápidos costumam ter longas histórias por trás.",
+  "q": "Quem recebeu o Nobel da Medicina de 2023 pelas bases das vacinas de ARN mensageiro?",
+  "a": "Katalin Karikó e Drew Weissman.",
+  "x": null,
+  "d": [
+   "Karikó trabalhou anos com pouco financiamento e chegou a ser despromovida.",
+   "As vacinas dão às células instruções temporárias para produzir uma proteína do vírus.",
+   "A tecnologia está a ser estudada para outras doenças, incluindo alguns cancros."
+  ],
+  "r": [
+   "Tema: vacinas de ARN",
+   "Tema: Katalin Karikó"
+  ],
+  "m": "sprout",
+  "ver": true
+ }
+]

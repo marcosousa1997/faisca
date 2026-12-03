@@ -1,0 +1,712 @@
+[
+ {
+  "id": "b02-ap1",
+  "k": "liv",
+  "s": "A Arte de Pensar Claramente · Rolf Dobelli",
+  "t": "Os sobreviventes contam uma história enganadora",
+  "b": "Vemos os casos de sucesso e não os milhares que falharam pelo caminho. Por isso sobrestimamos as hipóteses de sucesso de quem segue o mesmo caminho.",
+  "p": "Antes de copiar uma receita de sucesso, procura quantos a seguiram e falharam.",
+  "q": "O que é o viés do sobrevivente?",
+  "a": "Tirar conclusões só dos casos que sobreviveram, ignorando os que falharam.",
+  "x": null,
+  "d": [
+   "Dobelli dá o exemplo de músicos e empresários famosos: por cada um, há muitos com o mesmo talento que ninguém conhece.",
+   "O exemplo clássico vem da Segunda Guerra: o estatístico Abraham Wald notou que os aviões que voltavam com buracos mostravam onde um avião podia ser atingido e sobreviver. Era preciso reforçar as zonas sem buracos, porque os aviões atingidos aí não voltavam.",
+   "Livros de gestão que estudam só empresas bem-sucedidas caem muitas vezes neste erro."
+  ],
+  "r": [
+   "Livro: O Cisne Negro · Nassim Taleb",
+   "Tema: Abraham Wald e os aviões"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b02-ap2",
+  "k": "liv",
+  "s": "A Arte de Pensar Claramente · Rolf Dobelli",
+  "t": "O corpo do nadador não vem da natação",
+  "b": "Os nadadores profissionais têm aquele corpo em parte porque foram selecionados por ele, não só por treinarem. Dobelli chama a isto a ilusão do corpo do nadador.",
+  "p": "Antes de atribuir um resultado a uma escola, produto ou método, pergunta quem é que o escolheu à partida.",
+  "q": "O que é a ilusão do corpo do nadador?",
+  "a": "Confundir um fator de seleção com um resultado.",
+  "x": null,
+  "d": [
+   "Dobelli usa o exemplo de universidades de prestígio: os seus alunos já eram muito bons antes de entrar.",
+   "O mesmo acontece com anúncios de cosméticos que usam modelos com pele perfeita.",
+   "Em estatística, chama-se a isto efeito de seleção, e é uma das razões por que se fazem estudos com grupos sorteados ao acaso."
+  ],
+  "r": [
+   "Tema: viés de seleção",
+   "Tema: ensaios aleatorizados"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b02-ap3",
+  "k": "liv",
+  "s": "A Arte de Pensar Claramente · Rolf Dobelli",
+  "t": "O contraste distorce o que achamos caro ou barato",
+  "b": "Uma coisa parece maior, melhor ou mais barata quando vem a seguir a outra pior ou mais cara. O nosso julgamento é relativo, não absoluto.",
+  "p": "Avalia um preço pelo valor em si e não pelo desconto que te mostram.",
+  "q": "O que é o efeito de contraste?",
+  "a": "Julgar algo em comparação com o que veio antes, e não pelo seu valor.",
+  "x": null,
+  "d": [
+   "Dobelli dá o exemplo de quem paga 50 euros por um extra num carro de 30 mil sem pensar, mas regateia 50 euros noutra compra pequena.",
+   "Os vendedores mostram muitas vezes primeiro o produto mais caro, para os outros parecerem baratos.",
+   "O efeito também funciona com pessoas: alguém parece mais atraente ou competente ao lado de outros menos."
+  ],
+  "r": [
+   "Livro: Previsivelmente Irracional · Dan Ariely",
+   "Tema: ancoragem"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b02-ap4",
+  "k": "liv",
+  "s": "A Arte de Pensar Claramente · Rolf Dobelli",
+  "t": "Ler muitas notícias raramente te torna mais informado",
+  "b": "Dobelli defende que a maior parte das notícias é irrelevante para a nossa vida e dá uma falsa sensação de compreensão. Propõe trocar notícias diárias por livros e artigos longos.",
+  "p": "Durante uma semana, troca o tempo das notícias por um artigo longo ou um capítulo de livro.",
+  "q": "Porque critica Dobelli o consumo de notícias?",
+  "a": "Porque são quase sempre irrelevantes, focam o sensacional e dão uma falsa sensação de compreensão.",
+  "x": null,
+  "d": [
+   "Dobelli desenvolveu a ideia num livro próprio, dedicado só a este tema.",
+   "As notícias favorecem o raro e o dramático, o que alimenta a heurística da disponibilidade.",
+   "A crítica comum é que algumas notícias importam mesmo, por exemplo sobre leis, saúde pública ou o sítio onde vives."
+  ],
+  "r": [
+   "Livro: Stop Reading the News · Rolf Dobelli",
+   "Livro: Factfulness · Hans Rosling"
+  ],
+  "m": "mail",
+  "ver": true
+ },
+ {
+  "id": "b02-oc1",
+  "k": "mod",
+  "s": "Modelo mental · Navalha de Occam",
+  "t": "Entre duas explicações, prefere a que precisa de menos suposições",
+  "b": "A navalha de Occam sugere escolher a explicação com menos pressupostos, quando as duas explicam igualmente bem. Não diz que a mais simples é sempre a verdadeira.",
+  "p": "Perante uma avaria ou um problema, testa primeiro as causas mais simples.",
+  "q": "O que recomenda a navalha de Occam?",
+  "a": "Preferir a explicação com menos suposições, se ambas explicarem os factos igualmente bem.",
+  "x": null,
+  "d": [
+   "O princípio tem o nome de Guilherme de Ockham, um frade franciscano inglês do século XIV, embora a formulação famosa sobre não multiplicar entidades seja posterior.",
+   "Na ciência, é um critério de preferência e não uma prova: uma teoria simples tem de ser testada como qualquer outra.",
+   "Uma explicação mais simples também é mais fácil de refutar, o que ajuda a avançar."
+  ],
+  "r": [
+   "Tema: princípio da parcimónia",
+   "Livro: A Lógica da Pesquisa Científica · Karl Popper"
+  ],
+  "m": "yes",
+  "ver": true
+ },
+ {
+  "id": "b02-oc2",
+  "k": "mod",
+  "s": "Modelo mental · Navalha de Occam",
+  "t": "Se ouves cascos, pensa em cavalos e não em zebras",
+  "b": "Na medicina, ensina-se a considerar primeiro as causas comuns de um sintoma antes das raras. É uma aplicação prática da navalha de Occam.",
+  "p": "Quando tiveres um sintoma ou uma avaria, começa pelas causas mais frequentes.",
+  "q": "O que significa «pensa em cavalos, não em zebras» na medicina?",
+  "a": "Considerar primeiro as causas mais comuns antes das raras.",
+  "x": null,
+  "d": [
+   "A frase é atribuída ao médico americano Theodore Woodward, nos anos 1940.",
+   "Os médicos chamam zebra a um diagnóstico raro. Existem, e por isso não se pode excluí-los sempre.",
+   "Em doenças raras, os doentes adotaram a zebra como símbolo, para lembrar que às vezes o diagnóstico raro é o certo."
+  ],
+  "r": [
+   "Tema: raciocínio diagnóstico",
+   "Tema: doenças raras"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b02-oc3",
+  "k": "mod",
+  "s": "Modelo mental · Navalha de Occam",
+  "t": "Teorias da conspiração costumam precisar de demasiadas suposições",
+  "b": "Uma conspiração gigante exige que muitas pessoas guardem segredo durante muito tempo. Quanto mais pressupostos, menos provável a explicação.",
+  "p": "Perante uma teoria surpreendente, conta quantas pessoas teriam de mentir para ela ser verdade.",
+  "q": "Porque é a navalha de Occam útil perante teorias da conspiração?",
+  "a": "Porque essas teorias exigem muitas suposições, como o silêncio de muitas pessoas.",
+  "x": null,
+  "d": [
+   "Explicações mais simples, como erro ou acaso, costumam explicar os mesmos factos com menos pressupostos.",
+   "Algumas conspirações foram reais, por isso o critério é de probabilidade e não de certeza.",
+   "O físico David Grimes publicou em 2016 um modelo que estima quanto tempo uma conspiração pode durar antes de alguém falar."
+  ],
+  "r": [
+   "Tema: navalha de Hanlon",
+   "Livro: O Mundo Assombrado pelos Demónios · Carl Sagan"
+  ],
+  "m": "iceberg",
+  "ver": true
+ },
+ {
+  "id": "b02-oc4",
+  "k": "mod",
+  "s": "Modelo mental · Navalha de Occam",
+  "t": "Simples demais também é um erro",
+  "b": "A navalha de Occam não justifica explicações que ignoram factos. Uma explicação tem de dar conta de tudo o que se observa, e só depois se escolhe a mais simples.",
+  "p": "Antes de escolher a explicação mais simples, confirma que ela explica todos os dados.",
+  "q": "Qual é o limite da navalha de Occam?",
+  "a": "Só se aplica entre explicações que expliquem os factos igualmente bem.",
+  "x": null,
+  "d": [
+   "A mecânica quântica e a relatividade são mais complicadas do que a física de Newton, mas explicam fenómenos que Newton não explica.",
+   "O erro oposto é a simplificação excessiva, por exemplo explicar crises económicas por uma única causa.",
+   "Os modelos estatísticos têm o mesmo dilema: um modelo simples demais erra, um complexo demais ajusta-se ao ruído."
+  ],
+  "r": [
+   "Tema: sobreajustamento em estatística",
+   "Livro: O Sinal e o Ruído · Nate Silver"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b02-in1",
+  "k": "mod",
+  "s": "Modelo mental · Inversão",
+  "t": "Para resolver um problema, pensa ao contrário",
+  "b": "Em vez de perguntar como ter sucesso, pergunta o que garantiria o fracasso, e evita-o. O matemático Carl Jacobi aconselhava inverter, inverter sempre.",
+  "p": "Escreve três coisas que fariam o teu projeto falhar e como as vais evitar.",
+  "q": "Em que consiste a inversão como modelo mental?",
+  "a": "Pensar no que levaria ao fracasso para o evitar, em vez de só no que leva ao sucesso.",
+  "x": null,
+  "d": [
+   "Carl Jacobi, matemático alemão do século XIX, usava a inversão para resolver problemas matemáticos difíceis.",
+   "Charlie Munger, sócio de Warren Buffett, popularizou a ideia nos negócios e na vida.",
+   "É muitas vezes mais fácil identificar o que é claramente mau do que o que é ótimo."
+  ],
+  "r": [
+   "Livro: Poor Charlie's Almanack · Charlie Munger",
+   "Tema: pré-mortem"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b02-in2",
+  "k": "mod",
+  "s": "Modelo mental · Inversão",
+  "t": "Diz-me onde vou morrer, para nunca lá ir",
+  "b": "A frase, que Munger gostava de repetir, resume a inversão: saber o que evitar pode valer mais do que saber o que procurar. Evitar grandes erros já leva muito longe.",
+  "p": "Faz uma lista do que queres evitar este ano e cola-a num sítio visível.",
+  "q": "Que ideia resume a frase de Munger sobre onde vai morrer?",
+  "a": "Que saber o que evitar é tão valioso como saber o que procurar.",
+  "x": null,
+  "d": [
+   "Munger disse que ele e Buffett ganharam muito por evitar ser estúpidos, em vez de tentar ser muito inteligentes.",
+   "A abordagem funciona bem em áreas com muita incerteza, onde é difícil prever o que vai resultar.",
+   "O risco é ficar tão focado em evitar erros que não se arrisca nada."
+  ],
+  "r": [
+   "Livro: Poor Charlie's Almanack · Charlie Munger",
+   "Livro: A Psicologia do Dinheiro · Morgan Housel"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b02-in3",
+  "k": "mod",
+  "s": "Modelo mental · Inversão",
+  "t": "A receita para a infelicidade garantida",
+  "b": "Num discurso de 1986, Munger listou formas garantidas de ser infeliz: inveja, ressentimento, depender de químicos, não ser fiável e não aprender com os erros dos outros. Evitá-las é meio caminho.",
+  "p": "Escolhe um item da lista de Munger que reconheces em ti e decide uma forma de o reduzir.",
+  "q": "Que exemplos deu Munger de receitas para a infelicidade?",
+  "a": "Inveja, ressentimento, depender de químicos, não ser fiável e não aprender com os erros dos outros.",
+  "x": null,
+  "d": [
+   "O discurso foi feito numa cerimónia de fim de curso de uma escola em Los Angeles, a Harvard School.",
+   "Munger inspirou-se num discurso do humorista Johnny Carson, que também usava a inversão.",
+   "A lista funciona como uma inversão das listas habituais de conselhos para ser feliz."
+  ],
+  "r": [
+   "Livro: Poor Charlie's Almanack · Charlie Munger",
+   "Tema: inveja e comparação social"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b02-in4",
+  "k": "mod",
+  "s": "Modelo mental · Inversão",
+  "t": "Melhorar muitas vezes é tirar, não acrescentar",
+  "b": "Nassim Taleb chama via negativa a melhorar removendo o que faz mal: um hábito, um compromisso, uma despesa. Tirar costuma ser mais seguro do que acrescentar.",
+  "p": "Escolhe uma coisa para deixar de fazer esta semana, em vez de uma para começar.",
+  "q": "O que é a via negativa, segundo Taleb?",
+  "a": "Melhorar retirando o que prejudica, em vez de acrescentar coisas novas.",
+  "x": null,
+  "d": [
+   "Taleb argumenta que sabemos mais sobre o que está errado do que sobre o que está certo.",
+   "Em saúde, deixar de fumar costuma ter mais efeito do que acrescentar suplementos.",
+   "Num estudo de 2021 na revista Nature, pessoas a quem se pedia que melhorassem algo tendiam a acrescentar elementos e esqueciam-se de que podiam retirar."
+  ],
+  "r": [
+   "Livro: Antifrágil · Nassim Taleb",
+   "Tema: subtrair para melhorar"
+  ],
+  "m": "yes",
+  "ver": true
+ },
+ {
+  "id": "b02-pl1",
+  "k": "cie",
+  "s": "Neurociência · plasticidade cerebral",
+  "t": "O cérebro dos taxistas de Londres muda com o treino",
+  "b": "Os taxistas de Londres têm de memorizar milhares de ruas. Um estudo de 2000 mostrou que tinham a parte posterior do hipocampo, ligada à memória espacial, maior do que a de outras pessoas.",
+  "p": "Aprende um percurso novo sem GPS e repara no esforço que ele exige da memória.",
+  "q": "O que mostrou o estudo com taxistas de Londres?",
+  "a": "Que a parte posterior do hipocampo era maior neles e crescia com os anos de experiência.",
+  "x": null,
+  "d": [
+   "O estudo foi feito pela neurocientista Eleanor Maguire, da University College London.",
+   "Um estudo posterior acompanhou formandos durante cerca de quatro anos e mostrou que o crescimento acontecia nos que passavam no exame, o que indica que vinha do treino.",
+   "Comparados com motoristas de autocarro, com o mesmo stress mas rotas fixas, só os taxistas mostravam esta diferença."
+  ],
+  "r": [
+   "Tema: hipocampo e memória espacial",
+   "Livro: O Cérebro que se Transforma · Norman Doidge"
+  ],
+  "m": "brain",
+  "ver": true,
+  "fonte": "https://pmc.ncbi.nlm.nih.gov/articles/PMC18253"
+ },
+ {
+  "id": "b02-pl2",
+  "k": "cie",
+  "s": "Neurociência · Donald Hebb",
+  "t": "Neurónios que disparam juntos ligam-se",
+  "b": "O psicólogo Donald Hebb propôs em 1949 que as ligações entre neurónios se reforçam quando são ativados ao mesmo tempo. É uma das bases da aprendizagem.",
+  "p": "Para fixar algo novo, liga-o a uma coisa que já sabes bem.",
+  "q": "Qual é a ideia central da regra de Hebb?",
+  "a": "As ligações entre neurónios reforçam-se quando são ativados em conjunto.",
+  "x": null,
+  "d": [
+   "A frase popular «neurónios que disparam juntos ligam-se» é uma simplificação da neurocientista Carla Shatz.",
+   "O fenómeno oposto também existe: ligações pouco usadas enfraquecem.",
+   "A repetição espaçada aproveita este mecanismo, reforçando as ligações em vários momentos."
+  ],
+  "r": [
+   "Tema: potenciação de longa duração",
+   "Tema: repetição espaçada"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b02-pl3",
+  "k": "cie",
+  "s": "Neurociência · reabilitação",
+  "t": "Depois de um AVC, o cérebro pode reaprender",
+  "b": "Áreas do cérebro podem assumir funções de zonas danificadas. Por isso a reabilitação intensiva depois de um AVC pode devolver movimentos e fala.",
+  "p": "Se alguém próximo tiver um AVC, informa-te cedo sobre a reabilitação disponível.",
+  "q": "Porque é a reabilitação importante depois de um AVC?",
+  "a": "Porque a prática intensiva ajuda outras áreas do cérebro a assumir funções perdidas.",
+  "x": null,
+  "d": [
+   "A terapia de restrição, desenvolvida por Edward Taub, obriga a usar o braço afetado imobilizando o outro.",
+   "A recuperação costuma ser mais rápida nos primeiros meses, mas pode continuar durante anos.",
+   "Em Portugal, sinais como boca ao lado, falta de força num braço ou dificuldade em falar justificam ligar logo para o 112."
+  ],
+  "r": [
+   "Tema: sinais de AVC",
+   "Livro: O Cérebro que se Transforma · Norman Doidge"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b02-pl4",
+  "k": "cie",
+  "s": "Neurociência · desenvolvimento",
+  "t": "Algumas capacidades aprendem-se melhor em certas idades",
+  "b": "Há períodos sensíveis em que o cérebro aprende certas coisas com mais facilidade, como os sons de uma língua na infância. Mais tarde continua a aprender, mas com mais esforço.",
+  "p": "Se tens filhos, expõe-nos a línguas e música desde cedo, sem pressão.",
+  "q": "O que é um período sensível no desenvolvimento do cérebro?",
+  "a": "Uma fase em que certas aprendizagens são mais fáceis.",
+  "x": null,
+  "d": [
+   "Os bebés distinguem os sons de todas as línguas, mas ao fim do primeiro ano tornam-se mais sensíveis aos da língua que ouvem.",
+   "Aprender uma língua em adulto é possível, mas o sotaque nativo é mais difícil.",
+   "Se nascem novos neurónios no cérebro adulto humano é ainda um tema debatido entre investigadores."
+  ],
+  "r": [
+   "Tema: aquisição da linguagem",
+   "Livro: Como Aprendemos · Stanislas Dehaene"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b02-tl1",
+  "k": "his",
+  "s": "História · Terramoto de 1755",
+  "t": "O terramoto de Lisboa aconteceu num dia de festa",
+  "b": "O sismo atingiu Lisboa a 1 de novembro de 1755, Dia de Todos os Santos, por volta das 9h40. Muitas pessoas estavam nas igrejas, que desabaram e arderam com as velas acesas.",
+  "p": "Na próxima visita à Baixa ou ao Carmo, procura os sinais do terramoto.",
+  "q": "Em que dia e a que hora aconteceu o terramoto de 1755?",
+  "a": "A 1 de novembro de 1755, por volta das 9h40.",
+  "x": "A magnitude é estimada a partir dos relatos e dos danos, e os estudos variam entre cerca de 7,7 e 9.",
+  "d": [
+   "O sismo foi seguido de um tsunami e de incêndios que duraram vários dias.",
+   "O número de mortos é incerto: as estimativas vão de cerca de 10 mil a mais de 40 mil em Lisboa.",
+   "As ruínas do Convento do Carmo foram mantidas sem telhado e são hoje um museu."
+  ],
+  "r": [
+   "Livro: The Last Day · Nicholas Shrady",
+   "Tema: Convento do Carmo"
+  ],
+  "m": "quake",
+  "ver": true,
+  "fonte": "https://www.wikiwand.com/en/articles/Earthquake_of_1755"
+ },
+ {
+  "id": "b02-tl2",
+  "k": "his",
+  "s": "História · Terramoto de 1755",
+  "t": "A Baixa Pombalina foi desenhada para resistir a sismos",
+  "b": "Na reconstrução, os edifícios ganharam a gaiola pombalina, uma estrutura de madeira dentro das paredes que se deforma sem ruir. As ruas ficaram largas e em grelha.",
+  "p": "Na Baixa, repara na regularidade das fachadas e das ruas.",
+  "q": "O que é a gaiola pombalina?",
+  "a": "Uma estrutura de madeira em cruz dentro das paredes para resistir aos sismos.",
+  "x": null,
+  "d": [
+   "A reconstrução foi dirigida pelo Marquês de Pombal, com os engenheiros Manuel da Maia, Eugénio dos Santos e Carlos Mardel.",
+   "Os modelos de madeira foram testados com tropas a marchar à volta, para simular um sismo.",
+   "Foi um dos primeiros exemplos de construção pensada para resistir a sismos na Europa."
+  ],
+  "r": [
+   "Tema: Marquês de Pombal",
+   "Tema: engenharia sísmica"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b02-tl3",
+  "k": "his",
+  "s": "História · Terramoto de 1755",
+  "t": "O terramoto abalou também a filosofia europeia",
+  "b": "A destruição de Lisboa num dia santo levou pensadores a perguntar como um Deus bom permitia tal desgraça. Voltaire escreveu um poema sobre o desastre e satirizou o otimismo em Cândido.",
+  "p": "Lê o episódio de Lisboa em Cândido, de Voltaire: são poucas páginas.",
+  "q": "Que obra de Voltaire satiriza o otimismo e refere o terramoto de Lisboa?",
+  "a": "Cândido.",
+  "x": null,
+  "d": [
+   "Voltaire atacava a ideia de Leibniz de que vivemos no melhor dos mundos possíveis.",
+   "Rousseau respondeu a Voltaire, lembrando que a culpa era também das casas altas e da cidade densa.",
+   "Kant escreveu vários textos sobre as causas naturais dos sismos depois de 1755."
+  ],
+  "r": [
+   "Livro: Cândido · Voltaire",
+   "Tema: problema do mal"
+  ],
+  "m": "board",
+  "ver": true
+ },
+ {
+  "id": "b02-tl4",
+  "k": "his",
+  "s": "História · Terramoto de 1755",
+  "t": "O tsunami de 1755 chegou ao outro lado do Atlântico",
+  "b": "As ondas atingiram Lisboa, o Algarve, Cádis e Marrocos, e chegaram horas depois às Caraíbas. No Tejo, muitos sobreviventes que fugiram para a margem foram apanhados pelas ondas.",
+  "p": "Se estiveres na costa e sentires um sismo forte, afasta-te do mar para zonas altas.",
+  "q": "Até onde chegou o tsunami de 1755?",
+  "a": "À Península Ibérica, Marrocos e, horas depois, às Caraíbas.",
+  "x": null,
+  "d": [
+   "O epicentro terá sido no Atlântico, a sudoeste do Cabo de São Vicente.",
+   "No Algarve, cidades como Lagos sofreram muito com as ondas.",
+   "Hoje existe um sistema de alerta de tsunamis para o Atlântico Nordeste e o Mediterrâneo."
+  ],
+  "r": [
+   "Tema: tsunamis",
+   "Tema: risco sísmico em Portugal"
+  ],
+  "m": "quake",
+  "ver": true
+ },
+ {
+  "id": "b02-ia1",
+  "k": "cur",
+  "s": "Curiosidade · invenções por acidente",
+  "t": "A penicilina nasceu de uma placa contaminada",
+  "b": "Em 1928, Alexander Fleming voltou de férias e viu que um bolor tinha matado as bactérias numa placa de laboratório. Esse bolor produzia penicilina.",
+  "p": "Quando algo correr mal num projeto, pergunta se o erro mostra alguma coisa útil.",
+  "q": "Como descobriu Fleming a penicilina?",
+  "a": "Ao reparar que um bolor tinha matado bactérias numa placa contaminada.",
+  "x": null,
+  "d": [
+   "Fleming não conseguiu produzi-la em quantidade. Foram Howard Florey e Ernst Chain que, nos anos 1940, a transformaram num medicamento.",
+   "Os três receberam o Prémio Nobel da Medicina em 1945.",
+   "Fleming avisou logo que o mau uso dos antibióticos podia criar bactérias resistentes."
+  ],
+  "r": [
+   "Tema: resistência aos antibióticos",
+   "Tema: serendipidade na ciência"
+  ],
+  "m": "bug",
+  "ver": true
+ },
+ {
+  "id": "b02-ia2",
+  "k": "cur",
+  "s": "Curiosidade · invenções por acidente",
+  "t": "O micro-ondas nasceu de um chocolate derretido",
+  "b": "Em 1945, o engenheiro Percy Spencer trabalhava com equipamento de radar quando reparou que uma barra de chocolate no bolso tinha derretido. Testou depois com pipocas e ovos.",
+  "p": "Repara em coisas estranhas no teu trabalho: às vezes são o início de uma boa ideia.",
+  "q": "Que observação levou à invenção do micro-ondas?",
+  "a": "Uma barra de chocolate que derreteu no bolso de Percy Spencer junto a um radar.",
+  "x": null,
+  "d": [
+   "Spencer trabalhava na empresa Raytheon com magnetrões, os tubos que geram as micro-ondas dos radares.",
+   "O primeiro forno, de 1947, chamava-se Radarange, tinha quase a altura de uma pessoa e pesava mais de 300 quilos.",
+   "Os fornos domésticos só se tornaram comuns nos anos 1970 e 1980."
+  ],
+  "r": [
+   "Tema: radar na Segunda Guerra",
+   "Tema: serendipidade na ciência"
+  ],
+  "m": "ray",
+  "ver": true,
+  "fonte": "https://physicsworld.com/a/from-post-it-notes-to-microwaves-why-serendipity-lies-at-the-heart-of-innovation/"
+ },
+ {
+  "id": "b02-ia3",
+  "k": "cur",
+  "s": "Curiosidade · invenções por acidente",
+  "t": "Os post-it nasceram de uma cola que falhou",
+  "b": "Em 1968, Spencer Silver, da 3M, criou uma cola fraca que não servia para o que procurava. Anos depois, o colega Art Fry usou-a para marcadores que não caíam do livro de cânticos.",
+  "p": "Guarda as ideias que não resultaram: podem servir para outro problema.",
+  "q": "Quem criou a cola dos post-it e quem lhes encontrou uso?",
+  "a": "Spencer Silver criou a cola; Art Fry teve a ideia dos marcadores.",
+  "x": null,
+  "d": [
+   "Fry cantava num coro e os papéis que marcavam as páginas caíam-lhe sempre.",
+   "A 3M lançou os post-it em todo o mercado americano em 1980.",
+   "A história mostra que uma invenção pode esperar anos pelo problema certo."
+  ],
+  "r": [
+   "Tema: inovação nas empresas",
+   "Tema: serendipidade"
+  ],
+  "m": "mail",
+  "ver": true,
+  "fonte": "https://lemelson.mit.edu/resources/art-fry-spencer-silver"
+ },
+ {
+  "id": "b02-ia4",
+  "k": "cur",
+  "s": "Curiosidade · invenções por acidente",
+  "t": "O velcro foi copiado de uma planta que se agarrava ao cão",
+  "b": "O engenheiro suíço George de Mestral reparou, depois de um passeio, nos frutos de bardana presos ao pelo do cão. Ao microscópio, viu pequenos ganchos, e criou o velcro.",
+  "p": "Observa a natureza com atenção: muitas soluções técnicas foram copiadas dela.",
+  "q": "Que planta inspirou o velcro?",
+  "a": "A bardana, cujos frutos têm pequenos ganchos.",
+  "x": null,
+  "d": [
+   "De Mestral fez o passeio nos anos 1940 e patenteou a invenção nos anos 1950.",
+   "O nome vem do francês velours, veludo, e crochet, gancho.",
+   "Copiar soluções da natureza chama-se biomimética, e inclui exemplos como comboios inspirados no bico do guarda-rios."
+  ],
+  "r": [
+   "Tema: biomimética",
+   "Livro: Biomimicry · Janine Benyus"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b02-pm1",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · teoria da autodeterminação",
+  "t": "Três necessidades alimentam a motivação",
+  "b": "Edward Deci e Richard Ryan defendem que nos motivamos mais quando sentimos autonomia, competência e ligação aos outros. Sem elas, dependemos de prémios e castigos.",
+  "p": "Numa tarefa que custa, pergunta qual das três falta: escolha, sensação de progresso ou ligação a alguém.",
+  "q": "Que três necessidades descreve a teoria da autodeterminação?",
+  "a": "Autonomia, competência e relação com os outros.",
+  "x": null,
+  "d": [
+   "A teoria foi desenvolvida a partir dos anos 1970 e 1980 e é das mais estudadas em psicologia da motivação.",
+   "No trabalho, dar margem de escolha sobre como fazer uma tarefa tende a aumentar o empenho.",
+   "Na educação, explicar porque uma tarefa importa ajuda os alunos a sentirem-na como sua."
+  ],
+  "r": [
+   "Livro: Drive · Daniel Pink",
+   "Tema: motivação intrínseca"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b02-pm2",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · Lepper, Greene e Nisbett",
+  "t": "Prometer um prémio pode matar o gosto por uma atividade",
+  "b": "Num estudo de 1973, crianças que gostavam de desenhar e a quem se prometeu um prémio por desenhar passaram depois a desenhar menos por iniciativa própria. As que não esperavam prémio mantiveram o interesse.",
+  "p": "Se alguém já gosta de uma atividade, elogia em vez de pagar por ela.",
+  "q": "O que mostrou o estudo dos marcadores com crianças?",
+  "a": "Que um prémio esperado pode reduzir o interesse por uma atividade de que já se gostava.",
+  "x": null,
+  "d": [
+   "Ao efeito chama-se sobrejustificação: a pessoa passa a ver a atividade como meio para o prémio.",
+   "As crianças que receberam o prémio de surpresa não perderam o interesse.",
+   "O efeito não é universal: prémios para tarefas aborrecidas ou elogios sinceros não têm o mesmo resultado."
+  ],
+  "r": [
+   "Livro: Drive · Daniel Pink",
+   "Tema: efeito de sobrejustificação"
+  ],
+  "m": "gift",
+  "ver": true,
+  "fonte": "https://bingschool.stanford.edu/news/mark-lepper-intrinsic-motivation-extrinsic-motivation-and-process-learning"
+ },
+ {
+  "id": "b02-pm3",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · replicação",
+  "t": "A força de vontade talvez não se gaste como uma bateria",
+  "b": "A ideia de que o autocontrolo se esgota com o uso foi muito popular. Mas um grande estudo em vários laboratórios, em 2016, encontrou um efeito quase nulo.",
+  "p": "Em vez de contares com força de vontade, muda o ambiente para precisares menos dela.",
+  "q": "O que aconteceu à teoria do esgotamento do ego quando foi testada em muitos laboratórios?",
+  "a": "O efeito encontrado foi quase nulo.",
+  "x": null,
+  "d": [
+   "A teoria nasceu de experiências de Roy Baumeister nos anos 1990, como resistir a bolachas antes de um puzzle.",
+   "O caso tornou-se um exemplo da crise de replicação na psicologia.",
+   "Há sinais de que acreditar que a força de vontade se esgota pode, por si, influenciar o cansaço."
+  ],
+  "r": [
+   "Tema: crise de replicação",
+   "Livro: Hábitos Atómicos · James Clear"
+  ],
+  "m": "bounce",
+  "ver": true
+ },
+ {
+  "id": "b02-pm4",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · Peter Gollwitzer",
+  "t": "Planos «se… então» ajudam a cumprir intenções",
+  "b": "Decidir antes quando e onde vais agir, no formato se acontecer X, faço Y, aumenta a probabilidade de agir. O psicólogo Peter Gollwitzer chamou-lhes intenções de implementação.",
+  "p": "Escreve um plano: se for segunda-feira às 19h, então vou correr.",
+  "q": "O que são intenções de implementação?",
+  "a": "Planos no formato «se… então» que ligam uma ação a uma situação concreta.",
+  "x": null,
+  "d": [
+   "Uma revisão de muitos estudos, de 2006, concluiu que estes planos têm um efeito médio a grande no cumprimento de objetivos.",
+   "Funcionam porque a situação passa a lembrar a ação, sem depender de te lembrares.",
+   "Também servem para obstáculos: se tiver vontade de petiscar, bebo água."
+  ],
+  "r": [
+   "Livro: Hábitos Atómicos · James Clear",
+   "Tema: empilhar hábitos"
+  ],
+  "m": "tray",
+  "ver": true
+ },
+ {
+  "id": "b02-pf1",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · adaptação hedónica",
+  "t": "Habituamo-nos depressa às coisas boas",
+  "b": "Depois de uma promoção, de uma casa nova ou de um carro, a alegria tende a desaparecer em poucos meses. Os psicólogos chamam a isto adaptação hedónica.",
+  "p": "Antes de uma compra grande, pergunta se ainda a vais valorizar daqui a seis meses.",
+  "q": "O que é a adaptação hedónica?",
+  "a": "A tendência para voltar ao nível habitual de felicidade depois de mudanças boas ou más.",
+  "x": null,
+  "d": [
+   "Um estudo de 1978 comparou vencedores da lotaria com outras pessoas e não encontrou grandes diferenças de felicidade algum tempo depois.",
+   "A adaptação não é total para tudo: estudos posteriores mostram que o desemprego e algumas doenças deixam marcas duradouras.",
+   "Variar e saborear as coisas boas, por exemplo com pausas, ajuda a abrandar a adaptação."
+  ],
+  "r": [
+   "Livro: Tropeçar na Felicidade · Daniel Gilbert",
+   "Tema: comparação social"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b02-pf2",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · Van Boven e Gilovich",
+  "t": "Experiências tendem a fazer-nos mais felizes do que objetos",
+  "b": "Estudos de Leaf Van Boven e Thomas Gilovich, em 2003, sugerem que gastar em experiências, como viagens ou concertos, traz mais satisfação duradoura do que gastar em bens.",
+  "p": "Na próxima prenda, considera oferecer uma experiência.",
+  "q": "Segundo Van Boven e Gilovich, que tipo de compra tende a trazer mais felicidade?",
+  "a": "Experiências, mais do que objetos.",
+  "x": null,
+  "d": [
+   "As experiências tornam-se parte de quem somos e da história que contamos.",
+   "Também são mais difíceis de comparar com as dos outros, o que reduz a inveja.",
+   "Experiências partilhadas com outras pessoas parecem ter um efeito ainda maior."
+  ],
+  "r": [
+   "Tema: dinheiro e felicidade",
+   "Livro: Happy Money · Dunn e Norton"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b02-pf3",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · Kahneman, Killingsworth e Mellers",
+  "t": "Mais dinheiro costuma ajudar, mas não a toda a gente",
+  "b": "Em 2010, Kahneman e Deaton concluíram que o bem-estar diário estabilizava a partir de certo rendimento. Em 2021, Killingsworth não encontrou esse limite. Um estudo conjunto de 2023 concluiu que o limite só aparece nas pessoas mais infelizes.",
+  "p": "Pergunta-te o que te tornaria mais feliz além do dinheiro, como tempo ou relações.",
+  "q": "O que concluiu o estudo conjunto de 2023 sobre dinheiro e felicidade?",
+  "a": "Que a felicidade sobe com o rendimento para a maioria, mas estabiliza para os mais infelizes.",
+  "x": null,
+  "d": [
+   "Os dois investigadores, com ideias opostas, juntaram-se numa colaboração adversarial com uma árbitra, Barbara Mellers.",
+   "Para os mais infelizes, o bem-estar subia até cerca de 100 mil dólares anuais e depois parava.",
+   "A relação é com o logaritmo do rendimento: cada aumento tem de ser proporcionalmente maior para ter o mesmo efeito."
+  ],
+  "r": [
+   "Tema: colaboração adversarial",
+   "Livro: A Psicologia do Dinheiro · Morgan Housel"
+  ],
+  "m": "curve",
+  "ver": true,
+  "fonte": "https://knowledge.wharton.upenn.edu/article/does-money-buy-happiness-heres-what-the-research-says/"
+ },
+ {
+  "id": "b02-pf4",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · Estudo de Harvard sobre o Desenvolvimento Adulto",
+  "t": "As boas relações protegem a saúde e a felicidade",
+  "b": "O Estudo de Harvard acompanha pessoas desde 1938. Uma das conclusões mais fortes é que a qualidade das relações prevê melhor a felicidade e a saúde na velhice do que a riqueza ou a fama.",
+  "p": "Marca esta semana um encontro com alguém de quem gostas e que não vês há algum tempo.",
+  "q": "Que fator o Estudo de Harvard aponta como forte preditor de felicidade e saúde?",
+  "a": "A qualidade das relações próximas.",
+  "x": null,
+  "d": [
+   "O estudo começou com estudantes de Harvard e jovens de bairros pobres de Boston, e continua com os seus filhos.",
+   "O atual diretor, Robert Waldinger, tornou estes resultados conhecidos numa palestra TED muito vista.",
+   "O estudo é observacional, por isso mostra associações fortes, não prova de causa por si só."
+  ],
+  "r": [
+   "Livro: A Boa Vida · Waldinger e Schulz",
+   "Tema: solidão e saúde"
+  ],
+  "m": "hub",
+  "ver": true
+ }
+]

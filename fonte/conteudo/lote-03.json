@@ -1,0 +1,706 @@
+[
+ {
+  "id": "b03-sa1",
+  "k": "liv",
+  "s": "Sapiens · Yuval Noah Harari",
+  "t": "A agricultura deu mais comida, mas nem sempre vidas melhores",
+  "b": "Harari chama à Revolução Agrícola uma das maiores fraudes da história: permitiu sustentar mais pessoas, mas muitos agricultores trabalhavam mais e comiam pior do que os caçadores-recoletores.",
+  "p": "Pergunta-te se um avanço que adotaste te deu mais tempo ou só mais trabalho.",
+  "q": "Porque diz Harari que a Revolução Agrícola foi uma «fraude»?",
+  "a": "Porque aumentou a população, mas muitos viviam com mais trabalho, dieta pior e mais doenças.",
+  "x": null,
+  "d": [
+   "Com a agricultura vieram aldeias densas, animais domésticos e, com eles, novas doenças.",
+   "A tese é polémica: outros historiadores lembram que a agricultura permitiu cidades, escrita e especialização.",
+   "Harari usa a ideia para mostrar que o progresso da espécie não significa felicidade para cada indivíduo."
+  ],
+  "r": [
+   "Livro: Armas, Germes e Aço · Jared Diamond",
+   "Tema: Revolução Neolítica"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b03-sa2",
+  "k": "liv",
+  "s": "Sapiens · Yuval Noah Harari",
+  "t": "O dinheiro funciona porque todos confiamos nele",
+  "b": "Uma nota vale pouco como papel. Funciona porque milhões de pessoas acreditam que outras a vão aceitar. Para Harari, o dinheiro é o sistema de confiança mútua mais universal já criado.",
+  "p": "Repara que quase todo o teu dinheiro existe só como números numa conta.",
+  "q": "Segundo Harari, porque é que o dinheiro funciona?",
+  "a": "Porque assenta numa confiança partilhada por quase toda a gente.",
+  "x": null,
+  "d": [
+   "Ao longo da história usaram-se conchas, cevada, metais e papel como dinheiro.",
+   "O dinheiro permite cooperar com desconhecidos, mesmo de culturas e religiões diferentes.",
+   "Quando a confiança cai, como na hiperinflação, o dinheiro perde valor muito depressa."
+  ],
+  "r": [
+   "Livro: A Ascensão do Dinheiro · Niall Ferguson",
+   "Tema: inflação"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b03-sa3",
+  "k": "liv",
+  "s": "Sapiens · Yuval Noah Harari",
+  "t": "A ciência moderna começou por admitir ignorância",
+  "b": "Harari defende que a Revolução Científica nasceu de uma ideia nova: não sabemos as respostas importantes. Isso levou a observar, medir e testar, em vez de confiar só em textos antigos.",
+  "p": "Quando não souberes algo, diz «não sei» e procura como descobrir.",
+  "q": "Que atitude marca, segundo Harari, o início da Revolução Científica?",
+  "a": "A disposição para admitir que não sabemos.",
+  "x": null,
+  "d": [
+   "Os mapas da época mostram a mudança: os antigos enchiam os espaços vazios, os novos deixavam-nos em branco.",
+   "Essa curiosidade juntou-se ao dinheiro e aos impérios, que financiavam expedições e descobertas.",
+   "Para Harari, a ciência é um processo de dúvida, não uma lista de certezas."
+  ],
+  "r": [
+   "Livro: Uma Breve História do Tempo · Stephen Hawking",
+   "Tema: Revolução Científica"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b03-sa4",
+  "k": "liv",
+  "s": "Sapiens · Yuval Noah Harari",
+  "t": "Os humanos chegaram e os grandes animais desapareceram",
+  "b": "Pouco depois da chegada dos sapiens à Austrália e à América, muitos grandes animais extinguiram-se. Harari defende que os humanos tiveram um papel decisivo, embora o clima também seja apontado.",
+  "p": "Ao visitar um museu de história natural, procura os animais gigantes que já não existem.",
+  "q": "Que relação aponta Harari entre os humanos e a megafauna?",
+  "a": "Que a chegada dos sapiens coincidiu com a extinção de muitos grandes animais.",
+  "x": null,
+  "d": [
+   "Na Austrália desapareceram cangurus gigantes e grandes marsupiais; na América, mamutes, preguiças gigantes e cavalos nativos.",
+   "Os grandes animais reproduzem-se devagar, por isso uma caça moderada pode bastar para os extinguir.",
+   "O debate entre causas humanas e climáticas continua, e muitos cientistas apontam uma combinação das duas."
+  ],
+  "r": [
+   "Livro: A Sexta Extinção · Elizabeth Kolbert",
+   "Tema: megafauna"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b03-pp1",
+  "k": "mod",
+  "s": "Modelo mental · primeiros princípios",
+  "t": "Parte do que é verdade, não do que sempre se fez",
+  "b": "Pensar a partir de primeiros princípios é decompor um problema nas verdades básicas e reconstruir a solução daí. É o oposto de raciocinar por analogia, copiando o que outros fazem.",
+  "p": "Num problema difícil, escreve o que sabes de certeza e o que é só costume.",
+  "q": "O que é pensar a partir de primeiros princípios?",
+  "a": "Decompor um problema em verdades básicas e construir a solução a partir delas.",
+  "x": null,
+  "d": [
+   "Aristóteles descrevia um primeiro princípio como a base a partir da qual algo é conhecido.",
+   "Elon Musk popularizou a ideia ao explicar como estimou o custo das baterias pelo preço dos seus materiais.",
+   "É um método exigente: na maior parte das decisões, copiar o que funciona é mais rápido e suficiente."
+  ],
+  "r": [
+   "Tema: raciocínio por analogia",
+   "Livro: Metafísica · Aristóteles"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b03-pp2",
+  "k": "mod",
+  "s": "Modelo mental · primeiros princípios",
+  "t": "Pergunta «porquê» cinco vezes",
+  "b": "A técnica dos cinco porquês, usada na Toyota, procura a causa de um problema perguntando porquê várias vezes seguidas. Cada resposta leva um nível mais fundo.",
+  "p": "No próximo problema repetido, pergunta porquê até chegares a uma causa que possas mudar.",
+  "q": "Em que consiste a técnica dos cinco porquês?",
+  "a": "Perguntar porquê sucessivamente para chegar à causa de fundo de um problema.",
+  "x": null,
+  "d": [
+   "A técnica é atribuída a Sakichi Toyoda, fundador do grupo que deu origem à Toyota.",
+   "O número cinco é indicativo: às vezes bastam três, às vezes são precisos mais.",
+   "O risco é parar numa causa cómoda, como «erro humano», em vez de perguntar porque o sistema o permitiu."
+  ],
+  "r": [
+   "Livro: O Modelo Toyota · Jeffrey Liker",
+   "Tema: análise de causa raiz"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b03-pp3",
+  "k": "mod",
+  "s": "Modelo mental · primeiros princípios",
+  "t": "Descartes duvidou de tudo para ver o que restava",
+  "b": "René Descartes decidiu duvidar de tudo o que pudesse ser posto em causa, para encontrar uma base segura. Chegou à ideia de que, se pensa, existe.",
+  "p": "Escolhe uma crença tua e pergunta em que provas assenta.",
+  "q": "Que frase resume a conclusão de Descartes depois da dúvida metódica?",
+  "a": "Penso, logo existo.",
+  "x": null,
+  "d": [
+   "Descartes expôs o método no Discurso do Método, em 1637.",
+   "A dúvida metódica não era ceticismo total, mas um meio para chegar a certezas.",
+   "A ideia influenciou o pensamento científico, que valoriza pôr à prova o que parece evidente."
+  ],
+  "r": [
+   "Livro: Discurso do Método · René Descartes",
+   "Tema: racionalismo"
+  ],
+  "m": "board",
+  "ver": true
+ },
+ {
+  "id": "b03-pp4",
+  "k": "mod",
+  "s": "Modelo mental · primeiros princípios",
+  "t": "Separa a física das convenções",
+  "b": "Muitas restrições são costumes, regras de empresa ou hábitos, não limites reais. Distinguir o que é imposto pela física do que é convenção abre soluções novas.",
+  "p": "Numa tarefa, pergunta: isto é obrigatório ou só é assim que sempre se fez?",
+  "q": "Que distinção ajuda a encontrar soluções novas segundo este modelo?",
+  "a": "Entre limites reais e simples convenções.",
+  "x": null,
+  "d": [
+   "Os contentores de transporte mudaram o comércio mundial ao questionar a forma habitual de carregar navios.",
+   "Nem todas as convenções são inúteis: algumas guardam experiência acumulada, como lembra a cerca de Chesterton.",
+   "O equilíbrio está em perceber porque uma regra existe antes de a dispensar."
+  ],
+  "r": [
+   "Livro: The Box · Marc Levinson",
+   "Tema: cerca de Chesterton"
+  ],
+  "m": "fence",
+  "ver": true
+ },
+ {
+  "id": "b03-cc1",
+  "k": "mod",
+  "s": "Modelo mental · círculo de competência",
+  "t": "Sabe onde acaba o que realmente sabes",
+  "b": "Warren Buffett e Charlie Munger defendem investir só no que se compreende bem. O importante não é o tamanho do círculo, mas conhecer as suas fronteiras.",
+  "p": "Antes de uma decisão importante, pergunta se estás dentro ou fora do teu círculo.",
+  "q": "Segundo Buffett, o que importa mais no círculo de competência?",
+  "a": "Conhecer bem os seus limites, mais do que o seu tamanho.",
+  "x": null,
+  "d": [
+   "Buffett escreveu sobre isto nas cartas aos acionistas da Berkshire Hathaway.",
+   "Fora do círculo, as decisões dependem mais de sorte e de conselhos alheios.",
+   "O conceito aplica-se além do dinheiro: saúde, reparações, opiniões sobre temas técnicos."
+  ],
+  "r": [
+   "Livro: Poor Charlie's Almanack · Charlie Munger",
+   "Tema: cartas de Warren Buffett"
+  ],
+  "m": "target",
+  "ver": true
+ },
+ {
+  "id": "b03-cc2",
+  "k": "mod",
+  "s": "Modelo mental · círculo de competência",
+  "t": "Buffett passou anos sem investir em tecnologia",
+  "b": "Durante décadas, Buffett evitou empresas tecnológicas por não as compreender bem. Perdeu algumas oportunidades, mas evitou muitas perdas. Mais tarde investiu na Apple, que via como uma empresa de consumo.",
+  "p": "Não tenhas vergonha de dizer «isto não é a minha área».",
+  "q": "Porque evitou Buffett as empresas tecnológicas durante muito tempo?",
+  "a": "Porque considerava que estavam fora do seu círculo de competência.",
+  "x": null,
+  "d": [
+   "Durante a bolha das dot-com, no fim dos anos 1990, Buffett foi criticado por não investir em tecnologia.",
+   "Quando a bolha rebentou, em 2000, muitas dessas empresas perderam quase todo o valor.",
+   "O exemplo mostra o custo e o benefício: ficar dentro do círculo também significa abdicar de algumas oportunidades."
+  ],
+  "r": [
+   "Tema: bolha das dot-com",
+   "Livro: A Psicologia do Dinheiro · Morgan Housel"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b03-cc3",
+  "k": "mod",
+  "s": "Modelo mental · círculo de competência",
+  "t": "Um especialista numa área é leigo nas outras",
+  "b": "Ser competente num tema não torna a pessoa competente noutros. Mas a confiança tende a transbordar, e é fácil opinar com autoridade fora da própria área.",
+  "p": "Quando um especialista falar fora da sua área, dá à opinião o peso de um leigo informado.",
+  "q": "Que erro é comum quando se é especialista numa área?",
+  "a": "Achar que essa competência se estende a outras áreas.",
+  "x": null,
+  "d": [
+   "O escritor Michael Crichton chamou a algo parecido amnésia de Gell-Mann: ver erros num artigo sobre o nosso tema e confiar no resto do jornal.",
+   "Prémios Nobel também já defenderam ideias erradas fora da sua área.",
+   "Reconhecer o limite da própria competência é um sinal de rigor, não de fraqueza."
+  ],
+  "r": [
+   "Tema: amnésia de Gell-Mann",
+   "Tema: efeito Dunning-Kruger"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b03-cc4",
+  "k": "mod",
+  "s": "Modelo mental · círculo de competência",
+  "t": "Alarga o círculo devagar e de propósito",
+  "b": "O círculo de competência pode crescer, mas exige estudo e experiência. Munger defendia uma rede de modelos mentais de várias disciplinas para ver melhor o mundo.",
+  "p": "Escolhe uma área ao lado da tua e aprende os seus conceitos básicos este mês.",
+  "q": "Como se pode alargar o círculo de competência?",
+  "a": "Com estudo deliberado e experiência, aos poucos.",
+  "x": null,
+  "d": [
+   "Munger falava numa treliça de modelos mentais: ideias de física, biologia, psicologia e economia que se ligam.",
+   "Aprender o básico de muitas áreas ajuda a reconhecer quando um problema pede um especialista.",
+   "Alargar não é fingir: até lá, o melhor é agir como principiante."
+  ],
+  "r": [
+   "Livro: Poor Charlie's Almanack · Charlie Munger",
+   "Livro: Range · David Epstein"
+  ],
+  "m": "range",
+  "ver": true
+ },
+ {
+  "id": "b03-mb1",
+  "k": "cie",
+  "s": "Ciência · microbioma",
+  "t": "Tens tantas bactérias como células humanas",
+  "b": "Estimativas recentes indicam que o corpo tem um número de bactérias da mesma ordem que o de células humanas. A ideia antiga de dez bactérias por cada célula foi corrigida.",
+  "p": "Lembra-te de que a maior parte das bactérias do corpo é inofensiva ou útil.",
+  "q": "Quantas bactérias tem o corpo em comparação com células humanas, segundo estimativas recentes?",
+  "a": "Um número da mesma ordem.",
+  "x": null,
+  "d": [
+   "A estimativa de dez para um vinha de cálculos dos anos 1970 e foi revista em 2016.",
+   "A maior parte destas bactérias vive no intestino grosso.",
+   "Juntas, as bactérias do intestino pesam algumas centenas de gramas."
+  ],
+  "r": [
+   "Livro: Gut · Giulia Enders",
+   "Tema: flora intestinal"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b03-mb2",
+  "k": "cie",
+  "s": "Ciência · microbioma",
+  "t": "A fibra alimenta as bactérias do intestino",
+  "b": "As bactérias do intestino fermentam a fibra que não conseguimos digerir e produzem substâncias úteis ao corpo. Uma dieta pobre em fibra empobrece esta comunidade.",
+  "p": "Junta hoje mais leguminosas, legumes ou fruta inteira às refeições.",
+  "q": "Que nutriente alimenta especialmente as bactérias do intestino?",
+  "a": "A fibra alimentar.",
+  "x": null,
+  "d": [
+   "Da fermentação resultam ácidos gordos de cadeia curta, que alimentam as células do intestino.",
+   "Dietas variadas parecem estar associadas a comunidades de bactérias mais diversas.",
+   "Muitos produtos vendidos como probióticos têm pouca evidência de benefício para pessoas saudáveis."
+  ],
+  "r": [
+   "Livro: Gut · Giulia Enders",
+   "Tema: probióticos e prebióticos"
+  ],
+  "m": "banana",
+  "ver": true
+ },
+ {
+  "id": "b03-mb3",
+  "k": "cie",
+  "s": "Ciência · microbioma",
+  "t": "Os antibióticos matam também bactérias úteis",
+  "b": "Os antibióticos não distinguem bem as bactérias más das boas. Por isso podem causar diarreia e alterar a flora intestinal durante semanas.",
+  "p": "Toma antibióticos só quando receitados e até ao fim da prescrição indicada pelo médico.",
+  "q": "Porque podem os antibióticos causar diarreia?",
+  "a": "Porque também matam bactérias úteis do intestino.",
+  "x": null,
+  "d": [
+   "Em casos graves, a perda de bactérias úteis permite o crescimento da Clostridioides difficile, que causa infeções intestinais sérias.",
+   "O transplante de fezes de dadores saudáveis é um tratamento eficaz para infeções repetidas por esta bactéria.",
+   "O uso excessivo de antibióticos também acelera a resistência das bactérias."
+  ],
+  "r": [
+   "Tema: resistência aos antibióticos",
+   "Livro: Missing Microbes · Martin Blaser"
+  ],
+  "m": "bug",
+  "ver": true
+ },
+ {
+  "id": "b03-mb4",
+  "k": "cie",
+  "s": "Ciência · microbioma",
+  "t": "O intestino comunica com o cérebro",
+  "b": "O intestino e o cérebro trocam sinais através de nervos, hormonas e do sistema imunitário. Há estudos que ligam o microbioma ao humor, mas muitos foram feitos em ratinhos.",
+  "p": "Desconfia de produtos que prometem melhorar o humor só através do intestino.",
+  "q": "Por que vias comunicam o intestino e o cérebro?",
+  "a": "Através de nervos, hormonas e do sistema imunitário.",
+  "x": null,
+  "d": [
+   "O nervo vago é uma das principais ligações entre o intestino e o cérebro.",
+   "A maior parte da serotonina do corpo é produzida no intestino, embora não atravesse para o cérebro.",
+   "Os resultados em humanos ainda são preliminares, por isso convém prudência."
+  ],
+  "r": [
+   "Livro: The Mind-Gut Connection · Emeran Mayer",
+   "Tema: nervo vago"
+  ],
+  "m": "link",
+  "ver": true
+ },
+ {
+  "id": "b03-rb1",
+  "k": "cie",
+  "s": "Ciência · ritmo circadiano",
+  "t": "Cada célula do corpo tem um relógio",
+  "b": "Quase todas as células têm genes que funcionam num ciclo de cerca de 24 horas. Um relógio central no cérebro, sincronizado pela luz, coordena os restantes.",
+  "p": "Apanha luz natural de manhã para acertar o teu relógio interno.",
+  "q": "Que estímulo sincroniza o relógio central do corpo?",
+  "a": "A luz.",
+  "x": null,
+  "d": [
+   "Os mecanismos moleculares deste relógio valeram o Prémio Nobel da Medicina de 2017 a Hall, Rosbash e Young.",
+   "O relógio central fica no núcleo supraquiasmático, uma pequena zona do hipotálamo.",
+   "Em grutas sem luz, as pessoas continuam a ter ciclos próximos de 24 horas, mas que se desacertam."
+  ],
+  "r": [
+   "Livro: Porque Dormimos · Matthew Walker",
+   "Tema: melatonina"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b03-rb2",
+  "k": "cie",
+  "s": "Ciência · ritmo circadiano",
+  "t": "A luz à noite atrasa o sono",
+  "b": "A luz forte, sobretudo azulada, à noite reduz a melatonina, a hormona que prepara o sono. Por isso ecrãs e luzes intensas antes de deitar podem atrasar o adormecer.",
+  "p": "Na última hora antes de deitar, baixa as luzes e afasta os ecrãs.",
+  "q": "Que hormona é reduzida pela luz à noite?",
+  "a": "A melatonina.",
+  "x": null,
+  "d": [
+   "A melatonina sobe ao fim do dia e é baixa durante o dia.",
+   "O efeito dos ecrãs depende da intensidade e da duração; o conteúdo estimulante também conta.",
+   "Os modos noturnos dos telemóveis reduzem a luz azul, mas a evidência sobre o seu benefício é limitada."
+  ],
+  "r": [
+   "Tema: higiene do sono",
+   "Livro: Porque Dormimos · Matthew Walker"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b03-rb3",
+  "k": "cie",
+  "s": "Ciência · ritmo circadiano",
+  "t": "Os adolescentes têm o relógio atrasado",
+  "b": "Na adolescência, o relógio interno desloca-se: os jovens têm sono mais tarde e custa-lhes acordar cedo. Não é só preguiça.",
+  "p": "Se tens adolescentes em casa, protege as horas de sono em vez de as discutir.",
+  "q": "Porque é que os adolescentes têm tendência a deitar-se e acordar mais tarde?",
+  "a": "Porque o relógio biológico se atrasa nessa fase da vida.",
+  "x": null,
+  "d": [
+   "Cada pessoa tem um cronótipo: há pessoas mais matutinas e outras mais vespertinas.",
+   "Algumas escolas que atrasaram o início das aulas registaram mais horas de sono nos alunos.",
+   "O cronótipo volta a adiantar-se com a idade, e os idosos tendem a acordar cedo."
+  ],
+  "r": [
+   "Tema: cronótipos",
+   "Livro: Internal Time · Till Roenneberg"
+  ],
+  "m": "sleep",
+  "ver": true
+ },
+ {
+  "id": "b03-rb4",
+  "k": "cie",
+  "s": "Ciência · ritmo circadiano",
+  "t": "O jet lag é um relógio desacertado",
+  "b": "Ao viajar para outro fuso horário, o relógio interno demora dias a ajustar-se. Viajar para leste costuma custar mais, porque é preciso adiantar o relógio.",
+  "p": "Numa viagem, expõe-te à luz da manhã no destino e evita sestas longas.",
+  "q": "Porque costuma o jet lag ser pior em viagens para leste?",
+  "a": "Porque é preciso adiantar o relógio interno, o que custa mais do que atrasá-lo.",
+  "x": null,
+  "d": [
+   "O relógio interno ajusta-se, em média, cerca de uma hora por dia.",
+   "Quem trabalha por turnos noturnos vive numa espécie de jet lag permanente.",
+   "A Agência Internacional de Investigação do Cancro classificou o trabalho noturno por turnos como provavelmente cancerígeno."
+  ],
+  "r": [
+   "Tema: trabalho por turnos",
+   "Tema: fusos horários"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b03-pn1",
+  "k": "his",
+  "s": "História · Peste Negra",
+  "t": "A Peste Negra matou talvez metade da Europa",
+  "b": "Entre 1347 e 1351, a peste espalhou-se pela Europa e matou, segundo as estimativas, entre um terço e metade da população. Foi uma das piores pandemias da história.",
+  "p": "Quando ouvires falar de pandemias, lembra-te de que a escala da Peste Negra foi muito maior.",
+  "q": "Que fração da população europeia terá morrido com a Peste Negra?",
+  "a": "Entre um terço e metade, segundo as estimativas.",
+  "x": null,
+  "d": [
+   "A doença é causada pela bactéria Yersinia pestis, transmitida sobretudo por pulgas de roedores.",
+   "Chegou à Europa através de navios vindos do Mar Negro e espalhou-se pelas rotas comerciais.",
+   "Portugal foi atingido em 1348."
+  ],
+  "r": [
+   "Livro: The Great Mortality · John Kelly",
+   "Tema: Yersinia pestis"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b03-pn2",
+  "k": "his",
+  "s": "História · Peste Negra",
+  "t": "Depois da peste, os trabalhadores passaram a valer mais",
+  "b": "Com tantos mortos, faltava mão de obra. Os camponeses sobreviventes conseguiram salários mais altos e mais liberdade, e os senhores tentaram travá-los com leis.",
+  "p": "Repara como a escassez de algo muda o seu valor, também no trabalho.",
+  "q": "Que efeito teve a Peste Negra nos salários?",
+  "a": "A falta de trabalhadores fez subir os salários.",
+  "x": null,
+  "d": [
+   "Em Inglaterra, o Estatuto dos Trabalhadores de 1351 tentou fixar os salários aos níveis anteriores.",
+   "As tensões contribuíram para revoltas camponesas, como a de 1381 em Inglaterra.",
+   "Alguns historiadores ligam estas mudanças ao enfraquecimento do sistema feudal."
+  ],
+  "r": [
+   "Tema: feudalismo",
+   "Tema: revolta camponesa de 1381"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b03-pn3",
+  "k": "his",
+  "s": "História · Peste Negra",
+  "t": "O medo da peste alimentou perseguições",
+  "b": "Sem perceber a causa da doença, muitas comunidades procuraram culpados. Judeus foram acusados de envenenar poços e massacrados em várias cidades.",
+  "p": "Quando surgir uma crise, desconfia de explicações que culpam um grupo inteiro.",
+  "q": "Que grupo foi acusado e perseguido durante a Peste Negra?",
+  "a": "Os judeus, acusados de envenenar poços.",
+  "x": null,
+  "d": [
+   "O papa Clemente VI condenou as acusações, lembrando que os judeus também morriam da peste.",
+   "Surgiram também os flagelantes, grupos que se chicoteavam em público como penitência.",
+   "O padrão de procurar bodes expiatórios repetiu-se noutras epidemias."
+  ],
+  "r": [
+   "Tema: bodes expiatórios",
+   "Tema: flagelantes"
+  ],
+  "m": "fence",
+  "ver": true
+ },
+ {
+  "id": "b03-pn4",
+  "k": "his",
+  "s": "História · Peste Negra",
+  "t": "A peste ainda existe hoje",
+  "b": "A peste não desapareceu: há casos todos os anos em algumas regiões do mundo. Mas hoje trata-se com antibióticos, se o diagnóstico for rápido.",
+  "p": "Se viajares para zonas rurais com peste, evita contacto com roedores e pulgas.",
+  "q": "A peste ainda existe hoje?",
+  "a": "Sim, mas trata-se com antibióticos se diagnosticada cedo.",
+  "x": null,
+  "d": [
+   "A Organização Mundial de Saúde regista casos em países como Madagáscar, a República Democrática do Congo e o Peru.",
+   "Nos Estados Unidos há alguns casos por ano, sobretudo no sudoeste.",
+   "Análises de ADN de esqueletos medievais confirmaram que a Yersinia pestis causou a Peste Negra."
+  ],
+  "r": [
+   "Tema: doenças zoonóticas",
+   "Tema: ADN antigo"
+  ],
+  "m": "bug",
+  "ver": true
+ },
+ {
+  "id": "b03-ca1",
+  "k": "his",
+  "s": "História · Revolução dos Cravos",
+  "t": "A revolução começou com duas canções na rádio",
+  "b": "Na noite de 24 de abril de 1974, «E Depois do Adeus» deu o primeiro sinal. Pouco depois da meia-noite, «Grândola, Vila Morena», de Zeca Afonso, confirmou o avanço das tropas.",
+  "p": "Ouve as duas canções e repara como eram sinais em código.",
+  "q": "Que canções serviram de senha ao 25 de Abril?",
+  "a": "«E Depois do Adeus» e «Grândola, Vila Morena».",
+  "x": null,
+  "d": [
+   "«E Depois do Adeus», cantada por Paulo de Carvalho, tinha representado Portugal no Festival da Eurovisão desse ano.",
+   "«Grândola» passou na Rádio Renascença, no programa Limite.",
+   "A escolha de «Grândola» também era simbólica: falava de fraternidade e igualdade."
+  ],
+  "r": [
+   "Tema: Movimento das Forças Armadas",
+   "Tema: Zeca Afonso"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b03-ca2",
+  "k": "his",
+  "s": "História · Revolução dos Cravos",
+  "t": "Os cravos vieram de uma florista",
+  "b": "Celeste Caeiro levava cravos de um restaurante que não abriu nesse dia. Um soldado pediu-lhe um cigarro, ela deu-lhe um cravo, e os soldados puseram-nos nas espingardas.",
+  "p": "No 25 de Abril, repara nos cravos e lembra-te desta história simples.",
+  "q": "Quem terá distribuído os primeiros cravos aos soldados?",
+  "a": "Celeste Caeiro.",
+  "x": null,
+  "d": [
+   "O restaurante onde Celeste trabalhava ia celebrar um aniversário e tinha comprado flores.",
+   "Os cravos tornaram-se o símbolo de uma revolução quase sem violência.",
+   "Celeste Caeiro morreu em 2024, aos 91 anos."
+  ],
+  "r": [
+   "Tema: símbolos da revolução",
+   "Tema: Salgueiro Maia"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b03-ca3",
+  "k": "his",
+  "s": "História · Revolução dos Cravos",
+  "t": "Marcelo Caetano rendeu-se no Largo do Carmo",
+  "b": "O chefe do governo refugiou-se no quartel da GNR no Carmo. O capitão Salgueiro Maia cercou o quartel e Caetano rendeu-se ao general Spínola.",
+  "p": "Visita o Largo do Carmo e procura a placa que assinala a revolução.",
+  "q": "Onde se rendeu Marcelo Caetano no 25 de Abril?",
+  "a": "No quartel da GNR no Largo do Carmo.",
+  "x": null,
+  "d": [
+   "Salgueiro Maia comandou a coluna que saiu de Santarém para Lisboa.",
+   "Caetano exigiu entregar o poder a um oficial de alta patente, para não ficar na rua.",
+   "Morreram quatro pessoas, baleadas pela polícia política, a PIDE/DGS, junto à sua sede."
+  ],
+  "r": [
+   "Tema: Salgueiro Maia",
+   "Tema: Estado Novo"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b03-ca4",
+  "k": "his",
+  "s": "História · Revolução dos Cravos",
+  "t": "Um ano depois, os portugueses votaram em massa",
+  "b": "A 25 de abril de 1975 realizaram-se as eleições para a Assembleia Constituinte, as primeiras com sufrágio universal. A participação foi de mais de 90%.",
+  "p": "Lembra-te de que o direito de voto livre em Portugal tem pouco mais de 50 anos.",
+  "q": "Que eleições se realizaram a 25 de abril de 1975?",
+  "a": "As eleições para a Assembleia Constituinte.",
+  "x": null,
+  "d": [
+   "A Constituição foi aprovada em 1976 e continua em vigor, com revisões.",
+   "A revolução levou ao fim da guerra colonial e à independência das colónias africanas.",
+   "O período até 1976 foi agitado, com tensões políticas que culminaram no 25 de Novembro de 1975."
+  ],
+  "r": [
+   "Tema: Constituição de 1976",
+   "Tema: descolonização"
+  ],
+  "m": "votes",
+  "ver": true
+ },
+ {
+  "id": "b03-oc1",
+  "k": "cur",
+  "s": "Curiosidade · oceanos",
+  "t": "Conhecemos melhor a superfície da Lua do que o fundo do mar",
+  "b": "Os oceanos cobrem cerca de 71% da Terra, mas a maior parte do fundo do mar ainda não foi mapeada em detalhe. Há mapas melhores da Lua e de Marte.",
+  "p": "Procura um mapa do fundo do Atlântico e repara na Dorsal Média.",
+  "q": "Que parte da superfície da Terra cobrem os oceanos?",
+  "a": "Cerca de 71%.",
+  "x": null,
+  "d": [
+   "O projeto internacional Seabed 2030 quer mapear todo o fundo do mar em alta resolução.",
+   "A água bloqueia as ondas de rádio, por isso o fundo é mapeado com sonar a partir de navios.",
+   "Portugal tem uma das maiores zonas marítimas da Europa, graças aos Açores e à Madeira."
+  ],
+  "r": [
+   "Tema: Seabed 2030",
+   "Tema: plataforma continental portuguesa"
+  ],
+  "m": "octo",
+  "ver": true
+ },
+ {
+  "id": "b03-oc2",
+  "k": "cur",
+  "s": "Curiosidade · oceanos",
+  "t": "O ponto mais fundo do oceano tem quase 11 quilómetros",
+  "b": "A Fossa das Marianas, no Pacífico, chega a cerca de 11 mil metros de profundidade. O Evereste caberia lá dentro com mais de dois quilómetros de folga.",
+  "p": "Imagina a pressão: é como ter vários carros em cima de cada centímetro quadrado.",
+  "q": "Qual é o ponto mais fundo do oceano?",
+  "a": "A Fossa das Marianas, com cerca de 11 mil metros.",
+  "x": null,
+  "d": [
+   "O ponto mais fundo chama-se Challenger Deep.",
+   "Em 1960, Jacques Piccard e Don Walsh desceram lá no batiscafo Trieste.",
+   "O realizador James Cameron fez a primeira descida a solo em 2012."
+  ],
+  "r": [
+   "Tema: Fossa das Marianas",
+   "Tema: exploração submarina"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b03-oc3",
+  "k": "cur",
+  "s": "Curiosidade · oceanos",
+  "t": "Metade do oxigénio vem do mar",
+  "b": "O fitoplâncton, algas microscópicas do oceano, produz cerca de metade do oxigénio da Terra pela fotossíntese. A outra metade vem sobretudo das plantas em terra.",
+  "p": "Da próxima vez que respirares fundo junto ao mar, lembra-te do fitoplâncton.",
+  "q": "Que organismos produzem cerca de metade do oxigénio da Terra?",
+  "a": "O fitoplâncton marinho.",
+  "x": null,
+  "d": [
+   "Uma cianobactéria minúscula, a Prochlorococcus, é um dos organismos fotossintéticos mais abundantes do planeta.",
+   "O fitoplâncton também está na base de quase toda a cadeia alimentar marinha.",
+   "O aquecimento da água pode afetar a quantidade e o tipo de fitoplâncton."
+  ],
+  "r": [
+   "Tema: fotossíntese",
+   "Tema: plâncton"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b03-oc4",
+  "k": "cur",
+  "s": "Curiosidade · oceanos",
+  "t": "A baleia-azul é o maior animal que já existiu",
+  "b": "A baleia-azul pode ultrapassar os 30 metros e pesar mais de 150 toneladas, mais do que qualquer dinossauro conhecido. Alimenta-se de krill, pequenos crustáceos.",
+  "p": "Se fores aos Açores, informa-te sobre a observação responsável de cetáceos.",
+  "q": "Qual é o maior animal que já existiu?",
+  "a": "A baleia-azul.",
+  "x": null,
+  "d": [
+   "O coração de uma baleia-azul pode pesar várias centenas de quilos.",
+   "A caça industrial no século XX quase a extinguiu; hoje está protegida.",
+   "Os Açores são um dos melhores sítios da Europa para observar baleias, incluindo a azul na primavera."
+  ],
+  "r": [
+   "Tema: cetáceos dos Açores",
+   "Tema: caça à baleia"
+  ],
+  "m": "shark",
+  "ver": true
+ }
+]

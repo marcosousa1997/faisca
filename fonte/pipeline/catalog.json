@@ -1,59 +1,501 @@
 [
-{"k":"liv","title":"Hábitos Atómicos","author":"James Clear"},
-{"k":"liv","title":"Pensar, Depressa e Devagar","author":"Daniel Kahneman"},
-{"k":"liv","title":"Essencialismo","author":"Greg McKeown"},
-{"k":"liv","title":"Trabalho Focado (Deep Work)","author":"Cal Newport"},
-{"k":"liv","title":"Como Fazer Amigos e Influenciar Pessoas","author":"Dale Carnegie"},
-{"k":"liv","title":"Os 7 Hábitos das Pessoas Altamente Eficazes","author":"Stephen Covey"},
-{"k":"liv","title":"A Psicologia do Dinheiro","author":"Morgan Housel"},
-{"k":"liv","title":"Mindset","author":"Carol Dweck"},
-{"k":"liv","title":"Sapiens","author":"Yuval Noah Harari"},
-{"k":"liv","title":"Range","author":"David Epstein"},
-{"k":"liv","title":"Antifrágil","author":"Nassim Taleb"},
-{"k":"liv","title":"Never Split the Difference","author":"Chris Voss"},
-{"k":"liv","title":"Influência","author":"Robert Cialdini"},
-{"k":"liv","title":"A Arte de Pensar Claramente","author":"Rolf Dobelli"},
-{"k":"liv","title":"O Homem à Procura de Sentido","author":"Viktor Frankl"},
-{"k":"liv","title":"Meditações","author":"Marco Aurélio"},
-{"k":"mod","title":"Princípio de Pareto (80/20)"},
-{"k":"mod","title":"Navalha de Occam"},
-{"k":"mod","title":"Pensamento de primeiros princípios"},
-{"k":"mod","title":"Inversão (pensar ao contrário)"},
-{"k":"mod","title":"Círculo de competência"},
-{"k":"mod","title":"Custo afundado"},
-{"k":"mod","title":"Custo de oportunidade"},
-{"k":"mod","title":"Lei de Goodhart"},
-{"k":"mod","title":"Lei de Parkinson"},
-{"k":"mod","title":"Efeito de segunda ordem"},
-{"k":"mod","title":"Matriz de Eisenhower"},
-{"k":"mod","title":"Viés de confirmação"},
-{"k":"mod","title":"Cerca de Chesterton"},
-{"k":"mod","title":"Efeito Dunning-Kruger"},
-{"k":"cie","title":"Sono e memória"},
-{"k":"cie","title":"Plasticidade do cérebro"},
-{"k":"cie","title":"Sistema imunitário"},
-{"k":"cie","title":"Microbioma intestinal"},
-{"k":"cie","title":"Relógio biológico e ritmo circadiano"},
-{"k":"cie","title":"Evolução por seleção natural"},
-{"k":"cie","title":"Buracos negros"},
-{"k":"cie","title":"Tectónica de placas"},
-{"k":"cie","title":"Efeito placebo"},
-{"k":"cie","title":"Curva do esquecimento e repetição espaçada"},
-{"k":"his","title":"Queda do Império Romano do Ocidente"},
-{"k":"his","title":"Descobrimentos portugueses"},
-{"k":"his","title":"Terramoto de Lisboa de 1755"},
-{"k":"his","title":"Revolução Industrial"},
-{"k":"his","title":"Rota da Seda"},
-{"k":"his","title":"Biblioteca de Alexandria"},
-{"k":"his","title":"Revolução dos Cravos"},
-{"k":"his","title":"Peste Negra"},
-{"k":"his","title":"Tratado de Tordesilhas"},
-{"k":"cur","title":"Animais com comportamentos surpreendentes"},
-{"k":"cur","title":"Matemática do dia a dia"},
-{"k":"cur","title":"Origens de palavras portuguesas"},
-{"k":"cur","title":"Corpo humano"},
-{"k":"cur","title":"Espaço e planetas"},
-{"k":"cur","title":"Invenções por acidente"},
-{"k":"cur","title":"Mitos comuns desmentidos"},
-{"k":"cur","title":"Oceanos e vida marinha"}
+{
+"k": "liv",
+"title": "Hábitos Atómicos",
+"author": "James Clear"
+},
+{
+"k": "liv",
+"title": "Pensar, Depressa e Devagar",
+"author": "Daniel Kahneman"
+},
+{
+"k": "liv",
+"title": "Essencialismo",
+"author": "Greg McKeown"
+},
+{
+"k": "liv",
+"title": "Trabalho Focado (Deep Work)",
+"author": "Cal Newport"
+},
+{
+"k": "liv",
+"title": "Como Fazer Amigos e Influenciar Pessoas",
+"author": "Dale Carnegie"
+},
+{
+"k": "liv",
+"title": "Os 7 Hábitos das Pessoas Altamente Eficazes",
+"author": "Stephen Covey"
+},
+{
+"k": "liv",
+"title": "A Psicologia do Dinheiro",
+"author": "Morgan Housel"
+},
+{
+"k": "liv",
+"title": "Mindset",
+"author": "Carol Dweck"
+},
+{
+"k": "liv",
+"title": "Sapiens",
+"author": "Yuval Noah Harari"
+},
+{
+"k": "liv",
+"title": "Range",
+"author": "David Epstein"
+},
+{
+"k": "liv",
+"title": "Antifrágil",
+"author": "Nassim Taleb"
+},
+{
+"k": "liv",
+"title": "Never Split the Difference",
+"author": "Chris Voss"
+},
+{
+"k": "liv",
+"title": "Influência",
+"author": "Robert Cialdini"
+},
+{
+"k": "liv",
+"title": "A Arte de Pensar Claramente",
+"author": "Rolf Dobelli"
+},
+{
+"k": "liv",
+"title": "O Homem à Procura de Sentido",
+"author": "Viktor Frankl"
+},
+{
+"k": "liv",
+"title": "Meditações",
+"author": "Marco Aurélio"
+},
+{
+"k": "mod",
+"title": "Princípio de Pareto (80/20)"
+},
+{
+"k": "mod",
+"title": "Navalha de Occam"
+},
+{
+"k": "mod",
+"title": "Pensamento de primeiros princípios"
+},
+{
+"k": "mod",
+"title": "Inversão (pensar ao contrário)"
+},
+{
+"k": "mod",
+"title": "Círculo de competência"
+},
+{
+"k": "mod",
+"title": "Custo afundado"
+},
+{
+"k": "mod",
+"title": "Custo de oportunidade"
+},
+{
+"k": "mod",
+"title": "Lei de Goodhart"
+},
+{
+"k": "mod",
+"title": "Lei de Parkinson"
+},
+{
+"k": "mod",
+"title": "Efeito de segunda ordem"
+},
+{
+"k": "mod",
+"title": "Matriz de Eisenhower"
+},
+{
+"k": "mod",
+"title": "Viés de confirmação"
+},
+{
+"k": "mod",
+"title": "Cerca de Chesterton"
+},
+{
+"k": "mod",
+"title": "Efeito Dunning-Kruger"
+},
+{
+"k": "cie",
+"title": "Sono e memória"
+},
+{
+"k": "cie",
+"title": "Plasticidade do cérebro"
+},
+{
+"k": "cie",
+"title": "Sistema imunitário"
+},
+{
+"k": "cie",
+"title": "Microbioma intestinal"
+},
+{
+"k": "cie",
+"title": "Relógio biológico e ritmo circadiano"
+},
+{
+"k": "cie",
+"title": "Evolução por seleção natural"
+},
+{
+"k": "cie",
+"title": "Buracos negros"
+},
+{
+"k": "cie",
+"title": "Tectónica de placas"
+},
+{
+"k": "cie",
+"title": "Efeito placebo"
+},
+{
+"k": "cie",
+"title": "Curva do esquecimento e repetição espaçada"
+},
+{
+"k": "his",
+"title": "Queda do Império Romano do Ocidente"
+},
+{
+"k": "his",
+"title": "Descobrimentos portugueses"
+},
+{
+"k": "his",
+"title": "Terramoto de Lisboa de 1755"
+},
+{
+"k": "his",
+"title": "Revolução Industrial"
+},
+{
+"k": "his",
+"title": "Rota da Seda"
+},
+{
+"k": "his",
+"title": "Biblioteca de Alexandria"
+},
+{
+"k": "his",
+"title": "Revolução dos Cravos"
+},
+{
+"k": "his",
+"title": "Peste Negra"
+},
+{
+"k": "his",
+"title": "Tratado de Tordesilhas"
+},
+{
+"k": "cur",
+"title": "Animais com comportamentos surpreendentes"
+},
+{
+"k": "cur",
+"title": "Matemática do dia a dia"
+},
+{
+"k": "cur",
+"title": "Origens de palavras portuguesas"
+},
+{
+"k": "cur",
+"title": "Corpo humano"
+},
+{
+"k": "cur",
+"title": "Espaço e planetas"
+},
+{
+"k": "cur",
+"title": "Invenções por acidente"
+},
+{
+"k": "cur",
+"title": "Mitos comuns desmentidos"
+},
+{
+"k": "cur",
+"title": "Oceanos e vida marinha"
+},
+{
+"k": "xmx682erhv",
+"cat": "Palavras e Línguas",
+"title": "Expressões idiomáticas portuguesas e a sua origem"
+},
+{
+"k": "xmx682erhv",
+"cat": "Palavras e Línguas",
+"title": "Palavras portuguesas que entraram noutras línguas"
+},
+{
+"k": "xmx682erhv",
+"cat": "Palavras e Línguas",
+"title": "Como nascem palavras novas (neologismos e empréstimos)"
+},
+{
+"k": "xmx682fava",
+"cat": "Geografia Viva",
+"title": "Fronteiras curiosas, enclaves e exclaves"
+},
+{
+"k": "xmx682fava",
+"cat": "Geografia Viva",
+"title": "Rios e serras de Portugal"
+},
+{
+"k": "xmx682fava",
+"cat": "Geografia Viva",
+"title": "Desertos do mundo"
+},
+{
+"k": "xmx682ftmj",
+"cat": "Natureza e Ambiente",
+"title": "Floresta portuguesa e incêndios"
+},
+{
+"k": "xmx682ftmj",
+"cat": "Natureza e Ambiente",
+"title": "Migração das aves"
+},
+{
+"k": "xmx682ftmj",
+"cat": "Natureza e Ambiente",
+"title": "Oceanos e o ciclo do carbono"
+},
+{
+"k": "xmx682g94v",
+"cat": "Tecnologia Explicada",
+"title": "Como funciona uma bateria de lítio"
+},
+{
+"k": "xmx682g94v",
+"cat": "Tecnologia Explicada",
+"title": "Passwords, autenticação de dois fatores e chaves de acesso"
+},
+{
+"k": "xmx682g94v",
+"cat": "Tecnologia Explicada",
+"title": "Como funciona a fibra ótica"
+},
+{
+"k": "xmx682gq9u",
+"cat": "Economia Diária",
+"title": "Bancos centrais e taxas de juro"
+},
+{
+"k": "xmx682gq9u",
+"cat": "Economia Diária",
+"title": "Impostos em Portugal (IRS e IVA) explicados"
+},
+{
+"k": "xmx682gq9u",
+"cat": "Economia Diária",
+"title": "Viés do presente e poupança"
+},
+{
+"k": "xmx682h8sy",
+"cat": "Psicologia Quotidiana",
+"title": "Motivação e força de vontade"
+},
+{
+"k": "xmx682h8sy",
+"cat": "Psicologia Quotidiana",
+"title": "Emoções e regulação emocional"
+},
+{
+"k": "xmx682h8sy",
+"cat": "Psicologia Quotidiana",
+"title": "Felicidade e adaptação hedónica"
+},
+{
+"k": "xmx684bph9",
+"cat": "Corpo e Saúde",
+"title": "Digestão e alimentação"
+},
+{
+"k": "xmx684bph9",
+"cat": "Corpo e Saúde",
+"title": "O que o exercício físico faz ao corpo"
+},
+{
+"k": "xmx684bph9",
+"cat": "Corpo e Saúde",
+"title": "Primeiros socorros básicos"
+},
+{
+"k": "xmx684f0rp",
+"cat": "Matemática Viva",
+"title": "Números primos"
+},
+{
+"k": "xmx684f0rp",
+"cat": "Matemática Viva",
+"title": "Paradoxos matemáticos famosos"
+},
+{
+"k": "xmx684f0rp",
+"cat": "Matemática Viva",
+"title": "Percentagens e risco relativo nas notícias"
+},
+{
+"k": "xmx684iani",
+"cat": "Filosofia Prática",
+"title": "Séneca e a brevidade da vida"
+},
+{
+"k": "xmx684iani",
+"cat": "Filosofia Prática",
+"title": "Experiências mentais famosas (navio de Teseu, dilema do elétrico)"
+},
+{
+"k": "xmx684iani",
+"cat": "Filosofia Prática",
+"title": "Epicuro e a felicidade"
+},
+{
+"k": "xmx684phtp",
+"cat": "Sociedade e Direito",
+"title": "Como funciona a União Europeia"
+},
+{
+"k": "xmx684phtp",
+"cat": "Sociedade e Direito",
+"title": "Direitos do consumidor em Portugal"
+},
+{
+"k": "xmx684phtp",
+"cat": "Sociedade e Direito",
+"title": "Como se faz uma lei em Portugal"
+},
+{
+"k": "xmx684tb0w",
+"cat": "Espaço Profundo",
+"title": "O Sol e o ciclo de vida das estrelas"
+},
+{
+"k": "xmx684tb0w",
+"cat": "Espaço Profundo",
+"title": "Missões Apollo"
+},
+{
+"k": "xmx684tb0w",
+"cat": "Espaço Profundo",
+"title": "Vida noutros planetas e a equação de Drake"
+},
+{
+"k": "xmx685fb93",
+"cat": "Memória Falsa",
+"title": "Efeito Mandela"
+},
+{
+"k": "xmx685fb93",
+"cat": "Memória Falsa",
+"title": "Memórias de flash"
+},
+{
+"k": "xmx685fb93",
+"cat": "Memória Falsa",
+"title": "Como estudar para recordar melhor"
+},
+{
+"k": "xmx685ior8",
+"cat": "Mito Coletivo",
+"title": "Mitos sobre alimentação"
+},
+{
+"k": "xmx685ior8",
+"cat": "Mito Coletivo",
+"title": "Mitos sobre o corpo humano"
+},
+{
+"k": "xmx685ior8",
+"cat": "Mito Coletivo",
+"title": "Mitos históricos"
+},
+{
+"k": "xmx685rf2c",
+"cat": "Verdade Partilhada",
+"title": "Câmaras de eco e redes sociais"
+},
+{
+"k": "xmx685rf2c",
+"cat": "Verdade Partilhada",
+"title": "Pânicos morais na história"
+},
+{
+"k": "xmx685rf2c",
+"cat": "Verdade Partilhada",
+"title": "Experiência de conformidade de Asch"
+},
+{
+"k": "xmx685rwn8",
+"cat": "Testemunho Falível",
+"title": "Identificações erradas de suspeitos"
+},
+{
+"k": "xmx685rwn8",
+"cat": "Testemunho Falível",
+"title": "Rumores e boatos"
+},
+{
+"k": "xmx685rwn8",
+"cat": "Testemunho Falível",
+"title": "Como avaliar uma fonte de notícias"
+},
+{
+"k": "xmx685s95w",
+"cat": "Erros Famosos",
+"title": "Citações mal atribuídas"
+},
+{
+"k": "xmx685s95w",
+"cat": "Erros Famosos",
+"title": "Previsões famosas que falharam"
+},
+{
+"k": "xmx685s95w",
+"cat": "Erros Famosos",
+"title": "Erros de engenharia célebres"
+},
+{
+"k": "xmx685sor1",
+"cat": "Vieses Cognitivos",
+"title": "Enquadramento (framing)"
+},
+{
+"k": "xmx685sor1",
+"cat": "Vieses Cognitivos",
+"title": "Viés do status quo"
+},
+{
+"k": "xmx685sor1",
+"cat": "Vieses Cognitivos",
+"title": "Viés de otimismo"
+}
 ]

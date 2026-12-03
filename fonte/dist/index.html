@@ -404,6 +404,7 @@ const addDays=(s,n)=>{const[y,m,d]=s.split("-").map(Number);const t=new Date(y,m
 const fmt=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString("pt-PT",{weekday:"long",day:"numeric",month:"long"})};
 const GAPS=[1,3,7,16,35,90];
 const PER=10;
+(window.FAISCA_CATS||[]).forEach(c=>{if(c&&/^[a-z0-9-]{1,40}$/.test(c.id||"")&&c.n&&!K[c.id])K[c.id]=Object.assign({},c,{remote:true})});
 (window.FAISCA_CONTENT||[]).forEach(o=>{if(o&&K[o.k]&&o.t&&o.b&&o.q&&o.a&&!C.some(c=>(o.id&&c.id===o.id)||c.t===o.t)){const g=Object.assign({},o,{id:String(o.id||"c"+C.length),m:ART_OK(o.m)});if(o.ver!==true)g.ai=true;C.push(g);ART[g.id]=g.m}});
 const byId={};C.forEach(c=>{byId[c.id]=c});
 const PALS=[{id:"tomato",c:"#ef4b2b",bg:"#d63a1b",bgd:"#2a130e"},{id:"berry",c:"#ff8fc0",bg:"#a82d6a",bgd:"#2a1020"},{id:"blue",c:"#5aa9ff",bg:"#1b5fd0",bgd:"#0f1b33"},{id:"green",c:"#3ccf91",bg:"#0f7a56",bgd:"#0c2219"},{id:"sun",c:"#ffc531",bg:"#f2b400",bgd:"#2a2208",dark:true},{id:"violet",c:"#b79bff",bg:"#5b3fc4",bgd:"#1a1433"},{id:"teal",c:"#4fd8e0",bg:"#0b7f8a",bgd:"#0a2327"},{id:"slate",c:"#a9b7c9",bg:"#3d4f66",bgd:"#141b24"}];

@@ -1,0 +1,182 @@
+[
+ {
+  "k": "liv",
+  "n": "Livro",
+  "d": "Ideias de livros de não ficção"
+ },
+ {
+  "k": "mod",
+  "n": "Modelo mental",
+  "d": "Modelos mentais para pensar e decidir melhor"
+ },
+ {
+  "k": "cie",
+  "n": "Ciência",
+  "d": "Ciência explicada de forma simples"
+ },
+ {
+  "k": "his",
+  "n": "História",
+  "d": "Momentos e processos da história"
+ },
+ {
+  "k": "cur",
+  "n": "Curiosidade",
+  "d": "Factos curiosos e surpreendentes"
+ },
+ {
+  "k": "xmx682erhv",
+  "n": "Palavras e Línguas",
+  "d": "Origens das palavras, expressões e línguas, com a história por trás.",
+  "c": "#b79bff",
+  "bg": "#5b3fc4",
+  "bgd": "#1a1433",
+  "i": "liv"
+ },
+ {
+  "k": "xmx682fava",
+  "n": "Geografia Viva",
+  "d": "Países, cidades e fenómenos geográficos curiosos, com mapas e contexto.",
+  "c": "#4fd8e0",
+  "bg": "#0b7f8a",
+  "bgd": "#0a2327",
+  "i": "globe"
+ },
+ {
+  "k": "xmx682ftmj",
+  "n": "Natureza e Ambiente",
+  "d": "Ecossistemas, clima e biodiversidade explicados em pequenas doses.",
+  "c": "#3ccf91",
+  "bg": "#0f7a56",
+  "bgd": "#0c2219",
+  "i": "leaf"
+ },
+ {
+  "k": "xmx682g94v",
+  "n": "Tecnologia Explicada",
+  "d": "Como funcionam a internet, a IA e os gadgets que usamos todos os dias.",
+  "c": "#5aa9ff",
+  "bg": "#1b5fd0",
+  "bgd": "#0f1b33",
+  "i": "chip"
+ },
+ {
+  "k": "xmx682gq9u",
+  "n": "Economia Diária",
+  "d": "Conceitos que explicam preços, poupança e decisões do dia a dia.",
+  "c": "#ffc531",
+  "bg": "#f2b400",
+  "bgd": "#2a2208",
+  "i": "coin",
+  "dark": true
+ },
+ {
+  "k": "xmx682h8sy",
+  "n": "Psicologia Quotidiana",
+  "d": "Como a mente decide, sente e se engana, explicado com exemplos simples.",
+  "c": "#ff8fc0",
+  "bg": "#a82d6a",
+  "bgd": "#2a1020",
+  "i": "heart"
+ },
+ {
+  "k": "xmx684bph9",
+  "n": "Corpo e Saúde",
+  "d": "Como funciona o corpo e que sinais de saúde vale a pena conhecer.",
+  "c": "#ef4b2b",
+  "bg": "#d63a1b",
+  "bgd": "#2a130e",
+  "i": "heart"
+ },
+ {
+  "k": "xmx684f0rp",
+  "n": "Matemática Viva",
+  "d": "Ideias matemáticas simples que explicam padrões, probabilidades e o dia a dia.",
+  "c": "#5aa9ff",
+  "bg": "#1b5fd0",
+  "bgd": "#0f1b33",
+  "i": "mod"
+ },
+ {
+  "k": "xmx684iani",
+  "n": "Filosofia Prática",
+  "d": "Grandes perguntas filosóficas aplicadas às decisões de todos os dias.",
+  "c": "#ff8fc0",
+  "bg": "#a82d6a",
+  "bgd": "#2a1020",
+  "i": "liv"
+ },
+ {
+  "k": "xmx684phtp",
+  "n": "Sociedade e Direito",
+  "d": "Como funcionam as instituições, leis e direitos, explicados de forma simples.",
+  "c": "#4fd8e0",
+  "bg": "#0b7f8a",
+  "bgd": "#0a2327",
+  "i": "globe"
+ },
+ {
+  "k": "xmx684tb0w",
+  "n": "Espaço Profundo",
+  "d": "Planetas, estrelas e missões espaciais que mudaram o que sabemos do universo.",
+  "c": "#a9b7c9",
+  "bg": "#3d4f66",
+  "bgd": "#141b24",
+  "i": "cie"
+ },
+ {
+  "k": "xmx685fb93",
+  "n": "Memória Falsa",
+  "d": "Como o cérebro reconstrói lembranças e cria recordações de factos que nunca aconteceram.",
+  "c": "#b79bff",
+  "bg": "#5b3fc4",
+  "bgd": "#1a1433",
+  "i": "mod"
+ },
+ {
+  "k": "xmx685ior8",
+  "n": "Mito Coletivo",
+  "d": "Crenças partilhadas por milhões de pessoas que, afinal, estão erradas.",
+  "c": "#ffc531",
+  "bg": "#f2b400",
+  "bgd": "#2a2208",
+  "i": "cur",
+  "dark": true
+ },
+ {
+  "k": "xmx685rf2c",
+  "n": "Verdade Partilhada",
+  "d": "Quando um grupo inteiro acredita no mesmo engano e o transforma em consenso.",
+  "c": "#3ccf91",
+  "bg": "#0f7a56",
+  "bgd": "#0c2219",
+  "i": "globe"
+ },
+ {
+  "k": "xmx685rwn8",
+  "n": "Testemunho Falível",
+  "d": "Porque confiamos tanto nas nossas recordações e nos relatos dos outros.",
+  "c": "#5aa9ff",
+  "bg": "#1b5fd0",
+  "bgd": "#0f1b33",
+  "i": "liv"
+ },
+ {
+  "k": "xmx685s95w",
+  "n": "Erros Famosos",
+  "d": "Citações, factos e frases célebres que quase toda a gente repete mal.",
+  "c": "#ef4b2b",
+  "bg": "#d63a1b",
+  "bgd": "#2a130e",
+  "i": "his"
+ },
+ {
+  "k": "xmx685sor1",
+  "n": "Vieses Cognitivos",
+  "d": "Atalhos mentais que distorcem a forma como lembramos, julgamos e decidimos.",
+  "c": "#4fd8e0",
+  "bg": "#0b7f8a",
+  "bgd": "#0a2327",
+  "i": "cie"
+ }
+]

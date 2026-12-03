@@ -1,0 +1,706 @@
+[
+ {
+  "id": "b09-pc1",
+  "k": "xmx684f0rp",
+  "s": "Matemática · números nas notícias",
+  "t": "Um risco 50% maior pode ser quase nada",
+  "b": "Se um risco passa de 2 em mil para 3 em mil, é um aumento relativo de 50%, mas o aumento absoluto é de apenas 1 em mil. As notícias costumam dar só o número relativo.",
+  "p": "Quando leres «aumenta o risco em X%», pergunta qual era o risco de partida.",
+  "q": "Que diferença há entre risco relativo e risco absoluto?",
+  "a": "O relativo compara proporções; o absoluto mostra a diferença real em número de casos.",
+  "x": null,
+  "d": [
+   "Em 1995, um alerta no Reino Unido sobre pílulas contracetivas que duplicavam um risco raro levou muitas mulheres a deixá-las, com aumento de gravidezes indesejadas.",
+   "O psicólogo Gerd Gigerenzer defende que os riscos devem ser comunicados em frequências naturais, como «3 em cada mil».",
+   "O mesmo vale para benefícios: «reduz o risco para metade» pode significar passar de 2 para 1 em mil."
+  ],
+  "r": [
+   "Livro: Risk Savvy · Gerd Gigerenzer",
+   "Tema: literacia estatística"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b09-pc2",
+  "k": "xmx684f0rp",
+  "s": "Matemática · números nas notícias",
+  "t": "Perder 50% e ganhar 50% não te deixa igual",
+  "b": "Se um investimento desce 50% e depois sobe 50%, ficas com 75% do valor inicial. Para recuperar uma queda de 50% é preciso subir 100%.",
+  "p": "Antes de aceitar um risco, calcula quanto terias de ganhar para recuperar uma perda.",
+  "q": "Quanto é preciso subir para recuperar uma queda de 50%?",
+  "a": "100%.",
+  "x": null,
+  "d": [
+   "As percentagens aplicam-se sempre sobre o valor atual, não sobre o inicial.",
+   "Por isso evitar grandes perdas é tão importante nos investimentos.",
+   "Com quedas de 20%, a recuperação necessária é de 25%; com 90%, é de 900%."
+  ],
+  "r": [
+   "Livro: A Psicologia do Dinheiro · Morgan Housel",
+   "Tema: juros compostos"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b09-pc3",
+  "k": "xmx684f0rp",
+  "s": "Matemática · números nas notícias",
+  "t": "Pontos percentuais não são percentagens",
+  "b": "Se o desemprego passa de 5% para 6%, subiu um ponto percentual, mas 20% em termos relativos. Confundir os dois exagera ou disfarça mudanças.",
+  "p": "Quando ouvires «subiu 1%», pergunta se é um ponto percentual ou um por cento.",
+  "q": "Se uma taxa passa de 5% para 6%, quanto subiu em pontos percentuais e em percentagem?",
+  "a": "Subiu 1 ponto percentual e 20% em termos relativos.",
+  "x": null,
+  "d": [
+   "Nas taxas de juro, os bancos falam também em pontos base: 100 pontos base são 1 ponto percentual.",
+   "Políticos e empresas escolhem muitas vezes a forma de apresentar que lhes convém.",
+   "Perguntar «em relação a quê?» resolve a maior parte das confusões."
+  ],
+  "r": [
+   "Livro: Como Mentir com Estatística · Darrell Huff",
+   "Tema: pontos base"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b09-pc4",
+  "k": "xmx684f0rp",
+  "s": "Matemática · números nas notícias",
+  "t": "Um teste com 99% de precisão pode enganar muito",
+  "b": "Se uma doença afeta 1 em cada mil pessoas e um teste acerta em 99% dos casos, a maioria dos resultados positivos é falsa. Há muito mais pessoas saudáveis para gerar falsos positivos.",
+  "p": "Perante um resultado positivo num rastreio, pergunta qual é a probabilidade de ser mesmo a doença.",
+  "q": "Porque podem a maioria dos positivos ser falsos num teste muito preciso?",
+  "a": "Porque, numa doença rara, há muitas mais pessoas saudáveis a gerar falsos positivos.",
+  "x": null,
+  "d": [
+   "Em mil pessoas, haverá cerca de 1 doente e cerca de 10 falsos positivos entre as 999 saudáveis.",
+   "Este raciocínio chama-se teorema de Bayes, ou atenção à taxa de base.",
+   "Por isso os rastreios positivos costumam ser confirmados com outro teste."
+  ],
+  "r": [
+   "Livro: The Book of Why · Judea Pearl",
+   "Tema: teorema de Bayes"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b09-sn1",
+  "k": "xmx684iani",
+  "s": "Sobre a Brevidade da Vida · Séneca",
+  "t": "Não temos pouco tempo: desperdiçamos muito",
+  "b": "Séneca escreveu que a vida é longa o suficiente se for bem usada. O problema é desperdiçá-la em ocupações vazias e na espera pelo futuro.",
+  "p": "Regista durante um dia onde vai o teu tempo e escolhe uma coisa para cortar.",
+  "q": "Segundo Séneca, qual é o problema com o tempo de vida?",
+  "a": "Não é curto: desperdiçamo-lo em ocupações sem valor.",
+  "x": null,
+  "d": [
+   "Séneca critica quem adia viver para a reforma, quando já não tem saúde.",
+   "Compara o tempo ao dinheiro: guardamos este, mas desperdiçamos aquele.",
+   "O texto foi escrito por volta do ano 49 d.C., para um amigo chamado Paulino."
+  ],
+  "r": [
+   "Livro: Sobre a Brevidade da Vida · Séneca",
+   "Livro: Quatro Mil Semanas · Oliver Burkeman"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b09-sn2",
+  "k": "xmx684iani",
+  "s": "Cartas a Lucílio · Séneca",
+  "t": "Pratica a pobreza para perderes o medo dela",
+  "b": "Séneca sugeria passar alguns dias com pouca comida e roupa simples, para perceber que se consegue viver com pouco. O medo da perda diminui quando a experimentamos.",
+  "p": "Experimenta um dia com o mínimo: refeições simples e sem compras.",
+  "q": "Que exercício propunha Séneca para perder o medo da pobreza?",
+  "a": "Viver alguns dias com muito pouco.",
+  "x": null,
+  "d": [
+   "As Cartas a Lucílio são 124 cartas sobre como viver bem.",
+   "O exercício não é sofrimento gratuito, mas um treino para a liberdade.",
+   "Séneca era muito rico, o que torna o conselho ao mesmo tempo prático e polémico."
+  ],
+  "r": [
+   "Livro: Cartas a Lucílio · Séneca",
+   "Tema: estoicismo"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b09-sn3",
+  "k": "xmx684iani",
+  "s": "Sobre a Ira · Séneca",
+  "t": "A ira é uma loucura breve",
+  "b": "Séneca dedicou um livro à ira e chamou-lhe uma loucura breve. Aconselhava a esperar antes de reagir, porque o tempo é o melhor remédio para a raiva.",
+  "p": "Quando sentires raiva, adia a resposta pelo menos até ao dia seguinte.",
+  "q": "Como chamou Séneca à ira?",
+  "a": "Uma loucura breve.",
+  "x": null,
+  "d": [
+   "Séneca propunha rever ao fim do dia as vezes em que se irritou e o que podia ter feito melhor.",
+   "Considerava que a raiva raramente resolve o que promete resolver.",
+   "Psicólogos modernos também recomendam pausas antes de responder em momentos de tensão."
+  ],
+  "r": [
+   "Livro: Sobre a Ira · Séneca",
+   "Tema: regulação emocional"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b09-sn4",
+  "k": "xmx684iani",
+  "s": "Séneca · vida e obra",
+  "t": "O filósofo que aconselhava Nero",
+  "b": "Séneca foi tutor e conselheiro do imperador Nero. Acabou acusado de conspiração e foi obrigado a suicidar-se no ano 65.",
+  "p": "Repara que até os grandes pensadores viveram contradições.",
+  "q": "Que imperador teve Séneca como tutor e conselheiro?",
+  "a": "Nero.",
+  "x": null,
+  "d": [
+   "Nos primeiros anos, o governo de Nero, orientado por Séneca, foi considerado moderado.",
+   "Séneca acumulou grande fortuna, e foi acusado de hipocrisia por pregar a simplicidade.",
+   "Tácito descreve a morte de Séneca como calma e filosófica."
+  ],
+  "r": [
+   "Livro: Anais · Tácito",
+   "Tema: Nero"
+  ],
+  "m": "hat",
+  "ver": true
+ },
+ {
+  "id": "b09-em1",
+  "k": "xmx684iani",
+  "s": "Filosofia · experiências mentais",
+  "t": "Se trocares todas as peças de um navio, ainda é o mesmo navio?",
+  "b": "O navio de Teseu teve todas as tábuas substituídas, uma a uma. Será ainda o mesmo navio? E se alguém o reconstruir com as tábuas velhas?",
+  "p": "Aplica a pergunta a ti: as tuas células renovam-se, mas continuas a ser tu.",
+  "q": "Que pergunta coloca o paradoxo do navio de Teseu?",
+  "a": "Se um objeto com todas as peças trocadas continua a ser o mesmo.",
+  "x": null,
+  "d": [
+   "O paradoxo é contado por Plutarco, historiador grego do século I.",
+   "Thomas Hobbes acrescentou a variante de reconstruir o navio com as tábuas antigas.",
+   "A questão aplica-se à identidade pessoal, às empresas e até às bandas que mudam todos os membros."
+  ],
+  "r": [
+   "Tema: identidade pessoal",
+   "Tema: Plutarco"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b09-em2",
+  "k": "xmx684iani",
+  "s": "Filosofia · experiências mentais",
+  "t": "Escolhe as regras sem saber quem vais ser",
+  "b": "John Rawls propôs escolher as regras da sociedade atrás de um véu de ignorância: sem saber se serias rico, pobre, saudável ou doente. Que regras escolherias?",
+  "p": "Numa decisão de grupo, pergunta que regra aceitarias se não soubesses o teu lugar.",
+  "q": "O que é o véu de ignorância de Rawls?",
+  "a": "Escolher regras sem saber que posição ocuparíamos na sociedade.",
+  "x": null,
+  "d": [
+   "Rawls apresentou a ideia em Uma Teoria da Justiça, de 1971.",
+   "Ele defendia que, nessas condições, as pessoas protegeriam os mais desfavorecidos.",
+   "Críticos, como Robert Nozick, defenderam outras conclusões sobre justiça."
+  ],
+  "r": [
+   "Livro: Uma Teoria da Justiça · John Rawls",
+   "Livro: Justiça · Michael Sandel"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b09-em3",
+  "k": "xmx684iani",
+  "s": "Filosofia · experiências mentais",
+  "t": "Ligavas-te a uma máquina de felicidade?",
+  "b": "Robert Nozick imaginou uma máquina que dá experiências perfeitas para toda a vida, mas falsas. A maioria recusa ligar-se, o que sugere que valorizamos mais do que o prazer.",
+  "p": "Pergunta-te o que, além de te sentires bem, queres que seja real na tua vida.",
+  "q": "Que conclusão sugere a máquina de experiências de Nozick?",
+  "a": "Que valorizamos mais do que o prazer: queremos que as experiências sejam reais.",
+  "x": null,
+  "d": [
+   "Nozick apresentou a ideia em 1974, no livro Anarquia, Estado e Utopia.",
+   "A experiência é usada como argumento contra o hedonismo, a ideia de que só o prazer importa.",
+   "Alguns estudos sugerem que as respostas mudam se a pessoa já estiver ligada à máquina."
+  ],
+  "r": [
+   "Livro: Anarquia, Estado e Utopia · Robert Nozick",
+   "Tema: hedonismo"
+  ],
+  "m": "brain",
+  "ver": true
+ },
+ {
+  "id": "b09-em4",
+  "k": "xmx684iani",
+  "s": "Filosofia · experiências mentais",
+  "t": "Seguir instruções não é perceber",
+  "b": "No quarto chinês de John Searle, uma pessoa que não sabe chinês responde a perguntas seguindo regras de um manual. Por fora parece perceber; por dentro não percebe nada.",
+  "p": "Usa a experiência para pensar no que significa uma máquina «compreender».",
+  "q": "O que pretende mostrar o quarto chinês de Searle?",
+  "a": "Que manipular símbolos segundo regras não é o mesmo que compreender.",
+  "x": null,
+  "d": [
+   "Searle propôs a experiência em 1980, contra a ideia de que um programa pode ter mente.",
+   "Os críticos respondem que o sistema todo, pessoa mais manual, poderia compreender.",
+   "O debate voltou com os grandes modelos de linguagem."
+  ],
+  "r": [
+   "Tema: inteligência artificial",
+   "Tema: filosofia da mente"
+  ],
+  "m": "board",
+  "ver": true
+ },
+ {
+  "id": "b09-ep1",
+  "k": "xmx684iani",
+  "s": "Filosofia · Epicuro",
+  "t": "Para Epicuro, prazer era ausência de dor",
+  "b": "Epicuro não defendia festas sem fim. Para ele, a felicidade era a ausência de dor no corpo e de perturbação na mente, que se alcança com uma vida simples.",
+  "p": "Identifica um prazer simples que te deixa tranquilo e faz mais vezes.",
+  "q": "Como definia Epicuro o prazer?",
+  "a": "Como ausência de dor física e de perturbação mental.",
+  "x": null,
+  "d": [
+   "Ao estado de tranquilidade chamava ataraxia.",
+   "Epicuro dizia que pão e água lhe davam grande prazer quando tinha fome.",
+   "A palavra «epicurista» ganhou um sentido de luxo que Epicuro rejeitaria."
+  ],
+  "r": [
+   "Livro: Carta sobre a Felicidade · Epicuro",
+   "Tema: ataraxia"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b09-ep2",
+  "k": "xmx684iani",
+  "s": "Filosofia · Epicuro",
+  "t": "A amizade é o maior bem",
+  "b": "Epicuro fundou em Atenas uma escola chamada Jardim, onde vivia com amigos. Considerava a amizade a coisa mais importante para uma vida feliz.",
+  "p": "Marca esta semana uma refeição com um amigo.",
+  "q": "O que considerava Epicuro mais importante para uma vida feliz?",
+  "a": "A amizade.",
+  "x": null,
+  "d": [
+   "O Jardim aceitava mulheres e escravos, algo raro na época.",
+   "Epicuro dizia que é preferível comer com um amigo do que comer bem sozinho.",
+   "Estudos modernos sobre felicidade dão razão a Epicuro sobre a importância das relações."
+  ],
+  "r": [
+   "Livro: Carta sobre a Felicidade · Epicuro",
+   "Tema: Estudo de Harvard sobre o Desenvolvimento Adulto"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b09-ep3",
+  "k": "xmx684iani",
+  "s": "Filosofia · Epicuro",
+  "t": "A morte não é nada para nós",
+  "b": "Epicuro argumentava: onde está a morte, não estamos nós; onde estamos nós, não está a morte. Por isso não faz sentido temê-la.",
+  "p": "Quando a ansiedade com a morte aparecer, experimenta o argumento de Epicuro.",
+  "q": "Qual é o argumento de Epicuro contra o medo da morte?",
+  "a": "Quando estamos vivos a morte não está, e quando ela chega já não estamos.",
+  "x": null,
+  "d": [
+   "Lucrécio, poeta romano, desenvolveu a ideia em Da Natureza das Coisas.",
+   "Lucrécio acrescentou que não sofremos pelo tempo antes de nascermos, por isso não devíamos sofrer pelo tempo depois de morrermos.",
+   "Críticos notam que o argumento não resolve o medo de perder o que a vida nos daria."
+  ],
+  "r": [
+   "Livro: Da Natureza das Coisas · Lucrécio",
+   "Tema: filosofia da morte"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b09-ep4",
+  "k": "xmx684iani",
+  "s": "Filosofia · Epicuro",
+  "t": "Nem todos os desejos merecem ser satisfeitos",
+  "b": "Epicuro dividia os desejos em naturais e necessários, como comer; naturais mas não necessários, como comida de luxo; e nem naturais nem necessários, como fama e poder.",
+  "p": "Antes de uma compra, pergunta em que categoria de Epicuro cabe esse desejo.",
+  "q": "Que tipo de desejos considerava Epicuro vazios?",
+  "a": "Os que não são naturais nem necessários, como fama e poder.",
+  "x": null,
+  "d": [
+   "Satisfazer os desejos necessários é fácil e traz tranquilidade.",
+   "Os desejos vazios não têm limite e geram ansiedade.",
+   "A ideia aproxima-se do minimalismo moderno."
+  ],
+  "r": [
+   "Livro: Carta sobre a Felicidade · Epicuro",
+   "Tema: minimalismo"
+  ],
+  "m": "yes",
+  "ver": true
+ },
+ {
+  "id": "b09-ue1",
+  "k": "xmx684phtp",
+  "s": "Sociedade · União Europeia",
+  "t": "Portugal entrou na CEE em 1986",
+  "b": "Portugal aderiu à Comunidade Económica Europeia a 1 de janeiro de 1986, ao mesmo tempo que Espanha. O tratado de adesão foi assinado em 1985, no Mosteiro dos Jerónimos.",
+  "p": "Repara nos projetos à tua volta com a placa de fundos europeus.",
+  "q": "Quando aderiu Portugal à CEE?",
+  "a": "A 1 de janeiro de 1986.",
+  "x": null,
+  "d": [
+   "Mário Soares, então primeiro-ministro, foi um dos principais impulsionadores da adesão.",
+   "Os fundos europeus ajudaram a construir estradas, escolas e outras infraestruturas.",
+   "A CEE deu origem à União Europeia com o Tratado de Maastricht, de 1992."
+  ],
+  "r": [
+   "Tema: Mário Soares",
+   "Tema: fundos estruturais"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b09-ue2",
+  "k": "xmx684phtp",
+  "s": "Sociedade · União Europeia",
+  "t": "Quem faz as leis europeias",
+  "b": "A Comissão Europeia propõe as leis; o Parlamento Europeu, eleito pelos cidadãos, e o Conselho, com ministros dos governos, discutem e aprovam-nas em conjunto.",
+  "p": "Nas eleições europeias, lembra-te de que estás a escolher quem aprova parte das leis que te afetam.",
+  "q": "Quem aprova as leis europeias no procedimento normal?",
+  "a": "O Parlamento Europeu e o Conselho da UE, sob proposta da Comissão.",
+  "x": null,
+  "d": [
+   "O Parlamento Europeu é eleito diretamente desde 1979.",
+   "Portugal elege 21 eurodeputados.",
+   "Os regulamentos aplicam-se diretamente; as diretivas têm de ser passadas para a lei de cada país."
+  ],
+  "r": [
+   "Tema: Parlamento Europeu",
+   "Tema: diretivas e regulamentos"
+  ],
+  "m": "votes",
+  "ver": true
+ },
+ {
+  "id": "b09-ue3",
+  "k": "xmx684phtp",
+  "s": "Sociedade · União Europeia",
+  "t": "As notas e moedas de euro chegaram em 2002",
+  "b": "O euro foi criado em 1999 para pagamentos eletrónicos e as notas e moedas entraram em circulação a 1 de janeiro de 2002. Portugal foi um dos primeiros países.",
+  "p": "Repara no lado nacional das moedas: cada país tem o seu desenho.",
+  "q": "Quando entraram em circulação as notas e moedas de euro?",
+  "a": "A 1 de janeiro de 2002.",
+  "x": null,
+  "d": [
+   "Um euro valia 200,482 escudos.",
+   "As moedas portuguesas têm desenhos com selos do rei D. Afonso Henriques.",
+   "As notas são iguais em todos os países e mostram estilos de arquitetura europeia, não edifícios reais."
+  ],
+  "r": [
+   "Tema: escudo",
+   "Tema: zona euro"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b09-ue4",
+  "k": "xmx684phtp",
+  "s": "Sociedade · União Europeia",
+  "t": "O roaming na UE acabou em 2017",
+  "b": "Desde junho de 2017, usar o telemóvel noutro país da UE custa o mesmo que em casa, dentro de limites de utilização razoável. Foi uma decisão do Parlamento e do Conselho.",
+  "p": "Numa viagem pela Europa, usa os dados móveis sem medo, dentro do teu tarifário.",
+  "q": "Desde quando não há custos de roaming na UE?",
+  "a": "Desde junho de 2017.",
+  "x": null,
+  "d": [
+   "A regra chama-se roaming como em casa.",
+   "Foi prolongada em 2022 por mais dez anos.",
+   "Abrange também a Islândia, a Noruega e o Liechtenstein, mas não a Suíça nem o Reino Unido."
+  ],
+  "r": [
+   "Tema: mercado único digital",
+   "Tema: direitos dos consumidores na UE"
+  ],
+  "m": "link",
+  "ver": true
+ },
+ {
+  "id": "b09-dc1",
+  "k": "xmx684phtp",
+  "s": "Sociedade · direitos do consumidor",
+  "t": "Os bens novos têm três anos de garantia",
+  "b": "Em Portugal, desde 2022, os bens móveis novos comprados a profissionais têm garantia legal de três anos. Se o defeito aparecer, podes pedir reparação ou substituição.",
+  "p": "Guarda as faturas das compras importantes durante pelo menos três anos.",
+  "q": "Quanto tempo de garantia legal têm os bens novos em Portugal?",
+  "a": "Três anos.",
+  "x": null,
+  "d": [
+   "Antes de 2022, a garantia legal era de dois anos.",
+   "Nos primeiros dois anos, presume-se que o defeito já existia na compra.",
+   "Para bens usados, a garantia pode ser reduzida por acordo, mas não abaixo de um certo mínimo."
+  ],
+  "r": [
+   "Tema: garantias",
+   "Tema: DECO"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b09-dc2",
+  "k": "xmx684phtp",
+  "s": "Sociedade · direitos do consumidor",
+  "t": "O Livro de Reclamações também é eletrónico",
+  "b": "As lojas e serviços são obrigados a ter Livro de Reclamações. Desde 2017 existe também a versão eletrónica, para reclamar online.",
+  "p": "Se tiveres um problema com um serviço, procura o Livro de Reclamações eletrónico.",
+  "q": "Que alternativa existe ao Livro de Reclamações em papel?",
+  "a": "O Livro de Reclamações eletrónico.",
+  "x": null,
+  "d": [
+   "A reclamação é enviada à entidade que fiscaliza o setor.",
+   "Recusar o livro ao cliente é uma infração.",
+   "Uma reclamação bem descrita, com datas e documentos, tem mais hipóteses de resultar."
+  ],
+  "r": [
+   "Tema: entidades reguladoras",
+   "Tema: direitos do consumidor"
+  ],
+  "m": "mail",
+  "ver": true
+ },
+ {
+  "id": "b09-dc3",
+  "k": "xmx684phtp",
+  "s": "Sociedade · direitos do consumidor",
+  "t": "Nos saldos, o preço anterior tem de ser verdadeiro",
+  "b": "Quando uma loja anuncia um desconto, o preço de referência deve ser o mais baixo praticado nos 30 dias anteriores. Assim evita-se subir preços antes dos saldos.",
+  "p": "Desconfia de descontos enormes e compara preços antes das promoções.",
+  "q": "Que preço deve servir de referência num desconto anunciado?",
+  "a": "O mais baixo praticado nos 30 dias anteriores.",
+  "x": null,
+  "d": [
+   "A regra resulta de uma diretiva europeia aplicada em Portugal.",
+   "A ASAE fiscaliza as práticas de saldos e promoções.",
+   "Descontos falsos são considerados práticas comerciais desleais."
+  ],
+  "r": [
+   "Tema: ASAE",
+   "Tema: práticas comerciais desleais"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b09-dc4",
+  "k": "xmx684phtp",
+  "s": "Sociedade · direitos do consumidor",
+  "t": "Os conflitos de consumo podem resolver-se sem tribunal",
+  "b": "Os centros de arbitragem de conflitos de consumo resolvem litígios de forma rápida e barata, muitas vezes gratuita. Em certos serviços essenciais, a arbitragem é obrigatória se o consumidor a pedir.",
+  "p": "Num conflito com uma operadora de telecomunicações ou de energia, procura o centro de arbitragem da tua região.",
+  "q": "Que alternativa existe aos tribunais para conflitos de consumo?",
+  "a": "Os centros de arbitragem de conflitos de consumo.",
+  "x": null,
+  "d": [
+   "Nos serviços públicos essenciais, como água, luz, gás e telecomunicações, a empresa não pode recusar a arbitragem.",
+   "A decisão do tribunal arbitral tem o mesmo valor de uma sentença.",
+   "Muitos conflitos resolvem-se logo na fase de mediação."
+  ],
+  "r": [
+   "Tema: serviços públicos essenciais",
+   "Tema: resolução alternativa de litígios"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b09-lp1",
+  "k": "xmx684phtp",
+  "s": "Sociedade · como se faz uma lei",
+  "t": "Uma lei pode nascer do Governo, dos deputados ou dos cidadãos",
+  "b": "Na Assembleia da República, as propostas de lei vêm do Governo e os projetos de lei vêm dos deputados. Os cidadãos também podem apresentar iniciativas legislativas.",
+  "p": "Consulta no site da Assembleia os projetos de lei em discussão.",
+  "q": "Que diferença há entre proposta de lei e projeto de lei?",
+  "a": "A proposta vem do Governo e o projeto vem dos deputados.",
+  "x": null,
+  "d": [
+   "As iniciativas são discutidas em comissão e votadas em plenário.",
+   "Muitas leis são votadas primeiro na generalidade e depois na especialidade.",
+   "O Governo também faz decretos-leis em matérias que não são reservadas à Assembleia."
+  ],
+  "r": [
+   "Tema: Assembleia da República",
+   "Tema: processo legislativo"
+  ],
+  "m": "board",
+  "ver": true
+ },
+ {
+  "id": "b09-lp2",
+  "k": "xmx684phtp",
+  "s": "Sociedade · como se faz uma lei",
+  "t": "20 mil cidadãos podem propor uma lei",
+  "b": "Uma iniciativa legislativa de cidadãos precisa de 20 mil assinaturas para ser discutida na Assembleia da República. As assinaturas podem ser recolhidas online.",
+  "p": "Se te preocupa um tema, procura iniciativas de cidadãos em curso.",
+  "q": "Quantas assinaturas são precisas para uma iniciativa legislativa de cidadãos?",
+  "a": "20 mil.",
+  "x": null,
+  "d": [
+   "Também existe o direito de petição: com 7500 assinaturas, uma petição é discutida em plenário.",
+   "O número de assinaturas para iniciativas legislativas foi reduzido ao longo dos anos para facilitar a participação.",
+   "A Assembleia discute a iniciativa, mas não é obrigada a aprová-la."
+  ],
+  "r": [
+   "Tema: petições",
+   "Tema: participação cívica"
+  ],
+  "m": "votes",
+  "ver": true
+ },
+ {
+  "id": "b09-lp3",
+  "k": "xmx684phtp",
+  "s": "Sociedade · como se faz uma lei",
+  "t": "O Presidente pode vetar uma lei",
+  "b": "Depois de aprovada, a lei vai ao Presidente da República, que pode promulgá-la, vetá-la ou enviá-la ao Tribunal Constitucional. A Assembleia pode ultrapassar um veto político votando de novo.",
+  "p": "Repara nas notícias sobre vetos presidenciais e no que acontece a seguir.",
+  "q": "O que pode fazer o Presidente da República perante uma lei aprovada?",
+  "a": "Promulgá-la, vetá-la ou pedir a fiscalização ao Tribunal Constitucional.",
+  "x": null,
+  "d": [
+   "Para ultrapassar o veto é preciso, em regra, maioria absoluta dos deputados; em certas leis, dois terços.",
+   "Se o Tribunal Constitucional considerar a lei inconstitucional, o Presidente tem de a vetar.",
+   "O Presidente também promulga os decretos-leis do Governo, e esse veto é absoluto."
+  ],
+  "r": [
+   "Tema: Presidente da República",
+   "Tema: Tribunal Constitucional"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b09-lp4",
+  "k": "xmx684phtp",
+  "s": "Sociedade · como se faz uma lei",
+  "t": "Uma lei só vale depois de publicada",
+  "b": "As leis só produzem efeitos depois de publicadas no Diário da República. Se não indicarem data, entram em vigor cinco dias depois da publicação.",
+  "p": "Consulta o Diário da República online: é gratuito e tem as leis em vigor.",
+  "q": "Quando entra em vigor uma lei que não indica a data?",
+  "a": "Cinco dias depois da publicação no Diário da República.",
+  "x": null,
+  "d": [
+   "O período entre a publicação e a entrada em vigor chama-se vacatio legis.",
+   "O Diário da República está disponível gratuitamente online.",
+   "Muitas leis indicam uma data própria, por exemplo o primeiro dia do mês seguinte."
+  ],
+  "r": [
+   "Tema: Diário da República",
+   "Tema: vacatio legis"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b09-st1",
+  "k": "xmx684tb0w",
+  "s": "Espaço · estrelas",
+  "t": "O Sol funde hidrogénio em hélio",
+  "b": "No centro do Sol, a temperatura de milhões de graus junta núcleos de hidrogénio e forma hélio, libertando energia. É essa energia que chega até nós como luz e calor.",
+  "p": "Lembra-te de que a luz do dia vem de reações nucleares a 150 milhões de quilómetros.",
+  "q": "Que reação produz a energia do Sol?",
+  "a": "A fusão nuclear de hidrogénio em hélio.",
+  "x": null,
+  "d": [
+   "A cada segundo, o Sol converte milhões de toneladas de massa em energia.",
+   "A energia demora milhares de anos a sair do interior do Sol até à superfície.",
+   "Investigadores tentam reproduzir a fusão na Terra para produzir eletricidade."
+  ],
+  "r": [
+   "Tema: fusão nuclear",
+   "Tema: ITER"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b09-st2",
+  "k": "xmx684tb0w",
+  "s": "Espaço · estrelas",
+  "t": "Somos feitos de poeira de estrelas",
+  "b": "O carbono, o oxigénio e o ferro do nosso corpo foram produzidos no interior de estrelas que já morreram. As explosões de estrelas espalharam esses elementos pelo espaço.",
+  "p": "Na próxima noite estrelada, lembra-te de que partilhas átomos com estrelas antigas.",
+  "q": "Onde se formaram os elementos do nosso corpo, como o carbono e o ferro?",
+  "a": "No interior de estrelas e nas suas explosões.",
+  "x": null,
+  "d": [
+   "Só o hidrogénio e parte do hélio vêm do Big Bang.",
+   "Elementos como o ouro formam-se sobretudo em colisões de estrelas de neutrões.",
+   "Carl Sagan popularizou a frase «somos feitos de matéria de estrelas»."
+  ],
+  "r": [
+   "Livro: Cosmos · Carl Sagan",
+   "Tema: supernovas"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b09-st3",
+  "k": "xmx684tb0w",
+  "s": "Espaço · estrelas",
+  "t": "A estrela mais próxima está a mais de quatro anos-luz",
+  "b": "A estrela mais próxima do Sol, Proxima Centauri, fica a cerca de 4,2 anos-luz. Com as nossas sondas mais rápidas, a viagem demoraria milhares de anos.",
+  "p": "Pensa que a luz dessa estrela que vês hoje partiu há mais de quatro anos.",
+  "q": "Qual é a estrela mais próxima do Sol?",
+  "a": "Proxima Centauri.",
+  "x": null,
+  "d": [
+   "Proxima Centauri é uma anã vermelha, demasiado ténue para se ver a olho nu.",
+   "Tem pelo menos um planeta na zona habitável, Proxima b.",
+   "Faz parte do sistema Alfa Centauri, visível no hemisfério sul."
+  ],
+  "r": [
+   "Tema: Alfa Centauri",
+   "Tema: exoplanetas"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b09-st4",
+  "k": "xmx684tb0w",
+  "s": "Espaço · estrelas",
+  "t": "O Sol vai crescer e engolir os planetas interiores",
+  "b": "Daqui a cerca de cinco mil milhões de anos, o Sol vai esgotar o hidrogénio do centro e inchar como gigante vermelha. Mercúrio e Vénus serão engolidos; a Terra talvez também.",
+  "p": "Lembra-te de que até as estrelas têm um ciclo de vida.",
+  "q": "O que acontecerá ao Sol daqui a cerca de cinco mil milhões de anos?",
+  "a": "Vai transformar-se numa gigante vermelha.",
+  "x": null,
+  "d": [
+   "O Sol tem cerca de 4,6 mil milhões de anos, perto de metade da sua vida.",
+   "Muito antes disso, o aumento lento do brilho tornará a Terra demasiado quente para os oceanos.",
+   "No fim, o Sol ficará uma anã branca, pequena e muito densa."
+  ],
+  "r": [
+   "Tema: evolução estelar",
+   "Tema: anãs brancas"
+  ],
+  "m": "hourglass",
+  "ver": true
+ }
+]

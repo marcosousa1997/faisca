@@ -7665,5 +7665,1413 @@
   ],
   "m": "duo",
   "ver": true
+ },
+ {
+  "id": "b09-pc1",
+  "k": "xmx684f0rp",
+  "s": "Matemática · números nas notícias",
+  "t": "Um risco 50% maior pode ser quase nada",
+  "b": "Se um risco passa de 2 em mil para 3 em mil, é um aumento relativo de 50%, mas o aumento absoluto é de apenas 1 em mil. As notícias costumam dar só o número relativo.",
+  "p": "Quando leres «aumenta o risco em X%», pergunta qual era o risco de partida.",
+  "q": "Que diferença há entre risco relativo e risco absoluto?",
+  "a": "O relativo compara proporções; o absoluto mostra a diferença real em número de casos.",
+  "x": null,
+  "d": [
+   "Em 1995, um alerta no Reino Unido sobre pílulas contracetivas que duplicavam um risco raro levou muitas mulheres a deixá-las, com aumento de gravidezes indesejadas.",
+   "O psicólogo Gerd Gigerenzer defende que os riscos devem ser comunicados em frequências naturais, como «3 em cada mil».",
+   "O mesmo vale para benefícios: «reduz o risco para metade» pode significar passar de 2 para 1 em mil."
+  ],
+  "r": [
+   "Livro: Risk Savvy · Gerd Gigerenzer",
+   "Tema: literacia estatística"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b09-pc2",
+  "k": "xmx684f0rp",
+  "s": "Matemática · números nas notícias",
+  "t": "Perder 50% e ganhar 50% não te deixa igual",
+  "b": "Se um investimento desce 50% e depois sobe 50%, ficas com 75% do valor inicial. Para recuperar uma queda de 50% é preciso subir 100%.",
+  "p": "Antes de aceitar um risco, calcula quanto terias de ganhar para recuperar uma perda.",
+  "q": "Quanto é preciso subir para recuperar uma queda de 50%?",
+  "a": "100%.",
+  "x": null,
+  "d": [
+   "As percentagens aplicam-se sempre sobre o valor atual, não sobre o inicial.",
+   "Por isso evitar grandes perdas é tão importante nos investimentos.",
+   "Com quedas de 20%, a recuperação necessária é de 25%; com 90%, é de 900%."
+  ],
+  "r": [
+   "Livro: A Psicologia do Dinheiro · Morgan Housel",
+   "Tema: juros compostos"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b09-pc3",
+  "k": "xmx684f0rp",
+  "s": "Matemática · números nas notícias",
+  "t": "Pontos percentuais não são percentagens",
+  "b": "Se o desemprego passa de 5% para 6%, subiu um ponto percentual, mas 20% em termos relativos. Confundir os dois exagera ou disfarça mudanças.",
+  "p": "Quando ouvires «subiu 1%», pergunta se é um ponto percentual ou um por cento.",
+  "q": "Se uma taxa passa de 5% para 6%, quanto subiu em pontos percentuais e em percentagem?",
+  "a": "Subiu 1 ponto percentual e 20% em termos relativos.",
+  "x": null,
+  "d": [
+   "Nas taxas de juro, os bancos falam também em pontos base: 100 pontos base são 1 ponto percentual.",
+   "Políticos e empresas escolhem muitas vezes a forma de apresentar que lhes convém.",
+   "Perguntar «em relação a quê?» resolve a maior parte das confusões."
+  ],
+  "r": [
+   "Livro: Como Mentir com Estatística · Darrell Huff",
+   "Tema: pontos base"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b09-pc4",
+  "k": "xmx684f0rp",
+  "s": "Matemática · números nas notícias",
+  "t": "Um teste com 99% de precisão pode enganar muito",
+  "b": "Se uma doença afeta 1 em cada mil pessoas e um teste acerta em 99% dos casos, a maioria dos resultados positivos é falsa. Há muito mais pessoas saudáveis para gerar falsos positivos.",
+  "p": "Perante um resultado positivo num rastreio, pergunta qual é a probabilidade de ser mesmo a doença.",
+  "q": "Porque podem a maioria dos positivos ser falsos num teste muito preciso?",
+  "a": "Porque, numa doença rara, há muitas mais pessoas saudáveis a gerar falsos positivos.",
+  "x": null,
+  "d": [
+   "Em mil pessoas, haverá cerca de 1 doente e cerca de 10 falsos positivos entre as 999 saudáveis.",
+   "Este raciocínio chama-se teorema de Bayes, ou atenção à taxa de base.",
+   "Por isso os rastreios positivos costumam ser confirmados com outro teste."
+  ],
+  "r": [
+   "Livro: The Book of Why · Judea Pearl",
+   "Tema: teorema de Bayes"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b09-sn1",
+  "k": "xmx684iani",
+  "s": "Sobre a Brevidade da Vida · Séneca",
+  "t": "Não temos pouco tempo: desperdiçamos muito",
+  "b": "Séneca escreveu que a vida é longa o suficiente se for bem usada. O problema é desperdiçá-la em ocupações vazias e na espera pelo futuro.",
+  "p": "Regista durante um dia onde vai o teu tempo e escolhe uma coisa para cortar.",
+  "q": "Segundo Séneca, qual é o problema com o tempo de vida?",
+  "a": "Não é curto: desperdiçamo-lo em ocupações sem valor.",
+  "x": null,
+  "d": [
+   "Séneca critica quem adia viver para a reforma, quando já não tem saúde.",
+   "Compara o tempo ao dinheiro: guardamos este, mas desperdiçamos aquele.",
+   "O texto foi escrito por volta do ano 49 d.C., para um amigo chamado Paulino."
+  ],
+  "r": [
+   "Livro: Sobre a Brevidade da Vida · Séneca",
+   "Livro: Quatro Mil Semanas · Oliver Burkeman"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b09-sn2",
+  "k": "xmx684iani",
+  "s": "Cartas a Lucílio · Séneca",
+  "t": "Pratica a pobreza para perderes o medo dela",
+  "b": "Séneca sugeria passar alguns dias com pouca comida e roupa simples, para perceber que se consegue viver com pouco. O medo da perda diminui quando a experimentamos.",
+  "p": "Experimenta um dia com o mínimo: refeições simples e sem compras.",
+  "q": "Que exercício propunha Séneca para perder o medo da pobreza?",
+  "a": "Viver alguns dias com muito pouco.",
+  "x": null,
+  "d": [
+   "As Cartas a Lucílio são 124 cartas sobre como viver bem.",
+   "O exercício não é sofrimento gratuito, mas um treino para a liberdade.",
+   "Séneca era muito rico, o que torna o conselho ao mesmo tempo prático e polémico."
+  ],
+  "r": [
+   "Livro: Cartas a Lucílio · Séneca",
+   "Tema: estoicismo"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b09-sn3",
+  "k": "xmx684iani",
+  "s": "Sobre a Ira · Séneca",
+  "t": "A ira é uma loucura breve",
+  "b": "Séneca dedicou um livro à ira e chamou-lhe uma loucura breve. Aconselhava a esperar antes de reagir, porque o tempo é o melhor remédio para a raiva.",
+  "p": "Quando sentires raiva, adia a resposta pelo menos até ao dia seguinte.",
+  "q": "Como chamou Séneca à ira?",
+  "a": "Uma loucura breve.",
+  "x": null,
+  "d": [
+   "Séneca propunha rever ao fim do dia as vezes em que se irritou e o que podia ter feito melhor.",
+   "Considerava que a raiva raramente resolve o que promete resolver.",
+   "Psicólogos modernos também recomendam pausas antes de responder em momentos de tensão."
+  ],
+  "r": [
+   "Livro: Sobre a Ira · Séneca",
+   "Tema: regulação emocional"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b09-sn4",
+  "k": "xmx684iani",
+  "s": "Séneca · vida e obra",
+  "t": "O filósofo que aconselhava Nero",
+  "b": "Séneca foi tutor e conselheiro do imperador Nero. Acabou acusado de conspiração e foi obrigado a suicidar-se no ano 65.",
+  "p": "Repara que até os grandes pensadores viveram contradições.",
+  "q": "Que imperador teve Séneca como tutor e conselheiro?",
+  "a": "Nero.",
+  "x": null,
+  "d": [
+   "Nos primeiros anos, o governo de Nero, orientado por Séneca, foi considerado moderado.",
+   "Séneca acumulou grande fortuna, e foi acusado de hipocrisia por pregar a simplicidade.",
+   "Tácito descreve a morte de Séneca como calma e filosófica."
+  ],
+  "r": [
+   "Livro: Anais · Tácito",
+   "Tema: Nero"
+  ],
+  "m": "hat",
+  "ver": true
+ },
+ {
+  "id": "b09-em1",
+  "k": "xmx684iani",
+  "s": "Filosofia · experiências mentais",
+  "t": "Se trocares todas as peças de um navio, ainda é o mesmo navio?",
+  "b": "O navio de Teseu teve todas as tábuas substituídas, uma a uma. Será ainda o mesmo navio? E se alguém o reconstruir com as tábuas velhas?",
+  "p": "Aplica a pergunta a ti: as tuas células renovam-se, mas continuas a ser tu.",
+  "q": "Que pergunta coloca o paradoxo do navio de Teseu?",
+  "a": "Se um objeto com todas as peças trocadas continua a ser o mesmo.",
+  "x": null,
+  "d": [
+   "O paradoxo é contado por Plutarco, historiador grego do século I.",
+   "Thomas Hobbes acrescentou a variante de reconstruir o navio com as tábuas antigas.",
+   "A questão aplica-se à identidade pessoal, às empresas e até às bandas que mudam todos os membros."
+  ],
+  "r": [
+   "Tema: identidade pessoal",
+   "Tema: Plutarco"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b09-em2",
+  "k": "xmx684iani",
+  "s": "Filosofia · experiências mentais",
+  "t": "Escolhe as regras sem saber quem vais ser",
+  "b": "John Rawls propôs escolher as regras da sociedade atrás de um véu de ignorância: sem saber se serias rico, pobre, saudável ou doente. Que regras escolherias?",
+  "p": "Numa decisão de grupo, pergunta que regra aceitarias se não soubesses o teu lugar.",
+  "q": "O que é o véu de ignorância de Rawls?",
+  "a": "Escolher regras sem saber que posição ocuparíamos na sociedade.",
+  "x": null,
+  "d": [
+   "Rawls apresentou a ideia em Uma Teoria da Justiça, de 1971.",
+   "Ele defendia que, nessas condições, as pessoas protegeriam os mais desfavorecidos.",
+   "Críticos, como Robert Nozick, defenderam outras conclusões sobre justiça."
+  ],
+  "r": [
+   "Livro: Uma Teoria da Justiça · John Rawls",
+   "Livro: Justiça · Michael Sandel"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b09-em3",
+  "k": "xmx684iani",
+  "s": "Filosofia · experiências mentais",
+  "t": "Ligavas-te a uma máquina de felicidade?",
+  "b": "Robert Nozick imaginou uma máquina que dá experiências perfeitas para toda a vida, mas falsas. A maioria recusa ligar-se, o que sugere que valorizamos mais do que o prazer.",
+  "p": "Pergunta-te o que, além de te sentires bem, queres que seja real na tua vida.",
+  "q": "Que conclusão sugere a máquina de experiências de Nozick?",
+  "a": "Que valorizamos mais do que o prazer: queremos que as experiências sejam reais.",
+  "x": null,
+  "d": [
+   "Nozick apresentou a ideia em 1974, no livro Anarquia, Estado e Utopia.",
+   "A experiência é usada como argumento contra o hedonismo, a ideia de que só o prazer importa.",
+   "Alguns estudos sugerem que as respostas mudam se a pessoa já estiver ligada à máquina."
+  ],
+  "r": [
+   "Livro: Anarquia, Estado e Utopia · Robert Nozick",
+   "Tema: hedonismo"
+  ],
+  "m": "brain",
+  "ver": true
+ },
+ {
+  "id": "b09-em4",
+  "k": "xmx684iani",
+  "s": "Filosofia · experiências mentais",
+  "t": "Seguir instruções não é perceber",
+  "b": "No quarto chinês de John Searle, uma pessoa que não sabe chinês responde a perguntas seguindo regras de um manual. Por fora parece perceber; por dentro não percebe nada.",
+  "p": "Usa a experiência para pensar no que significa uma máquina «compreender».",
+  "q": "O que pretende mostrar o quarto chinês de Searle?",
+  "a": "Que manipular símbolos segundo regras não é o mesmo que compreender.",
+  "x": null,
+  "d": [
+   "Searle propôs a experiência em 1980, contra a ideia de que um programa pode ter mente.",
+   "Os críticos respondem que o sistema todo, pessoa mais manual, poderia compreender.",
+   "O debate voltou com os grandes modelos de linguagem."
+  ],
+  "r": [
+   "Tema: inteligência artificial",
+   "Tema: filosofia da mente"
+  ],
+  "m": "board",
+  "ver": true
+ },
+ {
+  "id": "b09-ep1",
+  "k": "xmx684iani",
+  "s": "Filosofia · Epicuro",
+  "t": "Para Epicuro, prazer era ausência de dor",
+  "b": "Epicuro não defendia festas sem fim. Para ele, a felicidade era a ausência de dor no corpo e de perturbação na mente, que se alcança com uma vida simples.",
+  "p": "Identifica um prazer simples que te deixa tranquilo e faz mais vezes.",
+  "q": "Como definia Epicuro o prazer?",
+  "a": "Como ausência de dor física e de perturbação mental.",
+  "x": null,
+  "d": [
+   "Ao estado de tranquilidade chamava ataraxia.",
+   "Epicuro dizia que pão e água lhe davam grande prazer quando tinha fome.",
+   "A palavra «epicurista» ganhou um sentido de luxo que Epicuro rejeitaria."
+  ],
+  "r": [
+   "Livro: Carta sobre a Felicidade · Epicuro",
+   "Tema: ataraxia"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b09-ep2",
+  "k": "xmx684iani",
+  "s": "Filosofia · Epicuro",
+  "t": "A amizade é o maior bem",
+  "b": "Epicuro fundou em Atenas uma escola chamada Jardim, onde vivia com amigos. Considerava a amizade a coisa mais importante para uma vida feliz.",
+  "p": "Marca esta semana uma refeição com um amigo.",
+  "q": "O que considerava Epicuro mais importante para uma vida feliz?",
+  "a": "A amizade.",
+  "x": null,
+  "d": [
+   "O Jardim aceitava mulheres e escravos, algo raro na época.",
+   "Epicuro dizia que é preferível comer com um amigo do que comer bem sozinho.",
+   "Estudos modernos sobre felicidade dão razão a Epicuro sobre a importância das relações."
+  ],
+  "r": [
+   "Livro: Carta sobre a Felicidade · Epicuro",
+   "Tema: Estudo de Harvard sobre o Desenvolvimento Adulto"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b09-ep3",
+  "k": "xmx684iani",
+  "s": "Filosofia · Epicuro",
+  "t": "A morte não é nada para nós",
+  "b": "Epicuro argumentava: onde está a morte, não estamos nós; onde estamos nós, não está a morte. Por isso não faz sentido temê-la.",
+  "p": "Quando a ansiedade com a morte aparecer, experimenta o argumento de Epicuro.",
+  "q": "Qual é o argumento de Epicuro contra o medo da morte?",
+  "a": "Quando estamos vivos a morte não está, e quando ela chega já não estamos.",
+  "x": null,
+  "d": [
+   "Lucrécio, poeta romano, desenvolveu a ideia em Da Natureza das Coisas.",
+   "Lucrécio acrescentou que não sofremos pelo tempo antes de nascermos, por isso não devíamos sofrer pelo tempo depois de morrermos.",
+   "Críticos notam que o argumento não resolve o medo de perder o que a vida nos daria."
+  ],
+  "r": [
+   "Livro: Da Natureza das Coisas · Lucrécio",
+   "Tema: filosofia da morte"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b09-ep4",
+  "k": "xmx684iani",
+  "s": "Filosofia · Epicuro",
+  "t": "Nem todos os desejos merecem ser satisfeitos",
+  "b": "Epicuro dividia os desejos em naturais e necessários, como comer; naturais mas não necessários, como comida de luxo; e nem naturais nem necessários, como fama e poder.",
+  "p": "Antes de uma compra, pergunta em que categoria de Epicuro cabe esse desejo.",
+  "q": "Que tipo de desejos considerava Epicuro vazios?",
+  "a": "Os que não são naturais nem necessários, como fama e poder.",
+  "x": null,
+  "d": [
+   "Satisfazer os desejos necessários é fácil e traz tranquilidade.",
+   "Os desejos vazios não têm limite e geram ansiedade.",
+   "A ideia aproxima-se do minimalismo moderno."
+  ],
+  "r": [
+   "Livro: Carta sobre a Felicidade · Epicuro",
+   "Tema: minimalismo"
+  ],
+  "m": "yes",
+  "ver": true
+ },
+ {
+  "id": "b09-ue1",
+  "k": "xmx684phtp",
+  "s": "Sociedade · União Europeia",
+  "t": "Portugal entrou na CEE em 1986",
+  "b": "Portugal aderiu à Comunidade Económica Europeia a 1 de janeiro de 1986, ao mesmo tempo que Espanha. O tratado de adesão foi assinado em 1985, no Mosteiro dos Jerónimos.",
+  "p": "Repara nos projetos à tua volta com a placa de fundos europeus.",
+  "q": "Quando aderiu Portugal à CEE?",
+  "a": "A 1 de janeiro de 1986.",
+  "x": null,
+  "d": [
+   "Mário Soares, então primeiro-ministro, foi um dos principais impulsionadores da adesão.",
+   "Os fundos europeus ajudaram a construir estradas, escolas e outras infraestruturas.",
+   "A CEE deu origem à União Europeia com o Tratado de Maastricht, de 1992."
+  ],
+  "r": [
+   "Tema: Mário Soares",
+   "Tema: fundos estruturais"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b09-ue2",
+  "k": "xmx684phtp",
+  "s": "Sociedade · União Europeia",
+  "t": "Quem faz as leis europeias",
+  "b": "A Comissão Europeia propõe as leis; o Parlamento Europeu, eleito pelos cidadãos, e o Conselho, com ministros dos governos, discutem e aprovam-nas em conjunto.",
+  "p": "Nas eleições europeias, lembra-te de que estás a escolher quem aprova parte das leis que te afetam.",
+  "q": "Quem aprova as leis europeias no procedimento normal?",
+  "a": "O Parlamento Europeu e o Conselho da UE, sob proposta da Comissão.",
+  "x": null,
+  "d": [
+   "O Parlamento Europeu é eleito diretamente desde 1979.",
+   "Portugal elege 21 eurodeputados.",
+   "Os regulamentos aplicam-se diretamente; as diretivas têm de ser passadas para a lei de cada país."
+  ],
+  "r": [
+   "Tema: Parlamento Europeu",
+   "Tema: diretivas e regulamentos"
+  ],
+  "m": "votes",
+  "ver": true
+ },
+ {
+  "id": "b09-ue3",
+  "k": "xmx684phtp",
+  "s": "Sociedade · União Europeia",
+  "t": "As notas e moedas de euro chegaram em 2002",
+  "b": "O euro foi criado em 1999 para pagamentos eletrónicos e as notas e moedas entraram em circulação a 1 de janeiro de 2002. Portugal foi um dos primeiros países.",
+  "p": "Repara no lado nacional das moedas: cada país tem o seu desenho.",
+  "q": "Quando entraram em circulação as notas e moedas de euro?",
+  "a": "A 1 de janeiro de 2002.",
+  "x": null,
+  "d": [
+   "Um euro valia 200,482 escudos.",
+   "As moedas portuguesas têm desenhos com selos do rei D. Afonso Henriques.",
+   "As notas são iguais em todos os países e mostram estilos de arquitetura europeia, não edifícios reais."
+  ],
+  "r": [
+   "Tema: escudo",
+   "Tema: zona euro"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b09-ue4",
+  "k": "xmx684phtp",
+  "s": "Sociedade · União Europeia",
+  "t": "O roaming na UE acabou em 2017",
+  "b": "Desde junho de 2017, usar o telemóvel noutro país da UE custa o mesmo que em casa, dentro de limites de utilização razoável. Foi uma decisão do Parlamento e do Conselho.",
+  "p": "Numa viagem pela Europa, usa os dados móveis sem medo, dentro do teu tarifário.",
+  "q": "Desde quando não há custos de roaming na UE?",
+  "a": "Desde junho de 2017.",
+  "x": null,
+  "d": [
+   "A regra chama-se roaming como em casa.",
+   "Foi prolongada em 2022 por mais dez anos.",
+   "Abrange também a Islândia, a Noruega e o Liechtenstein, mas não a Suíça nem o Reino Unido."
+  ],
+  "r": [
+   "Tema: mercado único digital",
+   "Tema: direitos dos consumidores na UE"
+  ],
+  "m": "link",
+  "ver": true
+ },
+ {
+  "id": "b09-dc1",
+  "k": "xmx684phtp",
+  "s": "Sociedade · direitos do consumidor",
+  "t": "Os bens novos têm três anos de garantia",
+  "b": "Em Portugal, desde 2022, os bens móveis novos comprados a profissionais têm garantia legal de três anos. Se o defeito aparecer, podes pedir reparação ou substituição.",
+  "p": "Guarda as faturas das compras importantes durante pelo menos três anos.",
+  "q": "Quanto tempo de garantia legal têm os bens novos em Portugal?",
+  "a": "Três anos.",
+  "x": null,
+  "d": [
+   "Antes de 2022, a garantia legal era de dois anos.",
+   "Nos primeiros dois anos, presume-se que o defeito já existia na compra.",
+   "Para bens usados, a garantia pode ser reduzida por acordo, mas não abaixo de um certo mínimo."
+  ],
+  "r": [
+   "Tema: garantias",
+   "Tema: DECO"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b09-dc2",
+  "k": "xmx684phtp",
+  "s": "Sociedade · direitos do consumidor",
+  "t": "O Livro de Reclamações também é eletrónico",
+  "b": "As lojas e serviços são obrigados a ter Livro de Reclamações. Desde 2017 existe também a versão eletrónica, para reclamar online.",
+  "p": "Se tiveres um problema com um serviço, procura o Livro de Reclamações eletrónico.",
+  "q": "Que alternativa existe ao Livro de Reclamações em papel?",
+  "a": "O Livro de Reclamações eletrónico.",
+  "x": null,
+  "d": [
+   "A reclamação é enviada à entidade que fiscaliza o setor.",
+   "Recusar o livro ao cliente é uma infração.",
+   "Uma reclamação bem descrita, com datas e documentos, tem mais hipóteses de resultar."
+  ],
+  "r": [
+   "Tema: entidades reguladoras",
+   "Tema: direitos do consumidor"
+  ],
+  "m": "mail",
+  "ver": true
+ },
+ {
+  "id": "b09-dc3",
+  "k": "xmx684phtp",
+  "s": "Sociedade · direitos do consumidor",
+  "t": "Nos saldos, o preço anterior tem de ser verdadeiro",
+  "b": "Quando uma loja anuncia um desconto, o preço de referência deve ser o mais baixo praticado nos 30 dias anteriores. Assim evita-se subir preços antes dos saldos.",
+  "p": "Desconfia de descontos enormes e compara preços antes das promoções.",
+  "q": "Que preço deve servir de referência num desconto anunciado?",
+  "a": "O mais baixo praticado nos 30 dias anteriores.",
+  "x": null,
+  "d": [
+   "A regra resulta de uma diretiva europeia aplicada em Portugal.",
+   "A ASAE fiscaliza as práticas de saldos e promoções.",
+   "Descontos falsos são considerados práticas comerciais desleais."
+  ],
+  "r": [
+   "Tema: ASAE",
+   "Tema: práticas comerciais desleais"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b09-dc4",
+  "k": "xmx684phtp",
+  "s": "Sociedade · direitos do consumidor",
+  "t": "Os conflitos de consumo podem resolver-se sem tribunal",
+  "b": "Os centros de arbitragem de conflitos de consumo resolvem litígios de forma rápida e barata, muitas vezes gratuita. Em certos serviços essenciais, a arbitragem é obrigatória se o consumidor a pedir.",
+  "p": "Num conflito com uma operadora de telecomunicações ou de energia, procura o centro de arbitragem da tua região.",
+  "q": "Que alternativa existe aos tribunais para conflitos de consumo?",
+  "a": "Os centros de arbitragem de conflitos de consumo.",
+  "x": null,
+  "d": [
+   "Nos serviços públicos essenciais, como água, luz, gás e telecomunicações, a empresa não pode recusar a arbitragem.",
+   "A decisão do tribunal arbitral tem o mesmo valor de uma sentença.",
+   "Muitos conflitos resolvem-se logo na fase de mediação."
+  ],
+  "r": [
+   "Tema: serviços públicos essenciais",
+   "Tema: resolução alternativa de litígios"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b09-lp1",
+  "k": "xmx684phtp",
+  "s": "Sociedade · como se faz uma lei",
+  "t": "Uma lei pode nascer do Governo, dos deputados ou dos cidadãos",
+  "b": "Na Assembleia da República, as propostas de lei vêm do Governo e os projetos de lei vêm dos deputados. Os cidadãos também podem apresentar iniciativas legislativas.",
+  "p": "Consulta no site da Assembleia os projetos de lei em discussão.",
+  "q": "Que diferença há entre proposta de lei e projeto de lei?",
+  "a": "A proposta vem do Governo e o projeto vem dos deputados.",
+  "x": null,
+  "d": [
+   "As iniciativas são discutidas em comissão e votadas em plenário.",
+   "Muitas leis são votadas primeiro na generalidade e depois na especialidade.",
+   "O Governo também faz decretos-leis em matérias que não são reservadas à Assembleia."
+  ],
+  "r": [
+   "Tema: Assembleia da República",
+   "Tema: processo legislativo"
+  ],
+  "m": "board",
+  "ver": true
+ },
+ {
+  "id": "b09-lp2",
+  "k": "xmx684phtp",
+  "s": "Sociedade · como se faz uma lei",
+  "t": "20 mil cidadãos podem propor uma lei",
+  "b": "Uma iniciativa legislativa de cidadãos precisa de 20 mil assinaturas para ser discutida na Assembleia da República. As assinaturas podem ser recolhidas online.",
+  "p": "Se te preocupa um tema, procura iniciativas de cidadãos em curso.",
+  "q": "Quantas assinaturas são precisas para uma iniciativa legislativa de cidadãos?",
+  "a": "20 mil.",
+  "x": null,
+  "d": [
+   "Também existe o direito de petição: com 7500 assinaturas, uma petição é discutida em plenário.",
+   "O número de assinaturas para iniciativas legislativas foi reduzido ao longo dos anos para facilitar a participação.",
+   "A Assembleia discute a iniciativa, mas não é obrigada a aprová-la."
+  ],
+  "r": [
+   "Tema: petições",
+   "Tema: participação cívica"
+  ],
+  "m": "votes",
+  "ver": true
+ },
+ {
+  "id": "b09-lp3",
+  "k": "xmx684phtp",
+  "s": "Sociedade · como se faz uma lei",
+  "t": "O Presidente pode vetar uma lei",
+  "b": "Depois de aprovada, a lei vai ao Presidente da República, que pode promulgá-la, vetá-la ou enviá-la ao Tribunal Constitucional. A Assembleia pode ultrapassar um veto político votando de novo.",
+  "p": "Repara nas notícias sobre vetos presidenciais e no que acontece a seguir.",
+  "q": "O que pode fazer o Presidente da República perante uma lei aprovada?",
+  "a": "Promulgá-la, vetá-la ou pedir a fiscalização ao Tribunal Constitucional.",
+  "x": null,
+  "d": [
+   "Para ultrapassar o veto é preciso, em regra, maioria absoluta dos deputados; em certas leis, dois terços.",
+   "Se o Tribunal Constitucional considerar a lei inconstitucional, o Presidente tem de a vetar.",
+   "O Presidente também promulga os decretos-leis do Governo, e esse veto é absoluto."
+  ],
+  "r": [
+   "Tema: Presidente da República",
+   "Tema: Tribunal Constitucional"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b09-lp4",
+  "k": "xmx684phtp",
+  "s": "Sociedade · como se faz uma lei",
+  "t": "Uma lei só vale depois de publicada",
+  "b": "As leis só produzem efeitos depois de publicadas no Diário da República. Se não indicarem data, entram em vigor cinco dias depois da publicação.",
+  "p": "Consulta o Diário da República online: é gratuito e tem as leis em vigor.",
+  "q": "Quando entra em vigor uma lei que não indica a data?",
+  "a": "Cinco dias depois da publicação no Diário da República.",
+  "x": null,
+  "d": [
+   "O período entre a publicação e a entrada em vigor chama-se vacatio legis.",
+   "O Diário da República está disponível gratuitamente online.",
+   "Muitas leis indicam uma data própria, por exemplo o primeiro dia do mês seguinte."
+  ],
+  "r": [
+   "Tema: Diário da República",
+   "Tema: vacatio legis"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b09-st1",
+  "k": "xmx684tb0w",
+  "s": "Espaço · estrelas",
+  "t": "O Sol funde hidrogénio em hélio",
+  "b": "No centro do Sol, a temperatura de milhões de graus junta núcleos de hidrogénio e forma hélio, libertando energia. É essa energia que chega até nós como luz e calor.",
+  "p": "Lembra-te de que a luz do dia vem de reações nucleares a 150 milhões de quilómetros.",
+  "q": "Que reação produz a energia do Sol?",
+  "a": "A fusão nuclear de hidrogénio em hélio.",
+  "x": null,
+  "d": [
+   "A cada segundo, o Sol converte milhões de toneladas de massa em energia.",
+   "A energia demora milhares de anos a sair do interior do Sol até à superfície.",
+   "Investigadores tentam reproduzir a fusão na Terra para produzir eletricidade."
+  ],
+  "r": [
+   "Tema: fusão nuclear",
+   "Tema: ITER"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b09-st2",
+  "k": "xmx684tb0w",
+  "s": "Espaço · estrelas",
+  "t": "Somos feitos de poeira de estrelas",
+  "b": "O carbono, o oxigénio e o ferro do nosso corpo foram produzidos no interior de estrelas que já morreram. As explosões de estrelas espalharam esses elementos pelo espaço.",
+  "p": "Na próxima noite estrelada, lembra-te de que partilhas átomos com estrelas antigas.",
+  "q": "Onde se formaram os elementos do nosso corpo, como o carbono e o ferro?",
+  "a": "No interior de estrelas e nas suas explosões.",
+  "x": null,
+  "d": [
+   "Só o hidrogénio e parte do hélio vêm do Big Bang.",
+   "Elementos como o ouro formam-se sobretudo em colisões de estrelas de neutrões.",
+   "Carl Sagan popularizou a frase «somos feitos de matéria de estrelas»."
+  ],
+  "r": [
+   "Livro: Cosmos · Carl Sagan",
+   "Tema: supernovas"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b09-st3",
+  "k": "xmx684tb0w",
+  "s": "Espaço · estrelas",
+  "t": "A estrela mais próxima está a mais de quatro anos-luz",
+  "b": "A estrela mais próxima do Sol, Proxima Centauri, fica a cerca de 4,2 anos-luz. Com as nossas sondas mais rápidas, a viagem demoraria milhares de anos.",
+  "p": "Pensa que a luz dessa estrela que vês hoje partiu há mais de quatro anos.",
+  "q": "Qual é a estrela mais próxima do Sol?",
+  "a": "Proxima Centauri.",
+  "x": null,
+  "d": [
+   "Proxima Centauri é uma anã vermelha, demasiado ténue para se ver a olho nu.",
+   "Tem pelo menos um planeta na zona habitável, Proxima b.",
+   "Faz parte do sistema Alfa Centauri, visível no hemisfério sul."
+  ],
+  "r": [
+   "Tema: Alfa Centauri",
+   "Tema: exoplanetas"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b09-st4",
+  "k": "xmx684tb0w",
+  "s": "Espaço · estrelas",
+  "t": "O Sol vai crescer e engolir os planetas interiores",
+  "b": "Daqui a cerca de cinco mil milhões de anos, o Sol vai esgotar o hidrogénio do centro e inchar como gigante vermelha. Mercúrio e Vénus serão engolidos; a Terra talvez também.",
+  "p": "Lembra-te de que até as estrelas têm um ciclo de vida.",
+  "q": "O que acontecerá ao Sol daqui a cerca de cinco mil milhões de anos?",
+  "a": "Vai transformar-se numa gigante vermelha.",
+  "x": null,
+  "d": [
+   "O Sol tem cerca de 4,6 mil milhões de anos, perto de metade da sua vida.",
+   "Muito antes disso, o aumento lento do brilho tornará a Terra demasiado quente para os oceanos.",
+   "No fim, o Sol ficará uma anã branca, pequena e muito densa."
+  ],
+  "r": [
+   "Tema: evolução estelar",
+   "Tema: anãs brancas"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b10-dr1",
+  "k": "xmx684tb0w",
+  "s": "Espaço · vida extraterrestre",
+  "t": "Uma equação para estimar civilizações na galáxia",
+  "b": "Em 1961, o astrónomo Frank Drake escreveu uma equação que multiplica fatores como o número de estrelas, a fração com planetas e a probabilidade de vida inteligente. Serve mais para organizar as perguntas do que para dar uma resposta.",
+  "p": "Experimenta pôr valores otimistas e pessimistas e vê como o resultado muda.",
+  "q": "Para que serve a equação de Drake?",
+  "a": "Para estimar o número de civilizações comunicativas na galáxia, organizando os fatores desconhecidos.",
+  "x": null,
+  "d": [
+   "Alguns fatores, como o número de estrelas com planetas, já se conhecem melhor graças ao telescópio Kepler.",
+   "Outros, como a probabilidade de surgir vida inteligente, continuam totalmente desconhecidos.",
+   "Dependendo dos valores, o resultado vai de quase zero a milhões de civilizações."
+  ],
+  "r": [
+   "Tema: SETI",
+   "Livro: Cosmos · Carl Sagan"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b10-dr2",
+  "k": "xmx684tb0w",
+  "s": "Espaço · vida extraterrestre",
+  "t": "Se há tantas civilizações, onde estão todas?",
+  "b": "O paradoxo de Fermi pergunta porque não vemos sinais de outras civilizações, se a galáxia é tão grande e antiga. O nome vem de uma pergunta do físico Enrico Fermi, em 1950.",
+  "p": "Pensa nas respostas possíveis: estamos sozinhos, estão longe demais, ou não sabemos procurar.",
+  "q": "O que pergunta o paradoxo de Fermi?",
+  "a": "Porque não vemos sinais de outras civilizações, se deveriam existir muitas.",
+  "x": null,
+  "d": [
+   "As respostas propostas vão de a vida ser raríssima a as civilizações se autodestruírem.",
+   "A hipótese do Grande Filtro sugere que algum passo da evolução é quase impossível de ultrapassar.",
+   "Também é possível que procuremos há pouco tempo e com pouca sensibilidade."
+  ],
+  "r": [
+   "Tema: Grande Filtro",
+   "Livro: The Three-Body Problem · Liu Cixin"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b10-dr3",
+  "k": "xmx684tb0w",
+  "s": "Espaço · vida extraterrestre",
+  "t": "O sinal Wow! nunca se repetiu",
+  "b": "Em 1977, um radiotelescópio nos EUA captou um sinal forte e estreito do espaço. O astrónomo escreveu «Wow!» na margem do registo. Nunca mais foi detetado.",
+  "p": "Lembra-te de que um sinal único não chega para conclusões extraordinárias.",
+  "q": "O que foi o sinal Wow!?",
+  "a": "Um sinal de rádio forte captado em 1977 que nunca se repetiu.",
+  "x": null,
+  "d": [
+   "Foi detetado pelo radiotelescópio Big Ear, no Ohio, e anotado por Jerry Ehman.",
+   "Foram propostas explicações naturais, mas nenhuma é consensual.",
+   "A ciência exige que um sinal se repita e seja confirmado de forma independente."
+  ],
+  "r": [
+   "Tema: SETI",
+   "Tema: radioastronomia"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b10-dr4",
+  "k": "xmx684tb0w",
+  "s": "Espaço · vida extraterrestre",
+  "t": "A vida pode estar em luas geladas",
+  "b": "Luas como Europa, de Júpiter, e Encélado, de Saturno, têm oceanos de água líquida sob o gelo. São dos melhores sítios do Sistema Solar para procurar vida.",
+  "p": "Acompanha as notícias da missão Europa Clipper, a caminho de Júpiter.",
+  "q": "Que luas têm oceanos de água líquida sob o gelo?",
+  "a": "Europa, de Júpiter, e Encélado, de Saturno, entre outras.",
+  "x": null,
+  "d": [
+   "A sonda Cassini voou através dos jatos de água de Encélado e detetou moléculas orgânicas.",
+   "A missão Europa Clipper, da NASA, foi lançada em 2024.",
+   "Na Terra há vida em fontes hidrotermais no fundo do mar, sem luz solar, o que dá esperança."
+  ],
+  "r": [
+   "Tema: Europa Clipper",
+   "Tema: fontes hidrotermais"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b10-mm1",
+  "k": "xmx685fb93",
+  "s": "Memória · efeito Mandela",
+  "t": "Muitas pessoas lembram-se das mesmas coisas erradas",
+  "b": "O efeito Mandela é quando muitas pessoas partilham a mesma memória falsa. O nome vem de quem se lembrava de Nelson Mandela ter morrido na prisão nos anos 1980, o que não aconteceu.",
+  "p": "Escolhe uma memória de infância partilhada e confirma-a em fotos ou vídeos da época.",
+  "q": "De onde vem o nome «efeito Mandela»?",
+  "a": "De pessoas que se lembravam de Mandela ter morrido na prisão, o que não aconteceu.",
+  "x": null,
+  "d": [
+   "O termo foi criado por Fiona Broome em 2009.",
+   "Mandela foi libertado em 1990 e foi presidente da África do Sul.",
+   "Alguns falam de universos paralelos, mas a explicação científica é a reconstrução da memória."
+  ],
+  "r": [
+   "Tema: memória coletiva",
+   "Livro: Os Sete Pecados da Memória · Daniel Schacter"
+  ],
+  "m": "brain",
+  "ver": true
+ },
+ {
+  "id": "b10-mm2",
+  "k": "xmx685fb93",
+  "s": "Memória · efeito Mandela",
+  "t": "Darth Vader nunca disse «Luke, eu sou o teu pai»",
+  "b": "Na cena famosa de A Guerra das Estrelas, a frase é «Não, eu sou o teu pai». Mas muita gente cita a versão com «Luke».",
+  "p": "Antes de citar uma frase famosa, confirma a versão original.",
+  "q": "Qual é a frase original de Darth Vader na cena famosa?",
+  "a": "«Não, eu sou o teu pai.»",
+  "x": null,
+  "d": [
+   "A versão com «Luke» dá contexto e por isso espalhou-se em paródias e conversas.",
+   "Outras citações famosas também são lembradas de forma errada, como «Brinca outra vez, Sam» em Casablanca.",
+   "Estas pequenas mudanças tornam a frase mais fácil de perceber fora do filme."
+  ],
+  "r": [
+   "Tema: citações mal lembradas",
+   "Tema: cultura popular"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b10-mm3",
+  "k": "xmx685fb93",
+  "s": "Memória · efeito Mandela",
+  "t": "O homem do Monopólio não usa monóculo",
+  "b": "Muitas pessoas lembram-se do Tio Patinhas do Monopólio, Rich Uncle Pennybags, com monóculo. Ele nunca teve. Talvez a memória misture outra figura parecida, como o Sr. Amendoim.",
+  "p": "Repara como a memória junta pormenores de imagens semelhantes.",
+  "q": "O homem do Monopólio usa monóculo?",
+  "a": "Não, nunca usou.",
+  "x": null,
+  "d": [
+   "A mascote do Mr. Peanut, das bolachas Planters, usa monóculo, cartola e bengala.",
+   "O cérebro guarda esquemas, como «senhor rico do século XIX», e preenche detalhes.",
+   "Estudos com imagens de marcas mostram que poucas pessoas as desenham corretamente de memória."
+  ],
+  "r": [
+   "Tema: esquemas mentais",
+   "Tema: memória visual"
+  ],
+  "m": "hat",
+  "ver": true
+ },
+ {
+  "id": "b10-mm4",
+  "k": "xmx685fb93",
+  "s": "Memória · efeito Mandela",
+  "t": "As memórias falsas partilhadas têm explicação",
+  "b": "As memórias falsas coletivas surgem porque a memória é reconstruída, usa esquemas e é influenciada pelo que outros dizem. Quando uma versão se repete, muitas pessoas adotam-na.",
+  "p": "Desconfia de memórias partilhadas por muitos sem confirmação em registos.",
+  "q": "Porque surgem memórias falsas partilhadas por muitas pessoas?",
+  "a": "Porque a memória é reconstruída, usa esquemas e é influenciada pelo que outros repetem.",
+  "x": null,
+  "d": [
+   "Um estudo de 2022 mostrou que muitas pessoas erram nos mesmos detalhes de imagens icónicas.",
+   "A internet facilita que uma versão errada se espalhe e pareça confirmada.",
+   "Não é sinal de má memória individual, mas do funcionamento normal da memória."
+  ],
+  "r": [
+   "Tema: memória reconstrutiva",
+   "Livro: Remembering · Frederic Bartlett"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b10-fb1",
+  "k": "xmx685fb93",
+  "s": "Memória · memórias de flash",
+  "t": "Lembrar onde estávamos não garante lembrar bem",
+  "b": "Memórias de flash são lembranças vívidas de onde estávamos num acontecimento marcante. Depois do desastre do vaivém Challenger, em 1986, estudantes descreveram onde estavam; anos depois, muitas versões tinham mudado.",
+  "p": "Escreve onde estavas e o que sentiste num momento marcante: daqui a anos poderás comparar.",
+  "q": "O que mostrou o estudo sobre o desastre do Challenger?",
+  "a": "Que as memórias vívidas mudaram muito com o tempo, apesar da confiança.",
+  "x": null,
+  "d": [
+   "O estudo foi feito por Ulric Neisser e Nicole Harsch.",
+   "Alguns participantes, confrontados com o que tinham escrito, preferiram acreditar na memória atual.",
+   "O termo memória de flash foi criado em 1977 por Roger Brown e James Kulik."
+  ],
+  "r": [
+   "Tema: Ulric Neisser",
+   "Livro: Os Sete Pecados da Memória · Daniel Schacter"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b10-fb2",
+  "k": "xmx685fb93",
+  "s": "Memória · memórias de flash",
+  "t": "A emoção dá confiança, não precisão",
+  "b": "Acontecimentos emocionais ficam mais vívidos e sentimo-nos mais seguros deles. Mas a precisão dos pormenores pode ser igual à de memórias banais.",
+  "p": "Quando uma memória emocional parecer muito nítida, lembra-te de que a nitidez não prova exatidão.",
+  "q": "Que efeito tem a emoção nas memórias?",
+  "a": "Torna-as mais vívidas e confiantes, mas não necessariamente mais exatas.",
+  "x": null,
+  "d": [
+   "A amígdala, uma zona do cérebro ligada às emoções, ajuda a reforçar memórias emocionais.",
+   "A ideia central do acontecimento tende a ser bem recordada; os pormenores periféricos não.",
+   "Repetir a história muitas vezes pode cristalizar uma versão com erros."
+  ],
+  "r": [
+   "Tema: amígdala",
+   "Tema: memória emocional"
+  ],
+  "m": "brain",
+  "ver": true
+ },
+ {
+  "id": "b10-fb3",
+  "k": "xmx685fb93",
+  "s": "Memória · memórias de flash",
+  "t": "As memórias coletivas fixam-se em conversa",
+  "b": "Depois de um acontecimento marcante, falamos dele muitas vezes com outras pessoas. Cada conversa reforça a memória, mas também pode mudar pormenores.",
+  "p": "Quando recordares um acontecimento em grupo, repara em quem acrescenta detalhes.",
+  "q": "Porque podem mudar as memórias de acontecimentos coletivos?",
+  "a": "Porque são reforçadas e alteradas nas conversas repetidas sobre eles.",
+  "x": null,
+  "d": [
+   "Em grupo, as pessoas tendem a convergir para uma versão comum.",
+   "Isto pode ajudar a criar identidade coletiva, mas também espalhar erros.",
+   "Os registos da época, como jornais e vídeos, ajudam a corrigir a memória."
+  ],
+  "r": [
+   "Tema: memória coletiva",
+   "Tema: conformidade social"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b10-fb4",
+  "k": "xmx685fb93",
+  "s": "Memória · memórias de flash",
+  "t": "Registar enquanto está fresco protege a memória",
+  "b": "A memória muda depressa nas primeiras horas e dias. Escrever ou gravar o que aconteceu logo a seguir preserva uma versão mais fiel.",
+  "p": "Depois de um acontecimento importante, escreve logo os factos principais, com data.",
+  "q": "Como se pode preservar melhor a memória de um acontecimento?",
+  "a": "Registando-a logo depois, enquanto está fresca.",
+  "x": null,
+  "d": [
+   "Em processos judiciais, os depoimentos recolhidos cedo são considerados mais fiáveis.",
+   "Diários e notas são fontes preciosas para historiadores.",
+   "Fotos também ajudam, mas podem criar memórias de momentos que só vimos na fotografia."
+  ],
+  "r": [
+   "Tema: diários",
+   "Tema: testemunho"
+  ],
+  "m": "board",
+  "ver": true
+ },
+ {
+  "id": "b10-es1",
+  "k": "xmx685fb93",
+  "s": "Memória · como estudar",
+  "t": "Misturar matérias ajuda a aprender",
+  "b": "Estudar alternando tipos de problemas, em vez de fazer muitos iguais seguidos, parece mais difícil mas melhora a aprendizagem. Chama-se intercalação.",
+  "p": "Na próxima sessão de estudo, mistura exercícios de vários tipos.",
+  "q": "O que é a intercalação no estudo?",
+  "a": "Alternar tipos de problemas ou matérias em vez de praticar só um de cada vez.",
+  "x": null,
+  "d": [
+   "Estudos com problemas de matemática mostraram melhores resultados em testes depois de prática intercalada.",
+   "Funciona porque obriga a escolher a estratégia certa em cada problema.",
+   "Durante o estudo parece pior, o que leva muitas pessoas a desistir dela."
+  ],
+  "r": [
+   "Livro: Make It Stick · Brown, Roediger e McDaniel",
+   "Tema: prática intercalada"
+  ],
+  "m": "quad",
+  "ver": true
+ },
+ {
+  "id": "b10-es2",
+  "k": "xmx685fb93",
+  "s": "Memória · como estudar",
+  "t": "Reler e sublinhar dá uma falsa sensação de saber",
+  "b": "Uma grande revisão de estudos, em 2013, concluiu que reler e sublinhar são técnicas pouco eficazes. Dão uma sensação de familiaridade que não é o mesmo que saber.",
+  "p": "Fecha o livro e tenta explicar o que leste, em vez de voltar a ler.",
+  "q": "Porque são reler e sublinhar técnicas pouco eficazes?",
+  "a": "Porque criam familiaridade sem garantir que se consegue recordar ou aplicar.",
+  "x": null,
+  "d": [
+   "A revisão foi liderada por John Dunlosky e analisou dez técnicas de estudo.",
+   "As técnicas mais eficazes foram testar-se e espaçar o estudo no tempo.",
+   "Esta familiaridade enganadora chama-se ilusão de fluência."
+  ],
+  "r": [
+   "Livro: Make It Stick · Brown, Roediger e McDaniel",
+   "Tema: ilusão de fluência"
+  ],
+  "m": "iceberg",
+  "ver": true
+ },
+ {
+  "id": "b10-es3",
+  "k": "xmx685fb93",
+  "s": "Memória · como estudar",
+  "t": "Explicar a alguém fixa o que aprendeste",
+  "b": "Ensinar ou preparar-se para ensinar obriga a organizar as ideias e revela o que não percebeste. Chama-se a isto efeito de protegido.",
+  "p": "Explica o que aprendeste hoje a alguém, ou finge que estás a dar uma aula.",
+  "q": "Porque ajuda explicar algo a outra pessoa?",
+  "a": "Porque obriga a organizar as ideias e revela lacunas.",
+  "x": null,
+  "d": [
+   "Richard Feynman era conhecido por testar se percebia algo tentando explicá-lo de forma simples.",
+   "Basta esperar ter de ensinar para estudar de forma diferente.",
+   "Fazer perguntas «porquê» a si próprio tem efeito semelhante."
+  ],
+  "r": [
+   "Tema: técnica de Feynman",
+   "Tema: aprendizagem ativa"
+  ],
+  "m": "board",
+  "ver": true
+ },
+ {
+  "id": "b10-es4",
+  "k": "xmx685fb93",
+  "s": "Memória · como estudar",
+  "t": "Um pouco de dificuldade ajuda a lembrar",
+  "b": "O psicólogo Robert Bjork chama dificuldades desejáveis a obstáculos que tornam o estudo mais lento mas a memória mais duradoura, como testar-se e espaçar.",
+  "p": "Se o estudo parecer fácil demais, aumenta a dificuldade: testa-te sem ver as respostas.",
+  "q": "O que são dificuldades desejáveis?",
+  "a": "Obstáculos no estudo que o tornam mais difícil no momento mas melhoram a memória a longo prazo.",
+  "x": null,
+  "d": [
+   "Esquecer um pouco entre sessões obriga o cérebro a reconstruir a memória, reforçando-a.",
+   "Dificuldades que impedem por completo a compreensão não ajudam.",
+   "A sensação de esforço é muitas vezes sinal de aprendizagem."
+  ],
+  "r": [
+   "Livro: Make It Stick · Brown, Roediger e McDaniel",
+   "Tema: Robert Bjork"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b10-ma1",
+  "k": "xmx685ior8",
+  "s": "Mitos · alimentação",
+  "t": "O açúcar não torna as crianças hiperativas",
+  "b": "Vários estudos em que nem pais nem crianças sabiam se a bebida tinha açúcar não encontraram efeito no comportamento. Mas os pais que achavam que a criança comera açúcar viam-na como mais agitada.",
+  "p": "Numa festa infantil, repara que a excitação vem também do ambiente.",
+  "q": "O açúcar torna as crianças hiperativas?",
+  "a": "Os estudos controlados não encontraram esse efeito.",
+  "x": null,
+  "d": [
+   "Uma meta-análise de 1995 reuniu vários estudos com o mesmo resultado.",
+   "O contexto das festas, com amigos e brincadeiras, explica muito da agitação.",
+   "Há outras boas razões para limitar o açúcar, como os dentes e o peso."
+  ],
+  "r": [
+   "Tema: expectativas e perceção",
+   "Tema: nutrição infantil"
+  ],
+  "m": "banana",
+  "ver": true
+ },
+ {
+  "id": "b10-ma2",
+  "k": "xmx685ior8",
+  "s": "Mitos · alimentação",
+  "t": "O corpo não precisa de sumos detox",
+  "b": "O fígado e os rins eliminam continuamente as substâncias que o corpo não precisa. Não há boa evidência de que sumos ou dietas detox removam toxinas.",
+  "p": "Em vez de um detox, bebe água, dorme bem e come legumes.",
+  "q": "Que órgãos fazem a desintoxicação do corpo?",
+  "a": "Sobretudo o fígado e os rins.",
+  "x": null,
+  "d": [
+   "Os produtos detox raramente dizem que toxinas removem.",
+   "A perda de peso nestas dietas é sobretudo água e menos comida.",
+   "Quem tem doença hepática ou renal precisa de acompanhamento médico, não de sumos."
+  ],
+  "r": [
+   "Tema: fígado e rins",
+   "Livro: Bad Science · Ben Goldacre"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b10-ma3",
+  "k": "xmx685ior8",
+  "s": "Mitos · alimentação",
+  "t": "Comer à noite não engorda por si só",
+  "b": "O que conta para o peso é sobretudo o total de calorias ao longo do dia. Mas comer tarde pode levar a comer mais ou a dormir pior.",
+  "p": "Se petiscas à noite por aborrecimento, troca por uma atividade ou uma bebida quente.",
+  "q": "Comer à noite engorda mais do que comer de dia?",
+  "a": "Por si só, não; conta sobretudo o total ingerido.",
+  "x": null,
+  "d": [
+   "Alguns estudos sugerem que comer muito tarde pode afetar o metabolismo, mas os resultados são mistos.",
+   "Refeições pesadas antes de deitar podem causar azia e pior sono.",
+   "Quem trabalha por turnos tem desafios próprios na alimentação."
+  ],
+  "r": [
+   "Tema: ritmo circadiano",
+   "Tema: alimentação"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b10-ma4",
+  "k": "xmx685ior8",
+  "s": "Mitos · alimentação",
+  "t": "Não há regra de oito copos de água por dia",
+  "b": "A quantidade de água necessária varia com o calor, a atividade e a alimentação. Parte da água vem dos alimentos e de outras bebidas.",
+  "p": "Guia-te pela sede e pela cor da urina, e bebe mais com calor ou exercício.",
+  "q": "É obrigatório beber oito copos de água por dia?",
+  "a": "Não, as necessidades variam e parte da água vem da comida.",
+  "x": null,
+  "d": [
+   "A origem da regra é incerta; uma recomendação antiga incluía a água dos alimentos, parte que se esqueceu.",
+   "Idosos podem sentir menos sede e precisar de lembretes.",
+   "Beber água a mais em pouco tempo pode, raramente, ser perigoso."
+  ],
+  "r": [
+   "Tema: hidratação",
+   "Tema: sede nos idosos"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b10-mc1",
+  "k": "xmx685ior8",
+  "s": "Mitos · corpo humano",
+  "t": "Estalar os dedos não causa artrite",
+  "b": "O som vem de bolhas de gás no líquido das articulações. Estudos não encontraram relação com artrite. Um médico estalou os dedos de uma só mão durante 60 anos para testar.",
+  "p": "Se estalar os dedos não dói, não há motivo de preocupação.",
+  "q": "Estalar os dedos causa artrite?",
+  "a": "Os estudos não encontraram essa relação.",
+  "x": null,
+  "d": [
+   "O médico Donald Unger recebeu em 2009 o Prémio Ig Nobel por essa experiência pessoal.",
+   "Imagens de ressonância magnética mostraram a formação da bolha no momento do estalo.",
+   "Se houver dor ou inchaço, vale a pena consultar um médico."
+  ],
+  "r": [
+   "Tema: Prémios Ig Nobel",
+   "Tema: articulações"
+  ],
+  "m": "bounce",
+  "ver": true
+ },
+ {
+  "id": "b10-mc2",
+  "k": "xmx685ior8",
+  "s": "Mitos · corpo humano",
+  "t": "Não perdemos a maior parte do calor pela cabeça",
+  "b": "A cabeça perde calor na mesma proporção que outras partes descobertas. O mito terá nascido de testes militares em que só a cabeça estava descoberta.",
+  "p": "No frio, cobre o corpo todo, não só a cabeça.",
+  "q": "Perdemos a maior parte do calor pela cabeça?",
+  "a": "Não, a perda é proporcional à superfície descoberta.",
+  "x": null,
+  "d": [
+   "A cabeça corresponde a cerca de 10% da superfície do corpo.",
+   "O rosto é muito sensível ao frio, o que faz parecer que a cabeça perde mais calor.",
+   "Um gorro ajuda, sobretudo se o resto do corpo estiver bem agasalhado."
+  ],
+  "r": [
+   "Tema: termorregulação",
+   "Tema: hipotermia"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b10-mc3",
+  "k": "xmx685ior8",
+  "s": "Mitos · corpo humano",
+  "t": "O cabelo e as unhas não crescem depois da morte",
+  "b": "Depois da morte, a pele seca e retrai, o que faz parecer que o cabelo e as unhas cresceram. Para crescer seria preciso o corpo continuar a funcionar.",
+  "p": "Lembra-te deste exemplo para perceber como uma aparência pode enganar.",
+  "q": "Porque parecem crescer o cabelo e as unhas depois da morte?",
+  "a": "Porque a pele seca e retrai.",
+  "x": null,
+  "d": [
+   "O crescimento exige divisão celular, que precisa de oxigénio e energia.",
+   "Escritores do século XIX ajudaram a espalhar o mito.",
+   "As unhas das mãos crescem cerca de 3 milímetros por mês em vida."
+  ],
+  "r": [
+   "Tema: biologia celular",
+   "Tema: mitos populares"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b10-mc4",
+  "k": "xmx685ior8",
+  "s": "Mitos · corpo humano",
+  "t": "Ler com pouca luz não estraga a vista",
+  "b": "Ler no escuro cansa os olhos e pode dar dores de cabeça, mas não causa danos permanentes. O cansaço passa com descanso.",
+  "p": "Se ler com pouca luz te cansa, aumenta a luz: é conforto, não proteção.",
+  "q": "Ler com pouca luz causa danos permanentes à visão?",
+  "a": "Não, só cansaço temporário.",
+  "x": null,
+  "d": [
+   "O aumento da miopia nas crianças está associado a pouco tempo ao ar livre e muito trabalho de perto.",
+   "Passar tempo ao ar livre parece proteger contra a miopia.",
+   "Para ecrãs, a regra 20-20-20 sugere olhar ao longe 20 segundos a cada 20 minutos."
+  ],
+  "r": [
+   "Tema: miopia",
+   "Tema: saúde visual"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b10-mh1",
+  "k": "xmx685ior8",
+  "s": "Mitos · história",
+  "t": "No tempo de Colombo, quase ninguém achava a Terra plana",
+  "b": "A ideia de que Colombo provou que a Terra é redonda é um mito. As pessoas instruídas sabiam-no desde a Grécia Antiga; a discussão era sobre o tamanho da Terra.",
+  "p": "Desconfia de histórias em que as pessoas do passado eram todas ignorantes.",
+  "q": "Que discussão havia de facto na viagem de Colombo?",
+  "a": "Sobre o tamanho da Terra, não sobre a sua forma.",
+  "x": null,
+  "d": [
+   "Colombo subestimou muito a circunferência da Terra e julgou que a Ásia estava perto.",
+   "Os especialistas que o criticaram tinham razão nas contas; ele teve a sorte de encontrar a América.",
+   "O mito da Terra plana na Idade Média ganhou força no século XIX."
+  ],
+  "r": [
+   "Tema: Eratóstenes",
+   "Tema: Cristóvão Colombo"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b10-mh2",
+  "k": "xmx685ior8",
+  "s": "Mitos · história",
+  "t": "Nero não tocou lira enquanto Roma ardia",
+  "b": "Segundo o historiador Tácito, Nero estava em Âncio quando o incêndio de 64 começou e voltou a Roma para organizar ajuda. A história da lira é um boato que já circulava na época.",
+  "p": "Repara como os inimigos políticos criam histórias que ficam séculos.",
+  "q": "Onde estava Nero quando começou o grande incêndio de Roma, segundo Tácito?",
+  "a": "Em Âncio, fora de Roma.",
+  "x": null,
+  "d": [
+   "Tácito diz que corria o rumor de que Nero cantara sobre a destruição de Troia enquanto a cidade ardia.",
+   "O violino, que aparece na versão inglesa da história, só foi inventado muitos séculos depois.",
+   "Nero culpou os cristãos pelo incêndio, o que levou a perseguições."
+  ],
+  "r": [
+   "Livro: Anais · Tácito",
+   "Tema: Nero"
+  ],
+  "m": "hat",
+  "ver": true
+ },
+ {
+  "id": "b10-mh3",
+  "k": "xmx685ior8",
+  "s": "Mitos · história",
+  "t": "Não sabemos se o polegar para baixo condenava os gladiadores",
+  "b": "A imagem do polegar para baixo como sentença de morte vem sobretudo de uma pintura do século XIX. As fontes romanas falam de um gesto com o polegar, mas não está claro qual era.",
+  "p": "Repara como obras de arte e filmes moldam a nossa imagem do passado.",
+  "q": "De onde vem a imagem do polegar para baixo nas arenas romanas?",
+  "a": "Sobretudo de uma pintura do século XIX.",
+  "x": null,
+  "d": [
+   "A pintura Pollice Verso, de Jean-Léon Gérôme, é de 1872.",
+   "Muitos combates de gladiadores não terminavam em morte, porque os gladiadores eram caros de treinar.",
+   "O filme Gladiador, de 2000, reforçou a imagem popular."
+  ],
+  "r": [
+   "Tema: gladiadores",
+   "Tema: história no cinema"
+  ],
+  "m": "helmet",
+  "ver": true
+ },
+ {
+  "id": "b10-mh4",
+  "k": "xmx685ior8",
+  "s": "Mitos · história",
+  "t": "As pirâmides não foram feitas por escravos",
+  "b": "Escavações perto de Gizé encontraram aldeias de trabalhadores, com padarias e túmulos próprios. Indicam trabalhadores organizados e alimentados, não multidões de escravos.",
+  "p": "Ao ver filmes sobre o Egito, lembra-te de que a arqueologia conta outra história.",
+  "q": "Quem construiu as pirâmides de Gizé, segundo a arqueologia?",
+  "a": "Trabalhadores organizados e alimentados, não escravos.",
+  "x": null,
+  "d": [
+   "Os trabalhadores eram enterrados perto das pirâmides, uma honra que não se daria a escravos.",
+   "Havia uma equipa permanente de especialistas e camponeses que trabalhavam por turnos.",
+   "A ideia dos escravos vem em parte de Heródoto e de filmes de Hollywood."
+  ],
+  "r": [
+   "Tema: Egito antigo",
+   "Tema: arqueologia"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b10-ce1",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · câmaras de eco",
+  "t": "Numa câmara de eco só ouvimos quem pensa como nós",
+  "b": "Uma câmara de eco é um ambiente em que as nossas opiniões são repetidas e confirmadas, e as contrárias quase não entram. A convicção cresce sem novas provas.",
+  "p": "Segue uma fonte séria que pense diferente de ti.",
+  "q": "O que é uma câmara de eco?",
+  "a": "Um ambiente onde só circulam opiniões que confirmam as nossas.",
+  "x": null,
+  "d": [
+   "As pessoas tendem a juntar-se a quem pensa como elas, um fenómeno chamado homofilia.",
+   "Grupos de conversa fechados podem funcionar como câmaras de eco.",
+   "Estar exposto a opiniões contrárias também pode reforçar as nossas, se vierem de forma hostil."
+  ],
+  "r": [
+   "Tema: homofilia",
+   "Tema: polarização"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b10-ce2",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · câmaras de eco",
+  "t": "Os algoritmos não explicam tudo",
+  "b": "Eli Pariser popularizou em 2011 a ideia da bolha de filtro: os algoritmos mostrar-nos-iam só o que confirma as nossas ideias. Estudos posteriores sugerem que as nossas escolhas pesam tanto ou mais.",
+  "p": "Repara no que tu próprio escolhes clicar, além do que te é sugerido.",
+  "q": "Que conclusão tiraram vários estudos sobre bolhas de filtro?",
+  "a": "Que as escolhas das pessoas pesam tanto ou mais do que os algoritmos.",
+  "x": null,
+  "d": [
+   "Um estudo do Facebook em 2015 concluiu que as escolhas dos utilizadores limitavam mais a diversidade do que o algoritmo.",
+   "Estudos de 2023 com dados do Facebook encontraram efeitos pequenos de mudanças no algoritmo na polarização.",
+   "O debate continua, porque as plataformas e os comportamentos mudam."
+  ],
+  "r": [
+   "Livro: The Filter Bubble · Eli Pariser",
+   "Tema: algoritmos de recomendação"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b10-ce3",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · câmaras de eco",
+  "t": "Desgostamos cada vez mais do outro lado",
+  "b": "A polarização afetiva é a antipatia por quem pensa diferente, mesmo quando as opiniões não estão tão afastadas. Muitas pessoas sobrestimam o extremismo do outro lado.",
+  "p": "Antes de julgares o outro lado, pergunta o que uma pessoa comum desse grupo pensa realmente.",
+  "q": "O que é a polarização afetiva?",
+  "a": "A antipatia crescente por quem pertence ao grupo político oposto.",
+  "x": null,
+  "d": [
+   "Estudos mostram que as pessoas imaginam o outro lado mais extremo do que é.",
+   "Conversas diretas com pessoas de outros grupos tendem a reduzir a antipatia.",
+   "Notícias que destacam os casos mais extremos alimentam a perceção distorcida."
+  ],
+  "r": [
+   "Livro: Why We're Polarized · Ezra Klein",
+   "Tema: perceções erradas"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b10-ce4",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · câmaras de eco",
+  "t": "Sair da bolha começa por boas perguntas",
+  "b": "Perguntar «o que me faria mudar de ideia?» e procurar a melhor versão do argumento contrário ajuda a sair da câmara de eco.",
+  "p": "Escreve o melhor argumento contra uma opinião tua, de forma que o outro lado concordasse.",
+  "q": "Que pergunta ajuda a sair de uma câmara de eco?",
+  "a": "O que me faria mudar de ideia?",
+  "x": null,
+  "d": [
+   "Representar bem o argumento contrário chama-se, por vezes, steelmanning.",
+   "Ler fontes de qualidade com várias perspetivas ajuda mais do que ler muitas fontes iguais.",
+   "Mudar de ideia com novas provas é sinal de rigor, não de fraqueza."
+  ],
+  "r": [
+   "Livro: Think Again · Adam Grant",
+   "Tema: humildade intelectual"
+  ],
+  "m": "quiz",
+  "ver": true
  }
 ]

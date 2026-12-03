@@ -3,14 +3,24 @@
   "id": "gmx682qhb0",
   "k": "xmx682fava",
   "s": "Geografia física · Hidrografia",
-  "t": "O Nilo corre para norte e é um dos poucos grandes rios assim",
+  "t": "O Nilo corre para norte, como muitos outros grandes rios",
   "b": "O Nilo nasce na África tropical e desagua no Mediterrâneo, seguindo para norte. O seu curso atravessa o deserto do Saara. Sem este rio, a vida no Egito seria muito mais limitada, pois quase toda a população vive junto ao seu vale e delta.",
   "p": "Num mapa do Egito, procura a mancha verde estreita ao longo do rio e repara como o resto é deserto.",
   "q": "Em que direção corre o Nilo e onde desagua?",
   "a": "Corre para norte e desagua no Mediterrâneo.",
   "x": "O delta do Nilo forma um leque verde bem visível nas imagens de satélite. Foi a fertilidade do vale e do delta que permitiu à civilização egípcia prosperar numa região desértica.",
   "m": "way",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Os rios correm para onde o terreno desce, não para sul. A ideia de que quase todos correm para sul é um mito, alimentado por mapas com o norte em cima.",
+   "Muitos grandes rios correm para norte: o Ob, o Ienissei e o Lena, na Sibéria, o Mackenzie, no Canadá, ou o Reno, na Europa.",
+   "No Egito, o Nilo é tão central que os antigos egípcios chamavam Alto Egito ao sul, de onde o rio vem, e Baixo Egito ao norte, onde ele chega."
+  ],
+  "r": [
+   "Tema: bacias hidrográficas",
+   "Tema: rios da Sibéria"
+  ],
+  "fonte": "https://www.worldatlas.com/aatlas/infopage/riversno.htm"
  },
  {
   "id": "gmx682qhb1",
@@ -23,7 +33,16 @@
   "a": "O Equador.",
   "x": "Os mapas usam a latitude e a longitude para localizar qualquer ponto. O Equador é a referência a partir da qual se medem as latitudes norte e sul.",
   "m": "range",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Além dos países referidos, o Equador cruza também São Tomé e Príncipe, a República do Congo, a República Democrática do Congo, o Uganda, a Somália, as Maldivas e o Quiribáti.",
+   "São Tomé e Príncipe é o único país lusófono atravessado pela linha: o Ilhéu das Rolas, a sul da ilha de São Tomé, tem um marco no Equador.",
+   "Perto do Equador, o Sol nasce e põe-se quase à mesma hora todo o ano, e o crepúsculo é muito curto."
+  ],
+  "r": [
+   "Tema: latitude e estações do ano",
+   "Tema: São Tomé e Príncipe"
+  ]
  },
  {
   "id": "gmx682qhb2",
@@ -36,7 +55,16 @@
   "a": "A Dorsal Média do Atlântico.",
   "x": "Este afastamento das placas é muito lento, de poucos centímetros por ano. A atividade geotérmica é aproveitada para aquecimento e eletricidade.",
   "m": "quake",
-  "ver": false
+  "ver": true,
+  "d": [
+   "A Dorsal Média do Atlântico é uma cordilheira submarina que atravessa o oceano de norte a sul. A Islândia é um dos poucos sítios onde ela aparece acima do mar.",
+   "Em Þingvellir veem-se fendas abertas pelo afastamento das placas. É também onde se reunia o Alþingi, um dos parlamentos mais antigos do mundo, fundado no século X.",
+   "A energia geotérmica e a hídrica produzem quase toda a eletricidade do país, e a maior parte das casas é aquecida com água quente do subsolo."
+  ],
+  "r": [
+   "Tema: tectónica de placas",
+   "Tema: energia geotérmica"
+  ]
  },
  {
   "id": "gmx682qhb3",
@@ -49,7 +77,16 @@
   "a": "Porque a água é extremamente salgada e, por isso, mais densa.",
   "x": "Não tem saída para o mar e a água evapora-se, deixando os sais concentrados. O nível do lago tem vindo a descer nas últimas décadas.",
   "m": "scales",
-  "ver": false
+  "ver": true,
+  "d": [
+   "A margem do Mar Morto fica a cerca de 430 metros abaixo do nível do mar, e o nível continua a descer, mais de um metro por ano nas últimas décadas.",
+   "A água tem cerca de dez vezes mais sal do que a do oceano, o que torna quase impossível a vida de peixes e plantas, daí o nome.",
+   "A descida deve-se sobretudo ao desvio da água do rio Jordão para agricultura e consumo, e à extração de minerais por evaporação."
+  ],
+  "r": [
+   "Tema: lagos endorreicos",
+   "Tema: rio Jordão"
+  ]
  },
  {
   "id": "gmx682qhb4",
@@ -62,7 +99,16 @@
   "a": "Porque o país é imenso e se estende por uma grande extensão de longitude.",
   "x": "O Transiberiano, uma das mais longas linhas ferroviárias do mundo, liga a parte europeia ao Pacífico e mostra bem a escala do território.",
   "m": "hourglass",
-  "ver": false
+  "ver": true,
+  "d": [
+   "A Rússia tem cerca de 17 milhões de quilómetros quadrados, quase o dobro do segundo maior país, o Canadá.",
+   "Kaliningrado, um enclave entre a Polónia e a Lituânia, é o fuso mais ocidental, e Kamchatka e Chukotka ficam no extremo oriental.",
+   "O Transiberiano liga Moscovo a Vladivostok em mais de 9000 quilómetros, e a viagem completa demora cerca de uma semana."
+  ],
+  "r": [
+   "Tema: fusos horários",
+   "Tema: Sibéria"
+  ]
  },
  {
   "id": "gmx682qhb5",
@@ -75,7 +121,16 @@
   "a": "Uma área de terra conquistada ao mar ou a um lago e protegida por diques.",
   "x": "O sistema de defesa contra o mar é um exemplo de como uma sociedade molda o território para viver em zonas vulneráveis.",
   "m": "tower",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Um pólder é terra rodeada por diques, onde o nível da água é controlado de forma artificial. Antigamente usavam-se moinhos de vento para bombear a água; hoje usam-se estações de bombagem.",
+   "Flevoland é uma província inteira criada no século XX a partir do antigo Zuiderzee, fechado por um grande dique em 1932.",
+   "Depois das cheias catastróficas de 1953, os Países Baixos construíram as obras do Delta, um dos maiores sistemas de defesa contra o mar do mundo."
+  ],
+  "r": [
+   "Tema: subida do nível do mar",
+   "Tema: obras do Delta"
+  ]
  },
  {
   "id": "gmx682rs50",
@@ -88,7 +143,16 @@
   "a": "De «salarium», ligada a «sal».",
   "x": "Este é um bom exemplo de como as histórias de origem mais populares nem sempre são as mais seguras. Os dicionários etimológicos costumam apresentar a ligação ao sal, mas com a ressalva de que o uso exato do termo em Roma é debatido.",
   "m": "scales",
-  "ver": false
+  "ver": true,
+  "d": [
+   "«Salarium» está relacionado com «sal», que em Roma era valioso para conservar alimentos. Daí nasceu a história de que os soldados eram pagos em sal.",
+   "Não há fontes romanas que confirmem pagamentos em sal. Alguns historiadores pensam que era um subsídio para o comprar, outros que a ligação é apenas da palavra.",
+   "A expressão «valer o seu sal», muito usada em inglês, vem desta história popular, mas não prova que ela seja verdadeira."
+  ],
+  "r": [
+   "Livro: Salt · Mark Kurlansky",
+   "Tema: etimologias populares"
+  ]
  },
  {
   "id": "gmx682rs51",
@@ -101,7 +165,16 @@
   "a": "O quarenta, dos dias de espera.",
   "x": "Hoje a palavra aplica-se a períodos de isolamento de qualquer duração, mesmo que já não tenham quarenta dias. É um caso em que o sentido se alargou e a origem numérica ficou apenas na etimologia.",
   "m": "hourglass",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Em 1377, Ragusa, a atual Dubrovnik, impôs um isolamento de 30 dias a quem chegava de zonas com peste. Mais tarde, Veneza e outras cidades alargaram-no para 40 dias.",
+   "O número 40 pode ter origem religiosa: aparece muitas vezes na Bíblia, como nos 40 dias da Quaresma.",
+   "Os lazaretos, ilhas ou edifícios onde se cumpria a quarentena, vêm desta época. Lisboa também teve um lazareto, na margem sul do Tejo."
+  ],
+  "r": [
+   "Tema: Peste Negra",
+   "Tema: história da saúde pública"
+  ]
  },
  {
   "id": "gmx682rs52",
@@ -114,7 +187,16 @@
   "a": "Do latim vulgar, o latim falado.",
   "x": "O latim chegou à Península Ibérica com a presença romana. Com o tempo, a distância entre regiões e o contacto com outros povos e línguas ajudaram a diferenciar o galego-português, o castelhano, o catalão e outras línguas.",
   "m": "timeline",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O latim vulgar era a língua falada por soldados, comerciantes e colonos em todo o Império Romano, mais simples e variada do que a escrita.",
+   "Muitas palavras românicas vêm de formas populares e não clássicas: «cavalo» vem de «caballus», o cavalo de trabalho, e não do clássico «equus».",
+   "O galego-português formou-se no noroeste da Península e separou-se em galego e português a partir dos séculos XIV e XV."
+  ],
+  "r": [
+   "Livro: História da Língua Portuguesa · Paul Teyssier",
+   "Tema: línguas românicas"
+  ]
  },
  {
   "id": "gmx682rs53",
@@ -127,7 +209,16 @@
   "a": "O artigo definido árabe.",
   "x": "Nem todas as palavras começadas por «al-» são de origem árabe, por isso convém verificar caso a caso. Mas a quantidade de termos que o português herdou do árabe mostra bem o contacto entre as culturas.",
   "m": "range",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Estima-se que o português tenha centenas de palavras de origem árabe, de áreas como a agricultura, a ciência, a administração e a casa.",
+   "O artigo «al» às vezes assimila a consoante seguinte, daí «azeite» (az-zayt) ou «arroz» (ar-ruzz), em vez de «al-zeite» ou «al-roz».",
+   "Nem todas as palavras com «al-» são árabes: «alto» e «alma», por exemplo, vêm do latim."
+  ],
+  "r": [
+   "Tema: Al-Andalus",
+   "Tema: etimologia portuguesa"
+  ]
  },
  {
   "id": "gmx682rs54",
@@ -140,7 +231,16 @@
   "a": "Um fragmento de cerâmica, o «ostrakon».",
   "x": "Foram encontrados arqueologicamente muitos destes fragmentos com nomes escritos, o que ajuda os historiadores a perceber como funcionava o processo na Atenas antiga.",
   "m": "votes",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O ostracismo foi usado em Atenas no século V a.C. Bastavam pelo menos 6000 votos para que a pessoa mais votada fosse exilada durante dez anos.",
+   "O exilado não perdia os bens nem a cidadania, e podia voltar no fim do prazo. Era uma forma de afastar quem parecia demasiado poderoso.",
+   "Foram encontrados milhares de óstracos na ágora de Atenas, alguns com o nome de figuras famosas, como Temístocles."
+  ],
+  "r": [
+   "Tema: democracia ateniense",
+   "Tema: Clístenes e a democracia ateniense"
+  ]
  },
  {
   "id": "gmx682rs55",
@@ -153,7 +253,16 @@
   "a": "De «solitas», solidão, com influência de «salus».",
   "x": "A ideia de que «saudade» é totalmente intraduzível é um lugar-comum. Existem palavras com sentidos semelhantes noutras línguas, mas a carga cultural que a palavra tem em português é difícil de reproduzir numa só palavra.",
   "m": "hello",
-  "ver": false
+  "ver": true,
+  "d": [
+   "A forma antiga era «soidade» ou «soedade», próxima de «soledade», solidão. A semelhança com «saúde» terá influenciado a mudança para «saudade».",
+   "A palavra já aparece nas cantigas galego-portuguesas da Idade Média.",
+   "Outras línguas têm palavras próximas, como «dor» em romeno ou «hiraeth» em galês, mas cada uma tem nuances próprias."
+  ],
+  "r": [
+   "Livro: Leal Conselheiro · D. Duarte (fala da saudade)",
+   "Tema: fado"
+  ]
  },
  {
   "id": "gmx6833ah0",
@@ -166,7 +275,16 @@
   "a": "Recebe açúcares produzidos pela planta, em troca de água e nutrientes.",
   "x": "A palavra micorriza vem do grego e significa, grosso modo, «fungo-raiz». Esta associação é muito antiga e comum, e está presente na grande maioria das plantas terrestres. Os cientistas continuam a estudar até que ponto estas redes servem para transferir recursos entre plantas diferentes.",
   "m": "hub",
-  "ver": false
+  "ver": true,
+  "d": [
+   "As micorrizas existem há cerca de 400 milhões de anos e terão ajudado as primeiras plantas a colonizar a terra.",
+   "Os fios do fungo, as hifas, são muito mais finos do que as raízes e chegam a zonas do solo onde a raiz sozinha não chega.",
+   "A ideia popular de uma «internet da floresta», em que árvores mães alimentam as jovens, é debatida: há trocas, mas a sua importância é menos clara do que alguns livros sugerem."
+  ],
+  "r": [
+   "Livro: A Vida Secreta das Árvores · Peter Wohlleben",
+   "Livro: Entangled Life · Merlin Sheldrake"
+  ]
  },
  {
   "id": "gmx6833ai1",
@@ -179,7 +297,16 @@
   "a": "Transportam o pólen entre flores, permitindo a formação de frutos e sementes.",
   "x": "Existem milhares de espécies de abelhas selvagens, além da abelha-do-mel. Muitas vivem sozinhas, nidificam no solo ou em cavidades e são polinizadoras muito eficazes.",
   "m": "honey",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Segundo a FAO, cerca de três quartos das principais culturas alimentares beneficiam, pelo menos em parte, da polinização por animais.",
+   "Os cereais, como o trigo, o arroz e o milho, são polinizados pelo vento, por isso a dependência é maior em frutas, legumes, frutos secos e café.",
+   "O declínio dos polinizadores está ligado à perda de habitat, a pesticidas, a doenças e às alterações climáticas."
+  ],
+  "r": [
+   "Tema: abelhas selvagens",
+   "Livro: A Buzz in the Meadow · Dave Goulson"
+  ]
  },
  {
   "id": "gmx6833ai2",
@@ -192,7 +319,16 @@
   "a": "Porque é um processo natural que mantém a Terra habitável; o problema é o aumento dos gases que o intensificam.",
   "x": "A distinção é importante: falar de «efeito de estufa» não é o mesmo que falar de «aquecimento global». O primeiro é o mecanismo físico; o segundo é a consequência do seu reforço por atividades humanas.",
   "m": "scales",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O efeito de estufa foi descrito no século XIX por cientistas como Joseph Fourier e John Tyndall, e Svante Arrhenius calculou em 1896 o efeito de duplicar o CO₂.",
+   "Sem ele, a temperatura média da Terra seria de cerca de 18 °C negativos, em vez dos cerca de 15 °C atuais.",
+   "A concentração de CO₂ passou de cerca de 280 partes por milhão antes da Revolução Industrial para mais de 420 hoje."
+  ],
+  "r": [
+   "Tema: ciclo do carbono",
+   "Relatórios do IPCC (resumos para decisores)"
+  ]
  },
  {
   "id": "gmx6833ai3",
@@ -205,7 +341,16 @@
   "a": "É uma espécie cujo efeito no ecossistema é desproporcionado em relação à sua abundância.",
   "x": "Um exemplo muito citado é o da estrela-do-mar Pisaster, que, ao alimentar-se de mexilhões, impede que estes dominem o espaço e permite que outras espécies coexistam.",
   "m": "pareto",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Robert Paine retirou estrelas-do-mar de uma zona da costa de Washington nos anos 1960. Os mexilhões dominaram o espaço e a diversidade de espécies caiu.",
+   "Outro exemplo é a lontra-marinha: ao comer ouriços, protege as florestas de algas, que abrigam muitas outras espécies.",
+   "Proteger uma espécie-chave pode ter efeitos em cadeia em todo o ecossistema, o que a torna uma prioridade na conservação."
+  ],
+  "r": [
+   "Tema: cascatas tróficas",
+   "Livro: The Serengeti Rules · Sean B. Carroll"
+  ]
  },
  {
   "id": "gmx6833ai4",
@@ -218,7 +363,16 @@
   "a": "Retêm e libertam água gradualmente e ajudam a filtrá-la.",
   "x": "Portugal tem zonas húmidas importantes, como o estuário do Tejo e a Ria Formosa, que são locais de paragem e invernada para muitas aves migratórias.",
   "m": "window",
-  "ver": false
+  "ver": true,
+  "d": [
+   "A Convenção de Ramsar, assinada em 1971, protege zonas húmidas de importância internacional. Portugal tem vários sítios classificados.",
+   "O estuário do Tejo é uma das zonas húmidas mais importantes da Europa para aves aquáticas no inverno, como os flamingos e as aves limícolas.",
+   "As zonas húmidas também guardam muito carbono, sobretudo as turfeiras, e drená-las liberta esse carbono para a atmosfera."
+  ],
+  "r": [
+   "Tema: Convenção de Ramsar",
+   "Tema: aves migratórias"
+  ]
  },
  {
   "id": "gmx6833ai5",
@@ -231,7 +385,16 @@
   "a": "Porque as espécies têm várias ligações de alimentação, e não apenas uma linha única.",
   "x": "Esta complexidade explica por que razão a introdução de espécies invasoras pode ter consequências inesperadas, afetando espécies que, à primeira vista, nada têm a ver com a recém-chegada.",
   "m": "link",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O termo cadeia alimentar simplifica: cada espécie liga-se a várias outras, como presa, predador ou competidor.",
+   "A reintrodução dos lobos em Yellowstone, em 1995, é um exemplo muito citado de como uma espécie altera outras, embora a dimensão dos efeitos seja discutida.",
+   "Na Austrália, a introdução do sapo-cururu para controlar pragas tornou-se ela própria um grave problema ecológico."
+  ],
+  "r": [
+   "Tema: espécies invasoras",
+   "Tema: Yellowstone e os lobos"
+  ]
  },
  {
   "id": "gmx68344m0",
@@ -244,7 +407,16 @@
   "a": "Traduz o nome do site no endereço IP onde ele está alojado.",
   "x": "O DNS funciona de forma hierárquica e distribuída, com vários servidores a colaborar, e usa memória temporária (cache) para responder mais depressa a pedidos repetidos.",
   "m": "hello",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O DNS foi criado em 1983 por Paul Mockapetris, para substituir um único ficheiro com todos os nomes da rede, que já não chegava.",
+   "A hierarquia começa nos servidores raiz, passa pelos domínios de topo, como .pt, e chega ao servidor de cada domínio.",
+   "Em Portugal, o domínio .pt é gerido pela Associação DNS.PT."
+  ],
+  "r": [
+   "Livro: Redes de Computadores · Andrew Tanenbaum",
+   "Tema: como funciona a internet"
+  ]
  },
  {
   "id": "gmx68344m1",
@@ -257,7 +429,16 @@
   "a": "Divididos em pacotes pequenos, que são reunidos no destino.",
   "x": "Esta ideia, chamada comutação de pacotes, torna a rede mais robusta: se uma rota falhar, os pacotes podem seguir por outra.",
   "m": "mail",
-  "ver": false
+  "ver": true,
+  "d": [
+   "A comutação de pacotes foi desenvolvida nos anos 1960 por Paul Baran e Donald Davies, de forma independente.",
+   "Os protocolos TCP/IP, de Vint Cerf e Bob Kahn, definem como os pacotes são endereçados, enviados e reunidos. Tornaram-se o padrão da internet em 1983.",
+   "O TCP pede de novo os pacotes que se perdem. Em chamadas de vídeo, usa-se muitas vezes UDP, que prefere perder um pacote a esperar por ele."
+  ],
+  "r": [
+   "Livro: Redes de Computadores · Andrew Tanenbaum",
+   "Livro: Where Wizards Stay Up Late · Hafner e Lyon"
+  ]
  },
  {
   "id": "gmx68344m2",
@@ -270,7 +451,16 @@
   "a": "Que a ligação ao site está cifrada, não que o site seja fiável.",
   "x": "Sites fraudulentos também podem usar ligações cifradas. Por isso, a cifra protege o trajeto dos dados, mas não avalia a honestidade de quem está do outro lado.",
   "m": "iceberg",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O HTTPS usa o protocolo TLS: o navegador e o site combinam uma chave secreta, e um certificado confirma que o domínio é quem diz ser.",
+   "O certificado garante o domínio, não a honestidade. Um site falso com um domínio parecido também pode ter cadeado.",
+   "Alguns navegadores deixaram de mostrar o cadeado, porque o HTTPS se tornou normal e o símbolo dava uma falsa sensação de segurança."
+  ],
+  "r": [
+   "Tema: phishing",
+   "Tema: criptografia de chave pública"
+  ]
  },
  {
   "id": "gmx68344m3",
@@ -283,7 +473,16 @@
   "a": "Prevê a continuação mais provável com base nos padrões que aprendeu.",
   "x": "Esta explicação é uma simplificação. Os modelos atuais passam por fases adicionais de treino, mas a previsão de texto continua a ser a base do seu funcionamento.",
   "m": "brain",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O texto é dividido em pedaços chamados tokens, que podem ser palavras ou partes delas. O modelo atribui uma probabilidade a cada token possível.",
+   "A arquitetura dominante chama-se transformer e foi apresentada em 2017 no artigo «Attention Is All You Need».",
+   "Depois do pré-treino, os modelos são afinados com exemplos e avaliações humanas para seguirem instruções e evitarem respostas prejudiciais."
+  ],
+  "r": [
+   "Tema: transformers",
+   "Livro: A Brief History of Intelligence · Max Bennett"
+  ]
  },
  {
   "id": "gmx68344m4",
@@ -296,7 +495,16 @@
   "a": "Aprende padrões a partir de exemplos, em vez de seguir apenas regras escritas à mão.",
   "x": "Se os exemplos forem incompletos ou enviesados, o sistema tende a reproduzir esses problemas, e é por isso que a escolha dos dados de treino é tão importante.",
   "m": "sprout",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Arthur Samuel definiu a aprendizagem automática nos anos 1950, a partir de um programa que aprendia a jogar damas.",
+   "Há várias formas: com exemplos rotulados (supervisionada), sem rótulos (não supervisionada) e por tentativa e erro com recompensas (por reforço).",
+   "Um modelo pode aprender padrões errados se os dados tiverem enviesamentos, por exemplo se uma categoria de pessoas estiver mal representada."
+  ],
+  "r": [
+   "Livro: The Master Algorithm · Pedro Domingos",
+   "Tema: enviesamento algorítmico"
+  ]
  },
  {
   "id": "gmx68344m5",
@@ -309,7 +517,16 @@
   "a": "O tempo que os sinais de vários satélites demoram a chegar até ele.",
   "x": "Os sinais são enfraquecidos por paredes e edifícios altos, o que explica a menor precisão em interiores e em ruas estreitas. Os telemóveis costumam combinar o GPS com redes móveis e Wi-Fi para melhorar a localização.",
   "m": "ray",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O GPS americano tem cerca de 30 satélites em órbita. A Europa tem o Galileo, a Rússia o GLONASS e a China o BeiDou, e muitos telemóveis usam vários.",
+   "São precisos sinais de pelo menos quatro satélites: três para a posição e um para corrigir o erro do relógio do recetor.",
+   "Os relógios dos satélites têm de ser corrigidos pelos efeitos da relatividade de Einstein; sem essa correção, a posição falharia vários quilómetros por dia."
+  ],
+  "r": [
+   "Tema: relatividade no dia a dia",
+   "Tema: sistema Galileo"
+  ]
  },
  {
   "id": "gmx683fg70",
@@ -322,7 +539,16 @@
   "a": "É o valor da melhor alternativa a que renuncias quando fazes uma escolha.",
   "x": "O conceito é central na microeconomia e aplica-se a dinheiro, tempo e atenção. Ajuda a perceber porque é que algo «gratuito» raramente o é: gasta sempre outro recurso, como o teu tempo.",
   "m": "scales",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O conceito foi formalizado no século XIX por economistas da escola austríaca, como Friedrich von Wieser.",
+   "Aplica-se ao tempo: uma hora numa reunião inútil custa a melhor coisa que poderias ter feito nessa hora.",
+   "Os economistas notam que tendemos a ignorar o custo de oportunidade quando ele não aparece como um preço."
+  ],
+  "r": [
+   "Livro: Princípios de Economia · N. Gregory Mankiw",
+   "Tema: escassez"
+  ]
  },
  {
   "id": "gmx683fg71",
@@ -335,7 +561,16 @@
   "a": "Porque já foram pagos e não se recuperam, qualquer que seja a escolha futura.",
   "x": "Este raciocínio explica porque é que as pessoas terminam um filme mau ou uma refeição de que não gostam só porque já pagaram. O dinheiro já se foi; resta decidir como usar o tempo.",
   "m": "way",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O exemplo clássico é o do Concorde: os governos continuaram a investir num avião que se sabia que não daria lucro, por já terem gasto muito.",
+   "Em psicologia chama-se a isto a falácia do custo afundado, e está ligada à aversão à perda e ao desejo de não parecer que desperdiçámos.",
+   "Uma pergunta útil é: se estivesses a começar hoje, sem nada investido, escolherias este caminho?"
+  ],
+  "r": [
+   "Livro: Pensar, Depressa e Devagar · Daniel Kahneman",
+   "Tema: escalada do compromisso"
+  ]
  },
  {
   "id": "gmx683fg72",
@@ -348,7 +583,16 @@
   "a": "O preço tende a subir.",
   "x": "Este modelo é simplificado, mas ajuda a ler situações do dia a dia, como alojamento mais caro em época alta ou bilhetes mais baratos fora de horas de maior movimento.",
   "m": "scales",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O modelo foi popularizado por Alfred Marshall no fim do século XIX, com as curvas de oferta e procura que se cruzam no preço de equilíbrio.",
+   "Quando o Estado fixa um preço máximo abaixo do equilíbrio, como em algumas rendas, costumam surgir filas e escassez.",
+   "Na prática, os mercados têm informação imperfeita e poder de mercado, por isso o modelo é um ponto de partida e não a explicação completa."
+  ],
+  "r": [
+   "Livro: Princípios de Economia · N. Gregory Mankiw",
+   "Livro: Basic Economics · Thomas Sowell"
+  ]
  },
  {
   "id": "gmx683fg73",
@@ -361,7 +605,16 @@
   "a": "Nos compostos, os juros anteriores também geram novos juros.",
   "x": "Quanto mais cedo se começa, mais tempo o efeito tem para atuar. Por isso, o tempo costuma pesar tanto como o valor poupado.",
   "m": "curve",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Com juros compostos, o crescimento depende do tempo de forma exponencial. A regra dos 72 dá uma estimativa rápida do tempo de duplicação.",
+   "Nos cartões de crédito com taxas altas, uma dívida pode duplicar em poucos anos se só pagares o mínimo.",
+   "A atribuição a Einstein da frase de que os juros compostos são a oitava maravilha do mundo não tem fonte fiável."
+  ],
+  "r": [
+   "Livro: A Psicologia do Dinheiro · Morgan Housel",
+   "Tema: regra dos 72"
+  ]
  },
  {
   "id": "gmx683fg74",
@@ -374,7 +627,16 @@
   "a": "Diminui, porque os preços em geral sobem.",
   "x": "Uma poupança parada numa conta sem rendimento perde poder de compra em períodos de inflação, mesmo que o valor nominal se mantenha igual.",
   "m": "hourglass",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Na zona euro, o Banco Central Europeu tem como objetivo uma inflação de 2% a médio prazo.",
+   "Em Portugal, o INE mede a inflação com o Índice de Preços no Consumidor, que acompanha um cabaz de bens e serviços.",
+   "A inflação muito alta, como na Alemanha de 1923 ou no Zimbabué nos anos 2000, chama-se hiperinflação e destrói poupanças."
+  ],
+  "r": [
+   "Tema: Banco Central Europeu",
+   "Tema: hiperinflação"
+  ]
  },
  {
   "id": "gmx683fg75",
@@ -387,7 +649,16 @@
   "a": "Porque as pessoas tendem a reagir a recompensas e penalizações.",
   "x": "O livro Freakonomics popularizou esta forma de olhar para o quotidiano, usando a lógica económica para explicar comportamentos que parecem desligados do dinheiro.",
   "m": "target",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O efeito cobra é um exemplo famoso, embora as fontes históricas sejam incertas: pagar por cobras mortas terá levado pessoas a criá-las.",
+   "Os incentivos não são só dinheiro: reconhecimento, multas, tempo e vergonha também mudam o comportamento.",
+   "Às vezes um incentivo destrói a motivação. Num estudo em creches de Israel, uma multa por atraso fez aumentar os atrasos."
+  ],
+  "r": [
+   "Livro: Freakonomics · Levitt e Dubner",
+   "Tema: lei de Goodhart"
+  ]
  },
  {
   "id": "gmx683hjs4",
@@ -400,7 +671,16 @@
   "a": "É a tendência para deixar uma característica positiva (ou negativa) influenciar o juízo sobre outras características.",
   "x": "O termo foi introduzido pelo psicólogo Edward Thorndike no início do século XX. Hoje é muito usado para explicar enviesamentos em avaliações de desempenho e em contextos de seleção.",
   "m": "window",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Edward Thorndike descreveu o efeito em 1920, ao ver que oficiais do exército davam notas semelhantes aos soldados em qualidades muito diferentes.",
+   "Pessoas consideradas atraentes tendem a ser vistas como mais competentes e simpáticas, sem outras provas.",
+   "Nas avaliações, ajuda definir critérios antes e avaliar cada um separadamente, de preferência em momentos diferentes."
+  ],
+  "r": [
+   "Livro: Pensar, Depressa e Devagar · Daniel Kahneman",
+   "Livro: The Halo Effect · Phil Rosenzweig"
+  ]
  },
  {
   "id": "gmx684nik0",
@@ -413,7 +693,16 @@
   "a": "O hipotálamo.",
   "x": "A febre é um exemplo de como este termóstato pode ser ajustado para cima durante uma infeção. Por isso, o corpo pode sentir frio mesmo quando a temperatura já está a subir.",
   "m": "control",
-  "ver": false
+  "ver": true,
+  "d": [
+   "A temperatura normal do corpo ronda os 37 °C, mas varia ao longo do dia e entre pessoas.",
+   "Os arrepios na pele são um vestígio dos nossos antepassados com pelo: eriçar o pelo ajudava a reter calor.",
+   "Acima de cerca de 40 °C, o golpe de calor pode ser perigoso e exige arrefecimento e ajuda médica urgente."
+  ],
+  "r": [
+   "Tema: febre",
+   "Tema: golpe de calor"
+  ]
  },
  {
   "id": "gmx684nik1",
@@ -426,7 +715,16 @@
   "a": "Em várias fases que se repetem, de sono mais leve a sono mais profundo e sono REM.",
   "x": "As necessidades de sono variam de pessoa para pessoa e com a idade. Se dormires muitas horas e continuares exausto, ou se ressonares muito e acordares cansado, vale a pena falar com um médico.",
   "m": "sleep",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Uma noite tem habitualmente quatro a seis ciclos de cerca de 90 minutos, com sono leve, profundo e REM.",
+   "O sono profundo é importante para a recuperação física e o REM está ligado a sonhos vívidos e à memória emocional.",
+   "Os adultos precisam, em geral, de sete a nove horas, e dormir menos de seis de forma crónica está associado a vários riscos de saúde."
+  ],
+  "r": [
+   "Livro: Porque Dormimos · Matthew Walker",
+   "Tema: ritmo circadiano"
+  ]
  },
  {
   "id": "gmx684nik2",
@@ -439,7 +737,16 @@
   "a": "Não. A dor é um alarme e nem sempre reflete a gravidade do dano.",
   "x": "A dor crónica é um bom exemplo: o sistema nervoso pode ficar mais sensível e continuar a dar o alarme mesmo depois de o tecido ter sarado.",
   "m": "window",
-  "ver": false
+  "ver": true,
+  "d": [
+   "A dor do membro fantasma, sentida em membros amputados, mostra que a dor é produzida pelo cérebro.",
+   "Fatores como medo, atenção, cansaço e experiências anteriores podem aumentar ou diminuir a dor sentida.",
+   "Na dor crónica, as abordagens que explicam como a dor funciona ajudam alguns doentes a reduzir o medo e a recuperar o movimento."
+  ],
+  "r": [
+   "Livro: Explain Pain · Butler e Moseley",
+   "Tema: dor crónica"
+  ]
  },
  {
   "id": "gmx684nik3",
@@ -452,7 +759,16 @@
   "a": "Que podes estar pouco hidratado, embora alimentos e medicamentos também alterem a cor.",
   "x": "Urina com sangue, dor ao urinar ou alterações persistentes não devem ser atribuídas à hidratação: justificam uma consulta médica.",
   "m": "window",
-  "ver": false
+  "ver": true,
+  "d": [
+   "A cor da urina vem sobretudo do urocromo, um pigmento que resulta da degradação da hemoglobina.",
+   "Beterraba, vitaminas do complexo B e alguns medicamentos podem deixar a urina vermelha, amarelo vivo ou de outras cores.",
+   "Em idosos, a sede diminui, por isso é mais fácil ficarem desidratados sem darem por isso."
+  ],
+  "r": [
+   "Tema: hidratação",
+   "Tema: rins"
+  ]
  },
  {
   "id": "gmx684nik4",
@@ -465,7 +781,16 @@
   "a": "Porque os músculos precisam de mais oxigénio e o coração aumenta o fluxo de sangue.",
   "x": "Palpitações acompanhadas de dor no peito, falta de ar ou desmaio são sinais que exigem atenção médica urgente.",
   "m": "loop",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Em repouso, um adulto tem em geral entre 60 e 100 batimentos por minuto; atletas treinados podem ter menos.",
+   "A frequência cardíaca máxima diminui com a idade. A fórmula 220 menos a idade é uma estimativa grosseira.",
+   "Em caso de dor no peito, falta de ar súbita ou desmaio, deve ligar-se para o 112."
+  ],
+  "r": [
+   "Tema: exercício aeróbio",
+   "Tema: tensão arterial"
+  ]
  },
  {
   "id": "gmx684nik5",
@@ -478,7 +803,16 @@
   "a": "Treinam-no para reconhecer um microrganismo sem teres de passar pela doença.",
   "x": "A febre e o cansaço durante uma infeção são, muitas vezes, sinais de que o sistema imunitário está ativo.",
   "m": "iceberg",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Há duas grandes partes: a imunidade inata, rápida e geral, e a adaptativa, mais lenta mas específica, com memória.",
+   "A primeira vacina moderna foi desenvolvida por Edward Jenner em 1796, contra a varíola, usando a varíola das vacas, daí o nome «vacina».",
+   "A varíola foi declarada erradicada em 1980, graças à vacinação."
+  ],
+  "r": [
+   "Livro: Imune · Philipp Dettmer",
+   "Tema: história das vacinas"
+  ]
  },
  {
   "id": "gmx684qp80",
@@ -491,7 +825,16 @@
   "a": "Porque com mais repetições as flutuações do acaso diluem-se e a proporção aproxima-se do valor real.",
   "x": "Esta ideia não diz que o acaso «compensa» resultados anteriores. Cada lançamento continua independente; o que acontece é que os desvios iniciais ficam pequenos em relação ao total.",
   "m": "nums",
-  "ver": false
+  "ver": true,
+  "d": [
+   "A lei foi demonstrada por Jacob Bernoulli no início do século XVIII.",
+   "É por causa dela que os casinos e as seguradoras ganham de forma previsível: com muitos casos, o resultado médio é quase certo.",
+   "Daniel Kahneman fala na lei dos pequenos números: tiramos conclusões fortes de amostras pequenas, como se fossem grandes."
+  ],
+  "r": [
+   "Livro: O Andar do Bêbado · Leonard Mlodinow",
+   "Tema: amostragem"
+  ]
  },
  {
   "id": "gmx684qp81",
@@ -503,7 +846,16 @@
   "q": "Depois de cinco caras seguidas numa moeda justa, qual é a probabilidade de sair cara outra vez?",
   "a": "Metade, porque os lançamentos são independentes.",
   "m": "risks",
-  "ver": false
+  "ver": true,
+  "d": [
+   "É também conhecida como falácia de Monte Carlo: em 1913, num casino do Mónaco, saiu preto 26 vezes seguidas e muitos jogadores perderam a apostar no vermelho.",
+   "O erro oposto é a ilusão da mão quente, a ideia de que quem acertou várias vezes vai continuar a acertar.",
+   "A independência só vale para acontecimentos realmente independentes. Num baralho sem reposição, as cartas que saíram mudam as probabilidades."
+  ],
+  "r": [
+   "Livro: O Andar do Bêbado · Leonard Mlodinow",
+   "Tema: independência estatística"
+  ]
  },
  {
   "id": "gmx684qp82",
@@ -516,7 +868,16 @@
   "a": "Cerca de 8 anos (72 ÷ 9).",
   "x": "A regra funciona melhor para taxas moderadas. Serve também para decaimento: com inflação de 3% ao ano, o poder de compra reduz-se a metade em cerca de 24 anos.",
   "m": "curve",
-  "ver": false
+  "ver": true,
+  "d": [
+   "A regra aparece num livro de matemática de Luca Pacioli de 1494.",
+   "Usa-se 72 porque é divisível por muitos números e dá boas aproximações para taxas entre 6% e 10%.",
+   "Para juros contínuos, a regra dos 69 ou 70 é mais exata."
+  ],
+  "r": [
+   "Tema: juros compostos",
+   "Livro: A Psicologia do Dinheiro · Morgan Housel"
+  ]
  },
  {
   "id": "gmx684qp83",
@@ -529,7 +890,16 @@
   "a": "Porque o que conta é o grande número de pares possíveis, não cada pessoa isoladamente.",
   "x": "O cálculo habitual ignora 29 de fevereiro e assume que todos os dias são igualmente prováveis, o que é uma boa aproximação.",
   "m": "nums",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Com 23 pessoas há 253 pares possíveis, o que explica a surpresa.",
+   "Com 70 pessoas, a probabilidade de haver um aniversário repetido passa os 99,9%.",
+   "A mesma lógica explica coincidências que parecem incríveis: com muitas oportunidades, é provável que alguma aconteça."
+  ],
+  "r": [
+   "Livro: O Andar do Bêbado · Leonard Mlodinow",
+   "Tema: lei dos números realmente grandes"
+  ]
  },
  {
   "id": "gmx684qp84",
@@ -542,7 +912,16 @@
   "a": "Somando os dois termos imediatamente anteriores.",
   "x": "Fibonacci apresentou a sequência no Liber Abaci, em 1202, a propósito de um problema sobre coelhos. Algumas afirmações populares sobre a sua presença na natureza são exageradas, por isso convém ser prudente.",
   "m": "loop",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O problema dos coelhos pergunta quantos pares existem ao fim de um ano, se cada par gera um novo par por mês a partir do segundo mês.",
+   "A sequência já era conhecida na matemática indiana, séculos antes de Fibonacci.",
+   "Aparece em algumas plantas, como na disposição das sementes do girassol, mas muitas imagens que a ligam a conchas e rostos são exageros."
+  ],
+  "r": [
+   "Tema: número de ouro",
+   "Livro: The Golden Ratio · Mario Livio"
+  ]
  },
  {
   "id": "gmx684qp85",
@@ -554,7 +933,16 @@
   "q": "Porque é que a mediana é muitas vezes mais representativa do que a média em dados com valores extremos?",
   "a": "Porque não é afetada pela dimensão dos valores extremos, apenas pela sua posição na ordenação.",
   "m": "scales",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Exemplo: se nove pessoas ganham 1000 euros e uma ganha 100 mil, a média passa dos 10 mil, mas a mediana fica nos 1000.",
+   "Por isso as estatísticas de rendimento costumam usar a mediana.",
+   "A moda, o valor mais frequente, é outra medida útil, sobretudo em dados por categorias."
+  ],
+  "r": [
+   "Livro: Como Mentir com Estatística · Darrell Huff",
+   "Tema: medidas de tendência central"
+  ]
  },
  {
   "id": "gmx6850sh0",
@@ -567,7 +955,16 @@
   "a": "Os nossos juízos, intenções e ações.",
   "x": "Esta distinção é um dos pilares do estoicismo antigo, que também contou com Séneca e Marco Aurélio. Não pede indiferença perante o mundo, mas que o esforço seja dirigido para onde pode ter efeito.",
   "m": "control",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Epicteto nasceu escravo, no século I, e só mais tarde foi libertado e se tornou professor de filosofia. O Manual reúne os seus ensinamentos, registados pelo aluno Arriano.",
+   "A frase de abertura do Manual é precisamente esta divisão entre o que depende de nós e o que não depende.",
+   "A mesma ideia aparece na oração da serenidade, popular nos Alcoólicos Anónimos: aceitar o que não se pode mudar e mudar o que se pode."
+  ],
+  "r": [
+   "Livro: Meditações · Marco Aurélio",
+   "Livro: Cartas a Lucílio · Séneca"
+  ]
  },
  {
   "id": "gmx6850sh1",
@@ -580,7 +977,16 @@
   "a": "Que uma vida sem exame não vale a pena ser vivida.",
   "x": "O método socrático assenta em perguntas simples e persistentes, que expõem pressupostos que dávamos por garantidos. É por isso que continua a ser usado no ensino e na reflexão pessoal.",
   "m": "layers",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Sócrates disse esta frase no julgamento de 399 a.C., em que foi condenado à morte por impiedade e por corromper a juventude.",
+   "Não deixou nada escrito: conhecemo-lo sobretudo pelos diálogos de Platão e pelos escritos de Xenofonte.",
+   "O método socrático consiste em fazer perguntas até expor contradições, e Sócrates dizia que a sua sabedoria era saber que nada sabia."
+  ],
+  "r": [
+   "Livro: Apologia de Sócrates · Platão",
+   "Livro: Fédon · Platão"
+  ]
  },
  {
   "id": "gmx6850sh2",
@@ -593,7 +999,16 @@
   "a": "Entre a cobardia (falta) e a temeridade (excesso).",
   "x": "Aristóteles chama «phronesis», ou sabedoria prática, à capacidade de perceber qual é o meio-termo adequado. Segundo ele, desenvolve-se com a experiência e com o hábito.",
   "m": "scales",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Aristóteles dá outros exemplos: a generosidade fica entre a avareza e o esbanjamento, e a amizade entre a bajulação e a hostilidade.",
+   "Para ele, a virtude é um hábito: tornamo-nos corajosos praticando atos de coragem, tal como nos tornamos tocadores de cítara tocando.",
+   "O objetivo final é a eudaimonia, muitas vezes traduzida como felicidade ou florescimento humano."
+  ],
+  "r": [
+   "Livro: Ética a Nicómaco · Aristóteles",
+   "Tema: ética das virtudes"
+  ]
  },
  {
   "id": "gmx6850sh3",
@@ -606,7 +1021,16 @@
   "a": "Se podes querer que a regra da tua ação valha para todos.",
   "x": "Este teste corresponde a uma formulação do chamado imperativo categórico. Kant via nele um critério da razão, independente das consequências de cada caso.",
   "m": "duo",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Kant publicou a Fundamentação da Metafísica dos Costumes em 1785.",
+   "Outra formulação do imperativo categórico manda tratar a humanidade sempre como um fim e nunca apenas como um meio.",
+   "Kant defendia que não se deve mentir nem para salvar um amigo, uma conclusão que muitos críticos consideram rígida demais."
+  ],
+  "r": [
+   "Livro: Justiça · Michael Sandel",
+   "Tema: deontologia"
+  ]
  },
  {
   "id": "gmx6850sh4",
@@ -619,7 +1043,16 @@
   "a": "As suas consequências para o bem-estar de todos os afetados.",
   "x": "Os críticos apontam que esta abordagem pode ignorar direitos individuais ou ser difícil de calcular na prática. Por isso, muitas vezes é usada em diálogo com outras perspetivas éticas.",
   "m": "scales",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Jeremy Bentham resumiu o princípio como a maior felicidade para o maior número. Mill acrescentou que há prazeres de qualidade superior.",
+   "O dilema do elétrico, em que se pergunta se é aceitável desviar um elétrico para matar uma pessoa em vez de cinco, é usado para testar esta ideia.",
+   "O utilitarismo influenciou a análise de custo-benefício usada em políticas públicas e na saúde."
+  ],
+  "r": [
+   "Livro: Utilitarismo · John Stuart Mill",
+   "Livro: Justiça · Michael Sandel"
+  ]
  },
  {
   "id": "gmx6850sh5",
@@ -632,7 +1065,16 @@
   "a": "Que somos livres e, por isso, responsáveis pelo que escolhemos.",
   "x": "Sartre defendia que não há uma natureza humana fixa que determine o que somos. Construímo-nos através das ações, o que torna a liberdade ao mesmo tempo um desafio e um peso.",
   "m": "votes",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O Existencialismo é um Humanismo nasceu de uma conferência de Sartre em Paris, em 1945.",
+   "A frase central é que a existência precede a essência: primeiro existimos e só depois nos definimos pelo que fazemos.",
+   "Sartre chamava má-fé a fingir que não temos escolha, por exemplo dizendo que agimos só porque o papel ou as circunstâncias o exigem."
+  ],
+  "r": [
+   "Livro: O Existencialismo é um Humanismo · Jean-Paul Sartre",
+   "Livro: O Mito de Sísifo · Albert Camus"
+  ]
  },
  {
   "id": "gmx6851yj0",
@@ -645,7 +1087,17 @@
   "a": "À acusação, não ao arguido.",
   "x": "Transitar em julgado significa que já não é possível recorrer da decisão. Só a partir desse momento a condenação se torna definitiva. Até lá, o arguido mantém o estatuto de inocente perante a lei.",
   "m": "scales",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O n.º 2 do artigo 32.º da Constituição diz que todo o arguido se presume inocente até ao trânsito em julgado da sentença de condenação.",
+   "O mesmo princípio está na Declaração Universal dos Direitos Humanos e na Convenção Europeia dos Direitos Humanos.",
+   "Uma consequência é que, se houver dúvida razoável, o tribunal deve decidir a favor do arguido, o chamado princípio in dubio pro reo."
+  ],
+  "r": [
+   "Tema: processo penal português",
+   "Tema: Convenção Europeia dos Direitos Humanos"
+  ],
+  "fonte": "https://vlex.pt/vid/acordao-n-17583-18-1032036663"
  },
  {
   "id": "gmx6851yj1",
@@ -658,7 +1110,16 @@
   "a": "Legislativo, executivo e judicial.",
   "x": "Montesquieu popularizou esta ideia no século XVIII, mas ela inspirou muitas constituições modernas, incluindo a portuguesa, onde os tribunais são independentes dos restantes poderes.",
   "m": "scales",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Montesquieu publicou O Espírito das Leis em 1748, inspirado em parte no sistema político inglês.",
+   "Em Portugal, a Assembleia da República legisla, o Governo executa, os tribunais julgam e o Presidente da República tem poderes de fiscalização, como o veto.",
+   "O Tribunal Constitucional pode declarar inconstitucionais leis aprovadas pela Assembleia, um exemplo de controlo entre poderes."
+  ],
+  "r": [
+   "Livro: O Espírito das Leis · Montesquieu",
+   "Tema: Tribunal Constitucional"
+  ]
  },
  {
   "id": "gmx6851yj2",
@@ -671,7 +1132,16 @@
   "a": "Não, só pode fazer recomendações.",
   "x": "O recurso a esta entidade é gratuito e não exige advogado, o que o torna uma via acessível para quem não quer ou não pode avançar para tribunal.",
   "m": "echo",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O cargo inspira-se no ombudsman sueco, criado em 1809. Em Portugal, o Provedor de Justiça existe desde 1975 e está previsto no artigo 23.º da Constituição.",
+   "É eleito pela Assembleia da República e é independente do Governo.",
+   "A queixa pode ser feita online, por carta ou presencialmente, e não tem custos."
+  ],
+  "r": [
+   "Tema: Administração pública",
+   "Tema: direitos dos cidadãos"
+  ]
  },
  {
   "id": "gmx6851yj3",
@@ -684,7 +1154,16 @@
   "a": "O acordo livre entre as partes, dentro dos limites da lei.",
   "x": "Há contratos que a lei obriga a formalizar de maneira especial, como a compra de um imóvel, que exige escritura pública ou documento equivalente.",
   "m": "hello",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O Código Civil português de 1966 regula os contratos e consagra a liberdade contratual no artigo 405.º.",
+   "Um contrato oral é válido em muitos casos, mas é difícil provar o que se combinou, por isso a forma escrita é recomendável.",
+   "Nos contratos de consumo, a lei dá proteções extra, como o direito de livre resolução em 14 dias nas compras feitas à distância."
+  ],
+  "r": [
+   "Tema: direitos do consumidor",
+   "Tema: Código Civil português"
+  ]
  },
  {
   "id": "gmx6851yj4",
@@ -697,7 +1176,16 @@
   "a": "Em 1948.",
   "x": "Depois dela surgiram outros instrumentos, como a Convenção Europeia dos Direitos Humanos, que permite recurso ao Tribunal Europeu dos Direitos Humanos, em Estrasburgo.",
   "m": "hub",
-  "ver": false
+  "ver": true,
+  "d": [
+   "A Declaração foi adotada a 10 de dezembro de 1948, data hoje assinalada como Dia dos Direitos Humanos.",
+   "Eleanor Roosevelt presidiu à comissão que a redigiu, com contributos de vários países.",
+   "Tem 30 artigos e é um dos documentos mais traduzidos do mundo."
+  ],
+  "r": [
+   "Tema: Nações Unidas",
+   "Tema: Tribunal Europeu dos Direitos Humanos"
+  ]
  },
  {
   "id": "gmx6851yj5",
@@ -710,7 +1198,16 @@
   "a": "Para proteger a liberdade de escolha, sem pressões nem represálias.",
   "x": "A Constituição consagra também o sufrágio universal, igual e direto para a eleição de órgãos como o Presidente da República e a Assembleia da República, no caso desta última através de listas partidárias.",
   "m": "votes",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O voto secreto generalizou-se no século XIX e é muitas vezes chamado voto australiano, por ter sido adotado na Austrália em 1856.",
+   "Em Portugal, o sufrágio universal foi alcançado depois do 25 de Abril, nas eleições de 1975 para a Assembleia Constituinte.",
+   "O segredo protege sobretudo quem depende de outros, como um trabalhador perante o patrão, e dificulta a compra de votos, porque ninguém pode provar em quem votou."
+  ],
+  "r": [
+   "Tema: Revolução dos Cravos",
+   "Tema: sistemas eleitorais"
+  ]
  },
  {
   "id": "gmx685cge0",
@@ -723,7 +1220,16 @@
   "a": "Que Júpiter tinha luas próprias, o que mostrava que nem tudo orbitava a Terra.",
   "x": "As quatro maiores luas de Júpiter, Io, Europa, Ganimedes e Calisto, são hoje conhecidas como luas galileanas em homenagem a quem as observou primeiro.",
   "m": "moon",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Galileu publicou as observações em 1610 no Sidereus Nuncius, o Mensageiro das Estrelas.",
+   "Observou também as fases de Vénus, que só faziam sentido se Vénus girasse à volta do Sol.",
+   "Em 1633, a Inquisição condenou-o e obrigou-o a renegar a ideia de que a Terra se move; passou o resto da vida em prisão domiciliária."
+  ],
+  "r": [
+   "Tema: revolução científica",
+   "Livro: Diálogo sobre os Dois Principais Sistemas do Mundo · Galileu"
+  ]
  },
  {
   "id": "gmx685cge1",
@@ -736,7 +1242,16 @@
   "a": "Que eram galáxias distintas da Via Láctea, longe da nossa.",
   "x": "Hubble também encontrou indícios de que as galáxias se afastam de nós, base da ideia de um universo em expansão.",
   "m": "scales",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Hubble mediu a distância a Andrómeda usando estrelas cefeidas, cujo brilho varia de forma regular, um método descoberto por Henrietta Leavitt.",
+   "Em 1929 mostrou que as galáxias mais distantes se afastam mais depressa, a base da expansão do universo.",
+   "Antes disso, debatia-se se as nebulosas espirais eram nuvens dentro da nossa galáxia ou galáxias separadas."
+  ],
+  "r": [
+   "Tema: Henrietta Leavitt",
+   "Tema: Big Bang"
+  ]
  },
  {
   "id": "gmx685cge2",
@@ -749,7 +1264,16 @@
   "a": "Júpiter e Saturno.",
   "x": "A sonda funciona com energia de geradores nucleares, que vão diminuindo de potência com o tempo, obrigando a desligar instrumentos gradualmente.",
   "m": "timeline",
-  "ver": false
+  "ver": true,
+  "d": [
+   "A Voyager 1 entrou no espaço interestelar em 2012, ao sair da zona dominada pelo vento solar.",
+   "Em 1990 tirou a fotografia Pale Blue Dot, que mostra a Terra como um pequeno ponto, a pedido de Carl Sagan.",
+   "Os sinais demoram mais de 20 horas a chegar à Terra, viajando à velocidade da luz."
+  ],
+  "r": [
+   "Livro: Pale Blue Dot · Carl Sagan",
+   "Tema: disco de ouro das Voyager"
+  ]
  },
  {
   "id": "gmx685cge3",
@@ -762,7 +1286,16 @@
   "a": "Medir pequenas quebras no brilho das estrelas quando um planeta passa à frente.",
   "x": "Este método chama-se trânsito e continua a ser usado por telescópios espaciais mais recentes.",
   "m": "window",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O Kepler foi lançado em 2009 e funcionou até 2018, observando sobretudo uma pequena zona do céu nas constelações do Cisne e da Lira.",
+   "Confirmou mais de 2600 exoplanetas, e a NASA já conta mais de 5000 confirmados no total.",
+   "Os dados sugerem que, em média, há mais planetas do que estrelas na nossa galáxia."
+  ],
+  "r": [
+   "Tema: exoplanetas",
+   "Tema: equação de Drake"
+  ]
  },
  {
   "id": "gmx685cge4",
@@ -775,7 +1308,16 @@
   "a": "Minerais e rochas que só se formam em contacto com água.",
   "x": "Estas descobertas alimentam a pergunta sobre se Marte pôde ter condições para vida microbiana no passado.",
   "m": "venus",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O Opportunity encontrou pequenas esferas de hematite, apelidadas de mirtilos, que se formam em água.",
+   "O Curiosity encontrou na cratera Gale sinais de um antigo lago com condições que poderiam ter suportado vida microbiana.",
+   "O Perseverance, que chegou em 2021, está a recolher amostras de rochas para uma futura missão as trazer para a Terra."
+  ],
+  "r": [
+   "Tema: vida em Marte",
+   "Tema: missões espaciais"
+  ]
  },
  {
   "id": "gmx685cge5",
@@ -788,7 +1330,16 @@
   "a": "Luz infravermelha.",
   "x": "Por ser sensível ao calor, o Webb tem um grande escudo solar que mantém os instrumentos muito frios.",
   "m": "ray",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O James Webb foi lançado no dia de Natal de 2021 e fica a cerca de 1,5 milhões de quilómetros da Terra, num ponto chamado L2.",
+   "O espelho principal tem 6,5 metros e é formado por 18 segmentos hexagonais revestidos a ouro.",
+   "Como a luz demora a viajar, ver galáxias muito distantes é ver como eram há milhares de milhões de anos."
+  ],
+  "r": [
+   "Tema: telescópio Hubble",
+   "Tema: universo primitivo"
+  ]
  },
  {
   "id": "gmx685t5k0",
@@ -801,7 +1352,16 @@
   "a": "Porque é reconstruída a cada vez que é recordada, e não reproduzida tal como foi guardada.",
   "x": "A ideia de memória reconstrutiva remonta ao trabalho de Frederic Bartlett sobre a recordação de histórias, no seu livro «Remembering». Mostrou que as pessoas tendem a adaptar o que recordam aos seus esquemas e expectativas.",
   "m": "brain",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Frederic Bartlett publicou Remembering em 1932, com experiências em que pessoas recontavam uma lenda índia chamada A Guerra dos Fantasmas.",
+   "A neurociência mostra que recordar torna a memória momentaneamente maleável, um processo chamado reconsolidação.",
+   "Isto não torna a memória inútil: o essencial costuma ser recordado, mas os pormenores são menos fiáveis."
+  ],
+  "r": [
+   "Livro: Os Sete Pecados da Memória · Daniel Schacter",
+   "Tema: reconsolidação da memória"
+  ]
  },
  {
   "id": "gmx685t5k1",
@@ -814,7 +1374,16 @@
   "a": "É a alteração de uma recordação por informação enganadora recebida depois do acontecimento.",
   "x": "Estes resultados são uma das razões pelas quais os investigadores recomendam cuidado na forma como se interroga uma testemunha.",
   "m": "mail",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Em 1974, Loftus e Palmer mostraram vídeos de acidentes de carro e perguntaram a que velocidade os carros «esmagaram» ou «tocaram» um no outro.",
+   "Quem ouviu «esmagaram» estimou velocidades mais altas e, uma semana depois, mais pessoas disseram ter visto vidros partidos, que não existiam no vídeo.",
+   "Estes estudos levaram a recomendações sobre como interrogar testemunhas e crianças."
+  ],
+  "r": [
+   "Livro: Eyewitness Testimony · Elizabeth Loftus",
+   "Tema: entrevista cognitiva"
+  ]
  },
  {
   "id": "gmx685t5k2",
@@ -827,7 +1396,17 @@
   "a": "Que se podem criar falsas recordações de infância através de sugestão.",
   "x": "Estes estudos não significam que todas as recordações sejam falsas. Mostram apenas que a vivacidade e a confiança não garantem exatidão.",
   "m": "quiz",
-  "ver": false
+  "ver": true,
+  "d": [
+   "No estudo de Loftus e Pickrell, de 1995, cerca de um quarto dos 24 participantes disse lembrar-se, total ou parcialmente, do episódio falso.",
+   "Uma replicação de 2023, com mais participantes, encontrou cerca de 35% de falsas crenças ou memórias, embora haja debate sobre quantas eram memórias completas.",
+   "Os estudos foram usados em tribunal em casos de memórias recuperadas, o que tornou o tema polémico."
+  ],
+  "r": [
+   "Livro: The Myth of Repressed Memory · Loftus e Ketcham",
+   "Tema: memórias recuperadas"
+  ],
+  "fonte": "https://www.ucl.ac.uk/news/2025/jan/implanting-false-memories-much-harder-claimed-court"
  },
  {
   "id": "gmx685t5k3",
@@ -840,7 +1419,16 @@
   "a": "Não. Podemos estar muito confiantes e enganados.",
   "x": "Mesmo as chamadas «memórias de flash», como lembrar onde estávamos num grande acontecimento público, costumam ser vívidas e confiantes, mas contêm erros.",
   "m": "scales",
-  "ver": false
+  "ver": true,
+  "d": [
+   "As memórias de flash, como as do 11 de Setembro, foram estudadas logo a seguir ao acontecimento e anos depois: muitas mudaram, mas a confiança manteve-se alta.",
+   "Em tribunais, testemunhas confiantes convencem mais os jurados, mesmo quando estão erradas.",
+   "A confiança é mais útil quando é medida logo no primeiro reconhecimento, antes de ser influenciada."
+  ],
+  "r": [
+   "Livro: Os Sete Pecados da Memória · Daniel Schacter",
+   "Tema: memórias de flash"
+  ]
  },
  {
   "id": "gmx685t5k4",
@@ -853,7 +1441,16 @@
   "a": "É recordar algo mas atribuí-lo à origem errada, por exemplo confundir imaginação com experiência.",
   "x": "Este mecanismo ajuda a explicar porque é que às vezes achamos que vimos ou dissemos algo que apenas pensámos ou ouvimos de outra pessoa.",
   "m": "layers",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Marcia Johnson e colegas propuseram o modelo de monitorização da fonte em 1993.",
+   "Imaginar repetidamente um acontecimento pode aumentar a confiança de que ele aconteceu, um efeito chamado inflação da imaginação.",
+   "Um exemplo comum é pensar que se trancou a porta porque se imaginou a fazê-lo."
+  ],
+  "r": [
+   "Tema: inflação da imaginação",
+   "Livro: Os Sete Pecados da Memória · Daniel Schacter"
+  ]
  },
  {
   "id": "gmx685t5k5",
@@ -866,7 +1463,16 @@
   "a": "Porque preenche lacunas com o que parece plausível, com base em esquemas e expectativas.",
   "x": "Este processo é em geral adaptativo: permite-nos recordar o essencial sem guardar tudo. O custo é uma maior vulnerabilidade a erros.",
   "m": "iceberg",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Num estudo clássico, pessoas que esperaram num gabinete recordavam livros que lá não estavam, porque um gabinete costuma ter livros.",
+   "No paradigma DRM, pessoas que leem palavras como cama, descanso e sonho tendem a lembrar-se de sono, que não estava na lista.",
+   "Os esquemas, conhecimento geral sobre como as coisas costumam ser, tornam a memória mais rápida, mas também mais propensa a erros."
+  ],
+  "r": [
+   "Tema: paradigma DRM",
+   "Livro: Remembering · Frederic Bartlett"
+  ]
  },
  {
   "id": "gmx685vd00",
@@ -879,7 +1485,16 @@
   "a": "Os exames de imagem cerebral e o efeito de lesões em quase todas as regiões.",
   "x": "O mito é antigo e costuma ser repetido em filmes e publicidade. A ideia de que existe um enorme potencial escondido é apelativa, mas não tem base científica. O que é verdade é que podemos melhorar competências com treino.",
   "m": "brain",
-  "ver": false
+  "ver": true,
+  "d": [
+   "A origem do mito é incerta: pode vir de citações mal interpretadas de William James, que dizia que usamos pouco do nosso potencial.",
+   "O cérebro pesa cerca de 2% do corpo, mas gasta cerca de 20% da energia em repouso.",
+   "Filmes como Lucy e Limitless popularizaram a ideia, mas sem base científica."
+  ],
+  "r": [
+   "Tema: neuroplasticidade",
+   "Livro: 50 Great Myths of Popular Psychology · Lilienfeld e outros"
+  ]
  },
  {
   "id": "gmx685vd01",
@@ -892,7 +1507,16 @@
   "a": "Porque é muito estreita e tem cores parecidas com o terreno envolvente.",
   "x": "O comprimento de uma estrutura não basta para a tornar visível; conta sobretudo a largura e o contraste com o fundo. Este mito circulava até antes de existirem voos espaciais tripulados.",
   "m": "tower",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O astronauta chinês Yang Liwei, o primeiro da China no espaço, em 2003, disse não ter conseguido ver a muralha.",
+   "A muralha tem, em média, poucos metros de largura, o que torna difícil vê-la a 400 quilómetros de altitude.",
+   "Com câmaras e lentes, ou em condições muito favoráveis, pode ser fotografada, mas não é a obra humana visível que o mito sugere."
+  ],
+  "r": [
+   "Tema: o que se vê da órbita",
+   "Tema: Grande Muralha"
+  ]
  },
  {
   "id": "gmx685vd02",
@@ -905,7 +1529,16 @@
   "a": "O movimento da capa, não a cor vermelha.",
   "x": "A tradição da capa vermelha pode ter razões práticas e culturais, como disfarçar o sangue, mas isso é separado da perceção de cor do animal.",
   "m": "helmet",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Os bovinos são dicromatas: têm dois tipos de cones e distinguem mal o vermelho do verde.",
+   "Em testes, os touros atacaram capas de várias cores, desde que estivessem em movimento.",
+   "Nas fases iniciais da tourada, usa-se uma capa rosa e amarela, e os touros também investem contra ela."
+  ],
+  "r": [
+   "Tema: visão das cores nos animais",
+   "Tema: daltonismo"
+  ]
  },
  {
   "id": "gmx685vd03",
@@ -918,7 +1551,16 @@
   "a": "Não; os sabores básicos são detetados em várias zonas da língua.",
   "x": "O mapa terá resultado de uma má interpretação de um estudo antigo e foi repetido durante décadas em manuais escolares.",
   "m": "banana",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O mito vem de um estudo alemão de 1901, de David Hänig, sobre pequenas diferenças de sensibilidade, mal interpretado mais tarde por Edwin Boring.",
+   "Hoje considera-se que há cinco sabores básicos: doce, salgado, ácido, amargo e umami.",
+   "A maior parte do que chamamos sabor vem do olfato, por isso a comida perde gosto quando estamos constipados."
+  ],
+  "r": [
+   "Tema: umami",
+   "Tema: olfato e paladar"
+  ]
  },
  {
   "id": "gmx685vd04",
@@ -931,7 +1573,16 @@
   "a": "A ecolocalização, que usa o eco dos sons que emitem.",
   "x": "Há espécies que dependem mais da visão e outras mais da ecolocalização. O mito persiste sobretudo através da linguagem do dia a dia.",
   "m": "shark",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Há mais de 1400 espécies de morcegos. As raposas-voadoras, grandes morcegos frugívoros, têm uma visão excelente e muitas não usam ecolocalização.",
+   "Os morcegos são os únicos mamíferos com voo verdadeiro.",
+   "Em Portugal, todas as espécies de morcegos estão protegidas por lei e ajudam a controlar insetos."
+  ],
+  "r": [
+   "Tema: ecolocalização",
+   "Tema: morcegos em Portugal"
+  ]
  },
  {
   "id": "gmx685vd05",
@@ -944,7 +1595,16 @@
   "a": "Porque a altura e o isolamento tornam esses pontos caminhos favoráveis para a descarga elétrica.",
   "x": "O ditado é usado como metáfora para azar que não se repete, mas na natureza não há «memória» que impeça um novo raio no mesmo local.",
   "m": "ray",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O Empire State Building, em Nova Iorque, é atingido cerca de 20 a 25 vezes por ano.",
+   "Os pára-raios foram inventados por Benjamin Franklin no século XVIII.",
+   "Um norte-americano, Roy Sullivan, foi atingido por raios sete vezes ao longo da vida, e sobreviveu a todas."
+  ],
+  "r": [
+   "Tema: trovoadas",
+   "Tema: Benjamin Franklin"
+  ]
  },
  {
   "id": "gmx6865oj0",
@@ -957,7 +1617,16 @@
   "a": "É a crença de que os nossos estados internos são mais evidentes para os outros do que realmente são.",
   "x": "Este efeito está estudado na psicologia social, nomeadamente em situações como falar em público. Saber que ele existe ajuda a reduzir a ansiedade, porque a plateia costuma notar bem menos do que imaginamos.",
   "m": "iceberg",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Thomas Gilovich e colegas publicaram estudos sobre a ilusão de transparência em 1998.",
+   "Num estudo, oradores nervosos achavam que o nervosismo era muito visível, mas o público quase não o notava.",
+   "Saber disto ajuda: num estudo seguinte, oradores informados sobre o efeito sentiram-se mais calmos e foram avaliados como melhores."
+  ],
+  "r": [
+   "Livro: How We Know What Isn't So · Thomas Gilovich",
+   "Tema: efeito holofote"
+  ]
  },
  {
   "id": "gmx6865oj1",
@@ -970,7 +1639,16 @@
   "a": "Cada pessoa rejeita em privado uma ideia, mas julga que os outros a aceitam, e por isso ninguém a contesta.",
   "x": "O conceito é clássico na psicologia social e ajuda a explicar normas que se mantêm sem apoio real da maioria.",
   "m": "hub",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Floyd Allport e Daniel Katz descreveram a ignorância pluralista nos anos 1930.",
+   "Um estudo da Universidade de Princeton nos anos 1990 mostrou que muitos estudantes achavam que os colegas se sentiam mais à vontade com o consumo de álcool do que eles próprios.",
+   "Quebrar a ilusão, por exemplo com inquéritos anónimos partilhados, pode mudar comportamentos."
+  ],
+  "r": [
+   "Tema: normas sociais",
+   "Livro: As Armas da Persuasão · Robert Cialdini"
+  ]
  },
  {
   "id": "gmx6865oj2",
@@ -983,7 +1661,16 @@
   "a": "Porque muitas pessoas podem repetir o mesmo erro sem que ele passe a ser verdadeiro.",
   "x": "Cialdini descreve este mecanismo como prova social: em situações de incerteza, olhamos para o comportamento dos outros para decidir o que fazer.",
   "m": "votes",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Cialdini mostrou, por exemplo, que mensagens a dizer que a maioria dos hóspedes reutilizava as toalhas aumentavam a reutilização.",
+   "Avaliações online e contagens de vendas exploram o mesmo efeito.",
+   "Quando a prova social aponta para o comportamento errado, como «muita gente rouba madeira desta floresta», pode piorar o problema."
+  ],
+  "r": [
+   "Livro: As Armas da Persuasão · Robert Cialdini",
+   "Tema: prova social"
+  ]
  },
  {
   "id": "gmx6865oj3",
@@ -996,7 +1683,16 @@
   "a": "A pressão para manter a harmonia suprime a crítica e a avaliação de alternativas.",
   "x": "Irving Janis popularizou o conceito ao analisar decisões políticas e militares tomadas por grupos coesos.",
   "m": "echo",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Irving Janis cunhou o termo em 1972, estudando a invasão falhada da Baía dos Porcos, em Cuba, em 1961.",
+   "Os sinais incluem a ilusão de invulnerabilidade, a autocensura e a pressão sobre quem discorda.",
+   "Para o evitar, o líder pode falar em último lugar, convidar críticos externos e dividir o grupo em subgrupos."
+  ],
+  "r": [
+   "Tema: Baía dos Porcos",
+   "Livro: Wiser · Sunstein e Hastie"
+  ]
  },
  {
   "id": "gmx6865oj4",
@@ -1009,7 +1705,16 @@
   "a": "É quando as pessoas seguem as ações de quem decidiu antes, ignorando a sua informação privada.",
   "x": "Cass Sunstein escreveu extensamente sobre cascatas e sobre como os grupos podem amplificar erros iniciais.",
   "m": "loop",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O conceito foi formalizado em 1992 pelos economistas Bikhchandani, Hirshleifer e Welch.",
+   "Explica modas, corridas aos bancos e restaurantes cheios ao lado de outros vazios.",
+   "Uma cascata é frágil: basta informação pública nova para que se desfaça de repente."
+  ],
+  "r": [
+   "Livro: Going to Extremes · Cass Sunstein",
+   "Tema: corridas aos bancos"
+  ]
  },
  {
   "id": "gmx6865oj5",
@@ -1022,7 +1727,16 @@
   "a": "«O Fato Novo do Imperador», em que todos fingem ver o que não existe até uma criança dizer a verdade.",
   "x": "O conto de Andersen é muitas vezes usado como metáfora para a ignorância pluralista e para o poder de quebrar o silêncio.",
   "m": "fence",
-  "ver": false
+  "ver": true,
+  "d": [
+   "O conto O Fato Novo do Imperador foi publicado por Hans Christian Andersen em 1837.",
+   "Os sociólogos Centola, Willer e Macy mostraram em 2005 como normas impopulares podem manter-se quando as pessoas fingem apoiá-las para não serem vistas como desviantes.",
+   "Muitas mudanças sociais rápidas acontecem quando as pessoas descobrem que os outros pensavam como elas."
+  ],
+  "r": [
+   "Tema: ignorância pluralista",
+   "Livro: Private Truths, Public Lies · Timur Kuran"
+  ]
  },
  {
   "id": "gmx6869gw3",
@@ -1035,7 +1749,16 @@
   "a": "Sim. Pode acreditar no que diz e a memória estar errada.",
   "x": "O livro «Witness for the Defense» reflete sobre casos em que testemunhas convictas se enganaram, e discute o peso dado a estes relatos nos tribunais.",
   "m": "scales",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Nos Estados Unidos, o Innocence Project calcula que a identificação errada por testemunhas esteve presente em cerca de 70% das condenações revertidas por provas de ADN.",
+   "Muitas destas testemunhas estavam sinceras e convictas.",
+   "Por isso há recomendações para reconhecimentos mais seguros, como ser conduzido por alguém que não sabe quem é o suspeito."
+  ],
+  "r": [
+   "Tema: Innocence Project",
+   "Livro: Eyewitness Testimony · Elizabeth Loftus"
+  ]
  },
  {
   "id": "gmx6869gw4",
@@ -1048,7 +1771,16 @@
   "a": "Porque a atenção é limitada e foca-se só em parte do que se passa.",
   "x": "Simons e Chabris, autores de «O Gorila Invisível», mostram como falhas de atenção e a ilusão de que vemos tudo nos levam a confiar demasiado na nossa perceção e memória.",
   "m": "layers",
-  "ver": false
+  "ver": true,
+  "d": [
+   "No estudo do gorila invisível, de 1999, metade das pessoas que contavam passes de basquetebol não reparou numa pessoa vestida de gorila a atravessar a cena.",
+   "O efeito do foco na arma descreve como as vítimas de assaltos à mão armada recordam bem a arma, mas pouco a cara do agressor.",
+   "O stress moderado pode ajudar a fixar o essencial, mas o stress intenso prejudica a memória de pormenores."
+  ],
+  "r": [
+   "Livro: O Gorila Invisível · Simons e Chabris",
+   "Tema: cegueira por desatenção"
+  ]
  },
  {
   "id": "gmx6869gw5",
@@ -1061,7 +1793,16 @@
   "a": "Tende a simplificar-se e a ajustar-se ao que parece plausível, afastando-se do original.",
   "x": "Bartlett estudou como as pessoas reproduziam histórias de outras culturas e observou que os relatos iam sendo adaptados aos esquemas mentais de quem os contava.",
   "m": "echo",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Na experiência de Bartlett, a lenda A Guerra dos Fantasmas ficava mais curta, com pormenores estranhos substituídos por coisas familiares aos participantes.",
+   "O jogo do telefone estragado mostra o mesmo efeito de forma divertida.",
+   "Os rumores seguem este padrão: simplificam-se, exageram alguns pontos e ajustam-se ao que o grupo já acredita."
+  ],
+  "r": [
+   "Livro: Remembering · Frederic Bartlett",
+   "Tema: psicologia dos rumores"
+  ]
  },
  {
   "id": "gmx686ib50",
@@ -1074,7 +1815,16 @@
   "a": "Não, era excelente a Matemática desde cedo.",
   "x": "O mito terá sido alimentado por confusões com o sistema de notas usado nas escolas suíças e por gostarmos de histórias em que um fracasso inicial precede o sucesso. Einstein teve, de facto, dificuldades com alguns aspetos do ensino rígido da época, mas não com a Matemática.",
   "m": "hat",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Em 1935, quando lhe mostraram uma notícia de que tinha chumbado a Matemática, Einstein respondeu que antes dos 15 anos já dominava o cálculo diferencial e integral.",
+   "Em 1895, falhou o exame de admissão à Politécnica de Zurique, mas teve notas excelentes nas partes de Matemática e Física; era dois anos mais novo do que o habitual.",
+   "A lenda mantém-se porque gostamos da ideia de que os génios também falharam."
+  ],
+  "r": [
+   "Livro: Einstein · Walter Isaacson",
+   "Tema: mitos sobre génios"
+  ]
  },
  {
   "id": "gmx686ib51",
@@ -1087,7 +1837,16 @@
   "a": "Uma princesa anónima, referida por Rousseau; não há prova de que fosse Maria Antonieta.",
   "x": "As citações célebres tendem a colar-se a figuras impopulares porque confirmam a imagem que já delas temos.",
   "m": "hat",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Rousseau escreveu a passagem nas Confissões por volta de 1765, quando Maria Antonieta tinha cerca de dez anos e ainda vivia em Viena.",
+   "A frase original fala de «brioche», um pão mais rico, e não de bolo.",
+   "Os historiadores notam que Maria Antonieta fez doações para os pobres, o que contradiz a imagem da frase."
+  ],
+  "r": [
+   "Livro: Maria Antonieta · Antonia Fraser",
+   "Tema: Revolução Francesa"
+  ]
  },
  {
   "id": "gmx686mjw0",
@@ -1100,7 +1859,16 @@
   "a": "A que confirma aquilo em que já acreditamos.",
   "x": "Peter Wason estudou este fenómeno nos anos 1960 com tarefas de raciocínio lógico, mostrando que as pessoas procuram exemplos que confirmam uma regra em vez de tentar refutá-la. É um dos vieses mais estudados e ajuda a explicar a persistência de crenças erradas.",
   "m": "layers",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Na tarefa de Wason, de 1966, pede-se que se virem cartas para testar uma regra, e a maioria escolhe as cartas que a podem confirmar e não as que a podem refutar.",
+   "Nas redes sociais, os algoritmos podem reforçar o viés, mostrando mais do que já gostamos.",
+   "O filósofo Karl Popper defendia que a ciência avança tentando refutar ideias, não confirmá-las."
+  ],
+  "r": [
+   "Livro: Pensar, Depressa e Devagar · Daniel Kahneman",
+   "Tema: falsificabilidade (Karl Popper)"
+  ]
  },
  {
   "id": "gmx686mjw1",
@@ -1113,7 +1881,16 @@
   "a": "Na facilidade com que exemplos nos vêm à cabeça.",
   "x": "Kahneman e Amos Tversky descreveram esta heurística em trabalhos sobre julgamento sob incerteza. É um bom exemplo de como o sistema rápido de pensar substitui uma pergunta difícil por outra mais fácil.",
   "m": "duo",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Tversky e Kahneman descreveram a heurística em 1973.",
+   "Depois de notícias sobre acidentes de avião, muitas pessoas sobrestimam o risco de voar, embora a estrada seja muito mais perigosa.",
+   "O mesmo efeito leva a sobrestimar crimes muito mediáticos e a subestimar riscos comuns, como quedas em casa."
+  ],
+  "r": [
+   "Livro: Pensar, Depressa e Devagar · Daniel Kahneman",
+   "Livro: Factfulness · Hans Rosling"
+  ]
  },
  {
   "id": "gmx686mjw4",
@@ -1126,7 +1903,16 @@
   "a": "Depois de saber o resultado, achamos que era mais previsível do que era.",
   "x": "Baruch Fischhoff estudou este efeito nos anos 1970. Também é conhecido pela expressão inglesa «hindsight bias» e aparece em áreas como a medicina, o direito e a gestão.",
   "m": "quiz",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Baruch Fischhoff publicou o estudo em 1975, chamando ao efeito determinismo progressivo.",
+   "Num estudo, pessoas a quem se dizia o desfecho de um acontecimento histórico achavam esse desfecho muito mais provável do que quem não o sabia.",
+   "Em medicina e no direito, o viés pode levar a julgar com dureza decisões que eram razoáveis com a informação disponível na altura."
+  ],
+  "r": [
+   "Livro: Pensar, Depressa e Devagar · Daniel Kahneman",
+   "Livro: Superforecasting · Philip Tetlock"
+  ]
  },
  {
   "id": "gmx686mjw5",
@@ -1139,7 +1925,16 @@
   "a": "Faz-nos julgar as previsões mais certas e exatas do que realmente são.",
   "x": "Kahneman associa o excesso de confiança a uma tendência de construir histórias coerentes com a informação disponível, ignorando o que falta saber. Medir resultados e receber feedback regular ajuda a calibrar.",
   "m": "target",
-  "ver": false
+  "ver": true,
+  "d": [
+   "Em inquéritos, a maioria dos condutores considera-se acima da média, o que é impossível para a maioria.",
+   "Philip Tetlock mostrou que muitos especialistas fazem previsões pouco melhores do que o acaso, apesar de muito confiantes.",
+   "Os bons previsores dão probabilidades em vez de certezas e revêem-nas com nova informação."
+  ],
+  "r": [
+   "Livro: Superforecasting · Philip Tetlock",
+   "Tema: efeito Dunning-Kruger"
+  ]
  },
  {
   "id": "b01-ha1",

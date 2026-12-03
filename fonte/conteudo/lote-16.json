@@ -1,0 +1,354 @@
+[
+ {
+  "id": "b16-ap1",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · Portugal",
+  "t": "O manuelino pôs o mar nas pedras",
+  "b": "O estilo manuelino, do reinado de D. Manuel I, enche os edifícios de cordas, nós, esferas armilares e elementos marinhos. O Mosteiro dos Jerónimos e a Torre de Belém são os exemplos mais famosos.",
+  "p": "Em Belém, procura cordas e conchas esculpidas nas portas e janelas.",
+  "q": "Que temas decorativos marcam o estilo manuelino?",
+  "a": "Motivos marítimos, cordas, nós e esferas armilares.",
+  "x": null,
+  "d": [
+   "O estilo floresceu no início do século XVI, com a riqueza dos Descobrimentos.",
+   "A janela do Capítulo do Convento de Cristo, em Tomar, é um dos exemplos mais exuberantes.",
+   "O nome manuelino só foi criado no século XIX."
+  ],
+  "r": [
+   "Tema: Mosteiro dos Jerónimos",
+   "Tema: Convento de Cristo"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b16-ap2",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · Portugal",
+  "t": "O azulejo chegou do mundo árabe e tornou-se português",
+  "b": "A palavra azulejo vem do árabe. Portugal adotou os azulejos no século XV e transformou-os numa arte própria, que cobre igrejas, estações e fachadas.",
+  "p": "Visita o Museu Nacional do Azulejo, em Lisboa, no antigo Convento da Madre de Deus.",
+  "q": "De onde vem a palavra «azulejo»?",
+  "a": "Do árabe.",
+  "x": null,
+  "d": [
+   "Os primeiros azulejos usados em Portugal vinham de Sevilha.",
+   "O azul e branco popularizou-se no século XVII, com influência da porcelana chinesa.",
+   "A estação de São Bento, no Porto, tem painéis de azulejo com cenas da história de Portugal."
+  ],
+  "r": [
+   "Tema: Museu Nacional do Azulejo",
+   "Tema: estação de São Bento"
+  ],
+  "m": "quad",
+  "ver": true
+ },
+ {
+  "id": "b16-ap3",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · Portugal",
+  "t": "A calçada portuguesa começou com presos no castelo",
+  "b": "Em 1842, o engenheiro Eusébio Furtado pôs presos a calcetar um caminho no Castelo de São Jorge com pedras brancas e pretas. O resultado agradou e a calçada espalhou-se por Lisboa e pelo mundo lusófono.",
+  "p": "Repara nos desenhos da calçada do Rossio, com ondas que lembram o mar.",
+  "q": "Quando começou a calçada portuguesa decorativa?",
+  "a": "Em 1842, no Castelo de São Jorge.",
+  "x": null,
+  "d": [
+   "As pedras são calcário branco e basalto ou calcário escuro.",
+   "A calçada de ondas do Rossio inspirou a de Copacabana, no Rio de Janeiro.",
+   "É bonita mas escorregadia, e muitas cidades discutem como conciliar património e segurança."
+  ],
+  "r": [
+   "Tema: calceteiros",
+   "Tema: Rossio"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b16-ap4",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · Portugal",
+  "t": "Portugal tem dois prémios Pritzker",
+  "b": "Álvaro Siza Vieira, em 1992, e Eduardo Souto de Moura, em 2011, receberam o Prémio Pritzker, o mais prestigiado da arquitetura. Ambos são da chamada escola do Porto.",
+  "p": "Visita a Piscina das Marés, em Leça da Palmeira, uma das obras mais conhecidas de Siza.",
+  "q": "Que arquitetos portugueses receberam o Prémio Pritzker?",
+  "a": "Álvaro Siza Vieira e Eduardo Souto de Moura.",
+  "x": null,
+  "d": [
+   "Siza desenhou também a reconstrução do Chiado depois do incêndio de 1988.",
+   "Souto de Moura projetou o Estádio Municipal de Braga, escavado numa pedreira.",
+   "Souto de Moura trabalhou no ateliê de Siza no início da carreira."
+  ],
+  "r": [
+   "Tema: escola do Porto",
+   "Tema: Piscina das Marés"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b16-ur1",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · urbanismo",
+  "t": "As cidades romanas tinham duas ruas principais",
+  "b": "As cidades romanas planeadas organizavam-se a partir de duas ruas perpendiculares: o cardo, de norte a sul, e o decumano, de leste a oeste. No cruzamento ficava o fórum.",
+  "p": "Num mapa de uma cidade de origem romana, como Braga, procura vestígios desta grelha.",
+  "q": "Como se chamavam as duas ruas principais das cidades romanas?",
+  "a": "Cardo e decumano.",
+  "x": null,
+  "d": [
+   "O modelo vinha também dos acampamentos militares romanos.",
+   "Braga, a antiga Bracara Augusta, foi fundada pelos romanos.",
+   "Muitas cidades europeias ainda mostram o traçado romano no centro."
+  ],
+  "r": [
+   "Tema: Bracara Augusta",
+   "Tema: urbanismo romano"
+  ],
+  "m": "quad",
+  "ver": true
+ },
+ {
+  "id": "b16-ur2",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · urbanismo",
+  "t": "Paris foi rasgada por avenidas no século XIX",
+  "b": "Entre as décadas de 1850 e 1870, o barão Haussmann demoliu bairros medievais de Paris e abriu grandes avenidas, com prédios de fachadas uniformes, esgotos e parques.",
+  "p": "Repara nas avenidas largas de Lisboa, como a da Liberdade, inspiradas neste modelo.",
+  "q": "Quem dirigiu a grande remodelação de Paris no século XIX?",
+  "a": "O barão Haussmann.",
+  "x": null,
+  "d": [
+   "A obra foi encomendada por Napoleão III.",
+   "Melhorou a saúde pública, mas expulsou muitas famílias pobres do centro.",
+   "Críticos diziam que as avenidas largas também serviam para controlar revoltas."
+  ],
+  "r": [
+   "Tema: Napoleão III",
+   "Tema: Avenida da Liberdade"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b16-ur3",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · urbanismo",
+  "t": "Os quarteirões de Barcelona têm esquinas cortadas",
+  "b": "No bairro do Eixample, em Barcelona, Ildefons Cerdà desenhou quarteirões com as esquinas cortadas em diagonal, para dar mais luz, espaço e visibilidade nos cruzamentos.",
+  "p": "Procura uma vista aérea do Eixample e repara nos quarteirões octogonais.",
+  "q": "Porque têm os quarteirões do Eixample esquinas cortadas?",
+  "a": "Para dar mais luz, espaço e visibilidade nos cruzamentos.",
+  "x": null,
+  "d": [
+   "Cerdà apresentou o plano em 1859, pensando em higiene e circulação.",
+   "Os interiores dos quarteirões deviam ser jardins, mas muitos foram construídos.",
+   "Hoje, Barcelona cria superquarteirões, fechando ruas ao trânsito para ganhar espaço público."
+  ],
+  "r": [
+   "Tema: superquarteirões",
+   "Tema: Ildefons Cerdà"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b16-ur4",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · urbanismo",
+  "t": "Brasília foi desenhada do zero em poucos anos",
+  "b": "A capital do Brasil foi planeada por Lúcio Costa, com edifícios de Oscar Niemeyer, e inaugurada em 1960. Vista de cima, o plano lembra um avião ou uma ave.",
+  "p": "Procura uma imagem aérea de Brasília e o Plano Piloto.",
+  "q": "Quem planeou Brasília e quem desenhou os seus edifícios principais?",
+  "a": "Lúcio Costa planeou-a e Oscar Niemeyer desenhou os edifícios.",
+  "x": null,
+  "d": [
+   "A cidade foi construída em cerca de quatro anos, no interior do país.",
+   "É Património Mundial da UNESCO desde 1987.",
+   "Os críticos apontam que foi pensada para o automóvel e é difícil de percorrer a pé."
+  ],
+  "r": [
+   "Tema: Oscar Niemeyer",
+   "Tema: modernismo"
+  ],
+  "m": "range",
+  "ver": true
+ },
+ {
+  "id": "b16-cm1",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · cidades modernas",
+  "t": "O elevador tornou possíveis os arranha-céus",
+  "b": "Antes dos elevadores seguros, poucos queriam subir mais do que alguns andares. O elevador e as estruturas de aço permitiram construir em altura no fim do século XIX, em Chicago e Nova Iorque.",
+  "p": "Repara que, nos prédios antigos sem elevador, os andares de cima eram os mais baratos.",
+  "q": "Que duas inovações tornaram possíveis os arranha-céus?",
+  "a": "O elevador seguro e as estruturas de aço.",
+  "x": null,
+  "d": [
+   "O Home Insurance Building, de Chicago, de 1885, é muitas vezes apontado como o primeiro arranha-céu.",
+   "O elevador inverteu a lógica: os andares altos passaram a ser os mais caros.",
+   "Hoje há edifícios tão altos que precisam de elevadores em vários troços."
+  ],
+  "r": [
+   "Tema: escola de Chicago",
+   "Tema: Elisha Otis"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b16-cm2",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · cidades modernas",
+  "t": "O edifício mais alto do mundo tem mais de 800 metros",
+  "b": "O Burj Khalifa, no Dubai, inaugurado em 2010, tem 828 metros. Mantém-se como o edifício mais alto do mundo.",
+  "p": "Pensa que é quase três vezes a altura da Torre Eiffel.",
+  "q": "Qual é a altura do Burj Khalifa?",
+  "a": "828 metros.",
+  "x": null,
+  "d": [
+   "A forma em degraus ajuda a reduzir o efeito do vento.",
+   "No topo, a temperatura pode ser vários graus mais baixa do que na base.",
+   "A Arábia Saudita constrói uma torre que pretende ultrapassar o Burj Khalifa."
+  ],
+  "r": [
+   "Tema: arranha-céus",
+   "Tema: engenharia do vento"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b16-cm3",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · cidades modernas",
+  "t": "Na cidade de 15 minutos, tudo fica perto",
+  "b": "O urbanista Carlos Moreno propôs a cidade de 15 minutos: trabalho, escola, compras e lazer a um quarto de hora a pé ou de bicicleta de casa. Paris adotou a ideia.",
+  "p": "Faz o teste: o que tens a 15 minutos a pé de casa?",
+  "q": "O que propõe a cidade de 15 minutos?",
+  "a": "Ter os serviços do dia a dia a 15 minutos a pé ou de bicicleta.",
+  "x": null,
+  "d": [
+   "A ideia retoma o modelo dos bairros tradicionais, com comércio de proximidade.",
+   "Reduz a dependência do carro e o tempo perdido em deslocações.",
+   "Também gerou teorias da conspiração, que a apresentavam falsamente como forma de confinar as pessoas."
+  ],
+  "r": [
+   "Tema: urbanismo de proximidade",
+   "Tema: mobilidade suave"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b16-cm4",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · cidades modernas",
+  "t": "As árvores arrefecem as cidades",
+  "b": "As cidades aquecem mais do que o campo, por causa do asfalto, do betão e da falta de vegetação. As árvores dão sombra e libertam vapor de água, baixando a temperatura das ruas.",
+  "p": "Num dia quente, compara a temperatura numa rua com árvores e numa sem sombra.",
+  "q": "Porque são as cidades mais quentes do que o campo?",
+  "a": "Pelo asfalto, betão e falta de vegetação, no chamado efeito de ilha de calor.",
+  "x": null,
+  "d": [
+   "Ao fenómeno chama-se ilha de calor urbana.",
+   "Telhados claros e verdes também ajudam a reduzir o calor.",
+   "Com ondas de calor mais frequentes, a sombra nas cidades tornou-se uma questão de saúde pública."
+  ],
+  "r": [
+   "Tema: ilha de calor urbana",
+   "Tema: espaços verdes"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b16-am1",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · arquitetos e movimentos",
+  "t": "A Sagrada Família está em obras desde 1882",
+  "b": "A basílica da Sagrada Família, em Barcelona, começou a ser construída em 1882. Antoni Gaudí dedicou-lhe décadas e morreu em 1926, com a obra muito longe de acabar.",
+  "p": "Se fores a Barcelona, repara nas colunas que imitam árvores no interior.",
+  "q": "Desde quando está em construção a Sagrada Família?",
+  "a": "Desde 1882.",
+  "x": null,
+  "d": [
+   "Gaudí inspirava-se muito na natureza e usava modelos com fios e pesos para calcular os arcos.",
+   "A obra é financiada sobretudo por donativos e bilhetes de visitantes.",
+   "Parte dos desenhos originais perdeu-se num incêndio em 1936, durante a Guerra Civil."
+  ],
+  "r": [
+   "Tema: Antoni Gaudí",
+   "Tema: modernismo catalão"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b16-am2",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · arquitetos e movimentos",
+  "t": "A Bauhaus juntou arte, design e indústria",
+  "b": "A escola Bauhaus, fundada por Walter Gropius em 1919, na Alemanha, defendia formas simples e funcionais e a ligação entre arte e produção industrial. Influenciou o design de móveis, objetos e edifícios.",
+  "p": "Repara em cadeiras de tubo de aço: muitas descendem de desenhos da Bauhaus.",
+  "q": "Quem fundou a Bauhaus e quando?",
+  "a": "Walter Gropius, em 1919.",
+  "x": null,
+  "d": [
+   "A escola foi fechada em 1933, sob pressão do regime nazi.",
+   "Muitos professores emigraram para os EUA, espalhando as ideias.",
+   "A cidade de Telavive tem milhares de edifícios ao estilo Bauhaus, a chamada Cidade Branca."
+  ],
+  "r": [
+   "Tema: design moderno",
+   "Tema: Cidade Branca de Telavive"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b16-am3",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · arquitetos e movimentos",
+  "t": "Uma casa sobre uma cascata",
+  "b": "A Casa da Cascata, desenhada por Frank Lloyd Wright nos anos 1930, nos EUA, está construída por cima de uma queda de água. É um exemplo de arquitetura que procura integrar-se na natureza.",
+  "p": "Procura fotografias da Casa da Cascata e repara nas varandas sobre a água.",
+  "q": "Que arquiteto desenhou a Casa da Cascata?",
+  "a": "Frank Lloyd Wright.",
+  "x": null,
+  "d": [
+   "Wright chamava arquitetura orgânica à sua procura de harmonia com o lugar.",
+   "As varandas em consola deram problemas estruturais e foram reforçadas décadas depois.",
+   "A casa é hoje um museu e Património Mundial da UNESCO, com outras obras de Wright."
+  ],
+  "r": [
+   "Tema: arquitetura orgânica",
+   "Tema: Frank Lloyd Wright"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b16-am4",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · arquitetos e movimentos",
+  "t": "Para Le Corbusier, a casa era uma máquina de habitar",
+  "b": "O arquiteto Le Corbusier defendia casas funcionais e definiu cinco pontos para a arquitetura moderna, como pilares que elevam o edifício, janelas em faixa e terraços-jardim.",
+  "p": "Repara nos prédios modernistas assentes em pilares, com o rés-do-chão aberto.",
+  "q": "Como descreveu Le Corbusier a casa?",
+  "a": "Como uma máquina de habitar.",
+  "x": null,
+  "d": [
+   "A Villa Savoye, perto de Paris, é o exemplo mais conhecido dos cinco pontos.",
+   "As suas ideias sobre cidades de torres e autoestradas foram muito criticadas.",
+   "Várias das suas obras são Património Mundial da UNESCO."
+  ],
+  "r": [
+   "Tema: Villa Savoye",
+   "Tema: modernismo"
+  ],
+  "m": "cubes",
+  "ver": true
+ }
+]

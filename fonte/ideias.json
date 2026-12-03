@@ -11889,5 +11889,1061 @@
   ],
   "m": "hello",
   "ver": true
+ },
+ {
+  "id": "b15-mr1",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · reação de Maillard",
+  "t": "A crosta dourada é uma reação química",
+  "b": "A reação de Maillard acontece quando açúcares e proteínas aquecem acima de cerca de 140 °C. Cria centenas de compostos de sabor e aroma, na carne grelhada, no pão torrado e no café.",
+  "p": "Seca bem a carne antes de a pôr na frigideira para ganhar crosta.",
+  "q": "O que é a reação de Maillard?",
+  "a": "Uma reação entre açúcares e proteínas com o calor que cria cor, sabor e aroma.",
+  "x": null,
+  "d": [
+   "Tem o nome do químico francês Louis-Camille Maillard, que a descreveu em 1912.",
+   "A água impede que a superfície passe dos 100 °C, por isso carne húmida coze em vez de dourar.",
+   "Cozer demasiado pode criar compostos indesejados, como a acrilamida em batatas muito tostadas."
+  ],
+  "r": [
+   "Livro: On Food and Cooking · Harold McGee",
+   "Tema: acrilamida"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b15-mr2",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · reação de Maillard",
+  "t": "Caramelizar não é o mesmo que Maillard",
+  "b": "A caramelização acontece quando só açúcar aquece até se decompor, sem proteínas. A cebola dourada envolve as duas reações.",
+  "p": "Faz caramelo com açúcar e água e repara como a cor muda de dourado para castanho.",
+  "q": "Que diferença há entre caramelização e reação de Maillard?",
+  "a": "A caramelização envolve só açúcar; a reação de Maillard envolve açúcares e proteínas.",
+  "x": null,
+  "d": [
+   "O açúcar comum começa a caramelizar a temperaturas acima de 160 °C.",
+   "Um caramelo demasiado escuro fica amargo.",
+   "O leite condensado cozido ganha cor sobretudo por reação de Maillard, porque tem proteínas."
+  ],
+  "r": [
+   "Livro: On Food and Cooking · Harold McGee",
+   "Tema: química do açúcar"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b15-mr3",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · reação de Maillard",
+  "t": "Selar a carne não fecha os sucos",
+  "b": "A ideia de que dourar a carne a sela e mantém os sucos é um mito. Testes mostram que a carne selada perde tanto líquido como a outra; dourar serve para dar sabor.",
+  "p": "Doura a carne pelo sabor, não para a manter suculenta: para isso, não a cozinhes demais.",
+  "q": "Selar a carne mantém os sucos dentro?",
+  "a": "Não, serve para dar sabor, não para reter sucos.",
+  "x": null,
+  "d": [
+   "O mito foi popularizado no século XIX pelo químico alemão Justus von Liebig.",
+   "O que mais influencia a suculência é a temperatura final no centro da carne.",
+   "Um termómetro de cozinha ajuda a não passar do ponto."
+  ],
+  "r": [
+   "Livro: The Food Lab · J. Kenji López-Alt",
+   "Tema: temperatura de cozedura"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b15-mr4",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · reação de Maillard",
+  "t": "A carne deve descansar depois de cozinhada",
+  "b": "Deixar a carne descansar alguns minutos depois de a tirar do lume permite que o calor se distribua e que o centro acabe de cozinhar. Cortar logo deixa escorrer mais líquido.",
+  "p": "Tapa a carne com papel de alumínio e deixa descansar uns minutos antes de cortar.",
+  "q": "Porque se deve deixar a carne descansar antes de cortar?",
+  "a": "Para o calor se distribuir e perder menos líquido ao cortar.",
+  "x": null,
+  "d": [
+   "Durante o descanso, a temperatura no centro ainda sobe alguns graus.",
+   "Peças grandes precisam de mais tempo de descanso do que bifes finos.",
+   "O efeito é real, mas menor do que muitas vezes se diz."
+  ],
+  "r": [
+   "Livro: The Food Lab · J. Kenji López-Alt",
+   "Tema: transferência de calor"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b15-pf1",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · pão",
+  "t": "O pão cresce porque a levedura respira",
+  "b": "A levedura alimenta-se dos açúcares da farinha e liberta dióxido de carbono e álcool. O gás fica preso na massa e faz o pão crescer; no forno, o álcool evapora.",
+  "p": "Faz um pão simples e repara como a massa dobra de volume.",
+  "q": "O que faz o pão crescer?",
+  "a": "O dióxido de carbono libertado pela levedura, preso na massa.",
+  "x": null,
+  "d": [
+   "A levedura é um fungo microscópico, Saccharomyces cerevisiae, também usado na cerveja e no vinho.",
+   "Água demasiado quente mata a levedura.",
+   "O frio abranda a fermentação, o que dá mais sabor a massas que levedam no frigorífico."
+  ],
+  "r": [
+   "Livro: Flour Water Salt Yeast · Ken Forkish",
+   "Tema: fermentação"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b15-pf2",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · pão",
+  "t": "O glúten é a rede que segura o pão",
+  "b": "Quando se amassa farinha de trigo com água, duas proteínas formam o glúten, uma rede elástica que prende o gás. Amassar fortalece essa rede.",
+  "p": "Faz o teste da janela: estica um pedaço de massa até ficar fina e translúcida.",
+  "q": "O que é o glúten?",
+  "a": "Uma rede elástica formada por proteínas da farinha de trigo com água.",
+  "x": null,
+  "d": [
+   "As proteínas que formam o glúten chamam-se gliadina e glutenina.",
+   "Farinhas com mais proteína são melhores para pão; com menos, para bolos.",
+   "Pessoas com doença celíaca não podem comer glúten, porque lhes danifica o intestino."
+  ],
+  "r": [
+   "Tema: doença celíaca",
+   "Tema: tipos de farinha"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b15-pf3",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · pão",
+  "t": "O fermento dos bolos é química, não biologia",
+  "b": "O fermento químico, usado em bolos, junta bicarbonato e um ácido que reagem com a água e o calor e libertam gás. Não tem seres vivos, por isso atua logo.",
+  "p": "Põe o bolo no forno logo depois de juntar o fermento, para não perder o gás.",
+  "q": "Que diferença há entre fermento de padeiro e fermento químico?",
+  "a": "O de padeiro é um ser vivo, a levedura; o químico é uma reação entre bicarbonato e um ácido.",
+  "x": null,
+  "d": [
+   "Muitos fermentos químicos têm duas fases: uma reage com a água e outra com o calor do forno.",
+   "O bicarbonato sozinho precisa de um ingrediente ácido, como iogurte ou limão.",
+   "Demasiado fermento deixa sabor metálico e pode fazer o bolo abater."
+  ],
+  "r": [
+   "Tema: química dos bolos",
+   "Tema: bicarbonato de sódio"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b15-pf4",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · pão",
+  "t": "A massa-mãe é um ecossistema",
+  "b": "A massa-mãe é uma mistura de farinha e água onde vivem leveduras e bactérias selvagens. As bactérias dão o sabor ácido e ajudam a conservar o pão.",
+  "p": "Pede um pouco de massa-mãe a quem faça pão: alimenta-se com farinha e água.",
+  "q": "O que vive numa massa-mãe?",
+  "a": "Leveduras e bactérias selvagens.",
+  "x": null,
+  "d": [
+   "As bactérias são sobretudo lactobacilos, as mesmas famílias do iogurte.",
+   "Cada massa-mãe tem uma mistura própria, influenciada pela farinha e pelo ambiente.",
+   "Foi a forma tradicional de fazer pão durante milhares de anos, antes do fermento comercial."
+  ],
+  "r": [
+   "Livro: Flour Water Salt Yeast · Ken Forkish",
+   "Tema: fermentação láctica"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b15-cs1",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · conservação",
+  "t": "O sal e o açúcar conservam porque roubam água",
+  "b": "Os micróbios precisam de água livre para viver. O sal e o açúcar prendem a água, e por isso o bacalhau salgado e a marmelada duram muito tempo.",
+  "p": "Repara nos rótulos: compotas com pouco açúcar costumam precisar de frigorífico depois de abertas.",
+  "q": "Porque conservam o sal e o açúcar os alimentos?",
+  "a": "Porque prendem a água, impedindo os micróbios de crescer.",
+  "x": null,
+  "d": [
+   "Os técnicos chamam a isto atividade da água.",
+   "O bacalhau salgado e seco permitia longas viagens no mar e chegou à mesa portuguesa por isso.",
+   "O fumo e a secagem também conservam, reduzindo a água e juntando compostos antimicrobianos."
+  ],
+  "r": [
+   "Tema: bacalhau",
+   "Tema: conservação tradicional"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b15-cs2",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · conservação",
+  "t": "Pasteur descobriu como tornar o leite seguro",
+  "b": "Louis Pasteur mostrou, no século XIX, que aquecer líquidos a uma temperatura moderada mata grande parte dos micróbios sem estragar o sabor. O processo chama-se pasteurização.",
+  "p": "Repara na diferença entre leite pasteurizado, do frigorífico, e UHT, que dura meses fechado.",
+  "q": "Quem deu nome à pasteurização?",
+  "a": "Louis Pasteur.",
+  "x": null,
+  "d": [
+   "Pasteur desenvolveu o método primeiro para o vinho e a cerveja.",
+   "O leite UHT é aquecido a temperatura mais alta durante segundos e embalado sem contacto com o ar.",
+   "O leite cru pode transmitir doenças, por isso a pasteurização foi um grande avanço de saúde pública."
+  ],
+  "r": [
+   "Tema: Louis Pasteur",
+   "Tema: segurança alimentar"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b15-cs3",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · conservação",
+  "t": "Comida morna é a preferida das bactérias",
+  "b": "Entre cerca de 5 °C e 60 °C, as bactérias multiplicam-se depressa. Por isso as sobras devem ir para o frigorífico em poucas horas e reaquecer bem.",
+  "p": "Divide os restos em recipientes pequenos para arrefecerem mais depressa.",
+  "q": "Em que intervalo de temperatura se multiplicam mais depressa as bactérias nos alimentos?",
+  "a": "Entre cerca de 5 °C e 60 °C.",
+  "x": null,
+  "d": [
+   "Os técnicos chamam a este intervalo zona de perigo.",
+   "As recomendações sugerem refrigerar as sobras até duas horas depois de cozinhar.",
+   "O frigorífico deve estar a 4 °C ou menos."
+  ],
+  "r": [
+   "Tema: segurança alimentar",
+   "Tema: frigoríficos"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b15-cs4",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · conservação",
+  "t": "O arroz cozido deixado de fora pode intoxicar",
+  "b": "O arroz pode ter esporos de uma bactéria, a Bacillus cereus, que sobrevivem à cozedura. Se o arroz ficar horas à temperatura ambiente, produz toxinas que o reaquecimento não destrói.",
+  "p": "Arrefece o arroz depressa e guarda-o no frigorífico; consome-o em poucos dias.",
+  "q": "Porque pode o arroz cozido deixado de fora causar intoxicação?",
+  "a": "Porque esporos de Bacillus cereus sobrevivem e produzem toxinas à temperatura ambiente.",
+  "x": null,
+  "d": [
+   "A intoxicação costuma causar vómitos poucas horas depois.",
+   "Reaquecer não resolve, porque algumas toxinas resistem ao calor.",
+   "O mesmo cuidado vale para massas e outros amidos cozinhados."
+  ],
+  "r": [
+   "Tema: Bacillus cereus",
+   "Tema: segurança alimentar"
+  ],
+  "m": "bug",
+  "ver": true
+ },
+ {
+  "id": "b15-qc1",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · química curiosa",
+  "t": "A cebola faz chorar por defesa",
+  "b": "Quando cortas uma cebola, partes células e libertas uma enzima que produz um gás irritante. É uma defesa da planta contra animais que a comem.",
+  "p": "Usa uma faca bem afiada e refrigera a cebola antes de cortar para chorar menos.",
+  "q": "Porque nos faz chorar a cebola?",
+  "a": "Porque, ao cortar, liberta um gás irritante que é uma defesa da planta.",
+  "x": null,
+  "d": [
+   "O gás reage com a humidade dos olhos e irrita-os, e as lágrimas tentam lavá-lo.",
+   "Uma faca afiada parte menos células do que uma romba.",
+   "Investigadores japoneses ganharam um Prémio Ig Nobel em 2013 por estudar a enzima responsável."
+  ],
+  "r": [
+   "Livro: On Food and Cooking · Harold McGee",
+   "Tema: defesas das plantas"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b15-qc2",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · química curiosa",
+  "t": "O abacate escurece por causa do oxigénio",
+  "b": "A maçã e o abacate cortados escurecem porque uma enzima reage com o oxigénio. O limão abranda a reação, porque o ácido trava a enzima.",
+  "p": "Rega o abacate cortado com limão e tapa-o bem com película.",
+  "q": "Porque escurecem a maçã e o abacate depois de cortados?",
+  "a": "Porque uma enzima reage com o oxigénio do ar.",
+  "x": null,
+  "d": [
+   "A enzima chama-se polifenol oxidase.",
+   "O escurecimento não torna o alimento perigoso, só menos apetitoso.",
+   "Cozinhar destrói a enzima, por isso a maçã assada não escurece da mesma forma."
+  ],
+  "r": [
+   "Tema: enzimas",
+   "Tema: oxidação"
+  ],
+  "m": "banana",
+  "ver": true
+ },
+ {
+  "id": "b15-qc3",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · química curiosa",
+  "t": "Para o picante, leite é melhor do que água",
+  "b": "A capsaicina, que dá o picante, dissolve-se mal em água e bem em gordura. O leite tem gordura e uma proteína, a caseína, que ajudam a tirá-la da boca.",
+  "p": "Tem um copo de leite ou iogurte por perto quando comeres algo muito picante.",
+  "q": "Porque ajuda o leite a aliviar o picante?",
+  "a": "Porque a gordura e a caseína removem a capsaicina, que se dissolve mal em água.",
+  "x": null,
+  "d": [
+   "A capsaicina não queima de verdade: ativa os recetores que sentem o calor.",
+   "O picante mede-se na escala de Scoville.",
+   "As aves não sentem a capsaicina, o que ajuda os pimentos a espalhar sementes através delas."
+  ],
+  "r": [
+   "Tema: escala de Scoville",
+   "Tema: piri-piri"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b15-qc4",
+  "k": "ciencia-na-cozinha",
+  "s": "Cozinha · química curiosa",
+  "t": "As claras sobem melhor numa taça limpa",
+  "b": "As claras em castelo prendem ar numa rede de proteínas. Uma gota de gema ou de gordura impede a rede de se formar.",
+  "p": "Separa os ovos com cuidado e usa uma taça bem limpa e seca.",
+  "q": "O que impede as claras de subirem em castelo?",
+  "a": "Gordura, por exemplo uma gota de gema.",
+  "x": null,
+  "d": [
+   "Taças de cobre ajudam a estabilizar as claras, por causa de uma reação com o metal.",
+   "Uma pitada de cremor tártaro, que é ácido, tem efeito parecido.",
+   "Bater demais faz as claras ficarem granulosas e soltarem água."
+  ],
+  "r": [
+   "Livro: On Food and Cooking · Harold McGee",
+   "Tema: química dos ovos"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b15-gr1",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · mitologia grega",
+  "t": "A caixa de Pandora era um jarro",
+  "b": "No mito grego, Pandora abre um recipiente que liberta os males do mundo, ficando só a esperança lá dentro. No original grego era um jarro grande; a palavra caixa vem de uma tradução de Erasmo, no século XVI.",
+  "p": "Lembra-te de que muitas expressões vêm de traduções.",
+  "q": "Que recipiente era, no original grego, a caixa de Pandora?",
+  "a": "Um jarro grande.",
+  "x": null,
+  "d": [
+   "O poeta grego Hesíodo conta o mito em Os Trabalhos e os Dias.",
+   "Pandora foi criada pelos deuses como castigo pelo roubo do fogo por Prometeu.",
+   "O sentido da esperança que fica no jarro é discutido: consolo ou mais um mal?"
+  ],
+  "r": [
+   "Livro: Os Trabalhos e os Dias · Hesíodo",
+   "Tema: Prometeu"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b15-gr2",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · mitologia grega",
+  "t": "Diz a lenda que Ulisses fundou Lisboa",
+  "b": "Uma lenda antiga liga o nome Olisipo, nome romano de Lisboa, a Ulisses, o herói da Odisseia. Na realidade, o nome terá origem fenícia ou pré-romana.",
+  "p": "Repara que muitas cidades criaram lendas que as ligam a heróis antigos.",
+  "q": "Que herói grego uma lenda associa à fundação de Lisboa?",
+  "a": "Ulisses.",
+  "x": null,
+  "d": [
+   "A ligação aparece em autores antigos e foi retomada por Camões em Os Lusíadas.",
+   "Fernando Pessoa dedicou-lhe o poema Ulisses, no livro Mensagem.",
+   "Os arqueólogos encontraram vestígios de ocupação fenícia em Lisboa."
+  ],
+  "r": [
+   "Livro: Mensagem · Fernando Pessoa",
+   "Livro: Odisseia · Homero"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b15-gr3",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · mitologia grega",
+  "t": "Ícaro voou perto demais do Sol",
+  "b": "Dédalo fez asas de penas e cera para fugir de Creta com o filho Ícaro. Ícaro voou alto demais, o Sol derreteu a cera e caiu ao mar.",
+  "p": "Usa o mito para lembrar que a ambição precisa de prudência.",
+  "q": "O que aconteceu a Ícaro?",
+  "a": "Voou perto demais do Sol, a cera derreteu e caiu ao mar.",
+  "x": null,
+  "d": [
+   "Dédalo também era o arquiteto do labirinto do Minotauro.",
+   "Dédalo avisou-o de que nem devia voar baixo demais, por causa da humidade do mar.",
+   "O mito é usado como lição sobre excesso de confiança, mas também sobre o perigo de não arriscar."
+  ],
+  "r": [
+   "Livro: Metamorfoses · Ovídio",
+   "Tema: Minotauro"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b15-gr4",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · mitologia grega",
+  "t": "O calcanhar de Aquiles era o único ponto fraco",
+  "b": "Segundo uma versão do mito, a mãe mergulhou Aquiles num rio mágico segurando-o pelo calcanhar, que ficou vulnerável. Na guerra de Troia, uma flecha atingiu-o lá.",
+  "p": "Pergunta-te qual é o ponto fraco num plano ou num projeto.",
+  "q": "Porque era o calcanhar o ponto fraco de Aquiles?",
+  "a": "Porque foi por onde a mãe o segurou quando o mergulhou no rio que o tornava invulnerável.",
+  "x": null,
+  "d": [
+   "O rio era o Estige, que separava o mundo dos vivos do dos mortos.",
+   "Na Ilíada, de Homero, a morte de Aquiles não é contada.",
+   "O tendão de Aquiles, no calcanhar, tem o nome deste mito."
+  ],
+  "r": [
+   "Livro: Ilíada · Homero",
+   "Tema: guerra de Troia"
+  ],
+  "m": "helmet",
+  "ver": true
+ },
+ {
+  "id": "b15-no1",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · mitologia nórdica",
+  "t": "Quinta-feira em inglês é o dia de Thor",
+  "b": "Thursday, quinta-feira em inglês, vem de Thor, o deus do trovão nórdico. Wednesday vem de Odin e Friday de Frigg ou Freya.",
+  "p": "Repara nos deuses escondidos nos nomes dos dias noutras línguas.",
+  "q": "De que deus vem o nome inglês de quinta-feira?",
+  "a": "De Thor.",
+  "x": null,
+  "d": [
+   "Os nomes germânicos foram adaptados dos nomes romanos: o dia de Júpiter passou a ser o dia de Thor.",
+   "Em francês, jeudi vem de Júpiter.",
+   "Em português, os nomes dos deuses foram substituídos por números."
+  ],
+  "r": [
+   "Tema: dias da semana",
+   "Livro: Mitologia Nórdica · Neil Gaiman"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b15-no2",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · mitologia nórdica",
+  "t": "Uma árvore gigante liga os nove mundos",
+  "b": "Na mitologia nórdica, Yggdrasil é um freixo imenso cujos ramos e raízes ligam os nove mundos, incluindo o dos deuses e o dos humanos.",
+  "p": "Procura ilustrações de Yggdrasil e repara nos animais que nela vivem.",
+  "q": "O que é Yggdrasil?",
+  "a": "A árvore gigante que liga os nove mundos na mitologia nórdica.",
+  "x": null,
+  "d": [
+   "Um esquilo, Ratatosk, corre pela árvore levando insultos entre uma águia e um dragão.",
+   "Odin terá ficado pendurado em Yggdrasil para aprender as runas.",
+   "As principais fontes são as Eddas, escritas na Islândia no século XIII."
+  ],
+  "r": [
+   "Livro: Mitologia Nórdica · Neil Gaiman",
+   "Tema: Eddas"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b15-no3",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · mitologia nórdica",
+  "t": "Os deuses nórdicos sabiam que iam morrer",
+  "b": "O Ragnarök é o fim do mundo na mitologia nórdica: uma grande batalha em que morrem muitos deuses. Depois, o mundo renasce.",
+  "p": "Repara como uma mitologia pode imaginar o fim dos próprios deuses.",
+  "q": "O que é o Ragnarök?",
+  "a": "A batalha final na mitologia nórdica, em que morrem muitos deuses e o mundo renasce.",
+  "x": null,
+  "d": [
+   "Thor morre a lutar contra a serpente gigante Jörmungandr.",
+   "O lobo Fenrir engole Odin.",
+   "O tema inspirou muitas obras, de óperas de Wagner a filmes."
+  ],
+  "r": [
+   "Livro: Mitologia Nórdica · Neil Gaiman",
+   "Tema: Wagner"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b15-no4",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · mitologia nórdica",
+  "t": "As valquírias escolhiam os guerreiros mortos",
+  "b": "As valquírias levavam os guerreiros mais valentes mortos em batalha para o Valhala, o salão de Odin, onde se preparavam para o Ragnarök.",
+  "p": "Ouve a Cavalgada das Valquírias, de Wagner.",
+  "q": "Para onde levavam as valquírias os guerreiros mortos?",
+  "a": "Para o Valhala, o salão de Odin.",
+  "x": null,
+  "d": [
+   "O nome significa algo como as que escolhem os mortos.",
+   "Só metade dos guerreiros ia para o Valhala; a outra metade ia para o campo da deusa Freya.",
+   "Wagner tornou as valquírias famosas na ópera A Valquíria."
+  ],
+  "r": [
+   "Tema: Valhala",
+   "Tema: Wagner"
+  ],
+  "m": "helmet",
+  "ver": true
+ },
+ {
+  "id": "b15-lp1",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · lendas portuguesas",
+  "t": "O galo de Barcelos salvou um inocente",
+  "b": "Conta a lenda que um peregrino acusado de roubo em Barcelos disse que o galo assado no prato do juiz cantaria para provar a sua inocência. O galo levantou-se e cantou.",
+  "p": "Repara que o galo de Barcelos se tornou um dos símbolos de Portugal.",
+  "q": "O que fez o galo, segundo a lenda de Barcelos?",
+  "a": "Levantou-se do prato e cantou, provando a inocência do peregrino.",
+  "x": null,
+  "d": [
+   "O peregrino ia a caminho de Santiago de Compostela.",
+   "Uma lenda parecida existe em Espanha, em Santo Domingo de la Calzada.",
+   "O galo colorido de cerâmica popularizou-se no século XX."
+  ],
+  "r": [
+   "Tema: caminhos de Santiago",
+   "Tema: artesanato português"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b15-lp2",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · lendas portuguesas",
+  "t": "As mouras encantadas guardam tesouros",
+  "b": "Em todo o país há lendas de mouras encantadas, mulheres de beleza rara presas por um feitiço em fontes, grutas ou castelos, à espera de quem as liberte.",
+  "p": "Procura a lenda da moura encantada mais próxima da tua terra.",
+  "q": "O que guardam muitas mouras encantadas nas lendas?",
+  "a": "Tesouros, em fontes, grutas ou castelos.",
+  "x": null,
+  "d": [
+   "O antropólogo Leite de Vasconcelos recolheu muitas destas lendas.",
+   "As lendas ligam-se muitas vezes a monumentos antigos, como antas e castros, mais antigos do que os mouros.",
+   "Têm paralelo noutras regiões, como a Galiza."
+  ],
+  "r": [
+   "Tema: Leite de Vasconcelos",
+   "Tema: património imaterial"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b15-lp3",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · lendas portuguesas",
+  "t": "As amendoeiras do Algarve nasceram por amor",
+  "b": "Diz a lenda que um rei mouro do Algarve casou com uma princesa nórdica que tinha saudades da neve. Mandou plantar amendoeiras, e em fevereiro as flores brancas cobriam a paisagem como neve.",
+  "p": "Visita o Algarve em fevereiro para ver as amendoeiras em flor.",
+  "q": "Porque mandou o rei plantar amendoeiras, segundo a lenda?",
+  "a": "Para que as flores brancas parecessem neve à princesa nórdica.",
+  "x": null,
+  "d": [
+   "A princesa é muitas vezes chamada Gilda nas versões da lenda.",
+   "As amendoeiras florescem no fim do inverno, antes de quase todas as outras árvores.",
+   "A amêndoa é a base de muitos doces algarvios."
+  ],
+  "r": [
+   "Tema: doçaria algarvia",
+   "Tema: Algarve"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b15-lp4",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · lendas portuguesas",
+  "t": "O milagre das rosas da Rainha Santa Isabel",
+  "b": "Conta a lenda que a rainha D. Isabel levava pão escondido no regaço para os pobres. Quando o rei lhe perguntou o que levava, respondeu «São rosas, senhor», e o pão transformou-se em rosas.",
+  "p": "Visita o Mosteiro de Santa Clara-a-Nova, em Coimbra, onde está o túmulo da rainha.",
+  "q": "O que aconteceu ao pão no milagre das rosas?",
+  "a": "Transformou-se em rosas.",
+  "x": null,
+  "d": [
+   "D. Isabel de Aragão era mulher do rei D. Dinis.",
+   "Uma lenda parecida é contada sobre Santa Isabel da Hungria, sua tia-avó.",
+   "É padroeira de Coimbra, onde a festa da Rainha Santa se celebra de dois em dois anos."
+  ],
+  "r": [
+   "Tema: D. Dinis",
+   "Tema: Coimbra"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b15-lq1",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · lendas portuguesas",
+  "t": "Afonso Henriques terá visto Cristo antes de Ourique",
+  "b": "Segundo a lenda, antes da batalha de Ourique, em 1139, D. Afonso Henriques viu Cristo no céu, que lhe prometeu a vitória. A lenda ligava a fundação do reino à vontade divina.",
+  "p": "Repara nas cinco quinas da bandeira, que a tradição liga a esta lenda.",
+  "q": "Que visão terá tido D. Afonso Henriques antes da batalha de Ourique?",
+  "a": "Uma aparição de Cristo que lhe prometia a vitória.",
+  "x": null,
+  "d": [
+   "A lenda surgiu mais de dois séculos depois da batalha.",
+   "Alexandre Herculano contestou a sua veracidade no século XIX, o que gerou grande polémica.",
+   "O local exato da batalha continua discutido pelos historiadores."
+  ],
+  "r": [
+   "Tema: Alexandre Herculano",
+   "Tema: fundação de Portugal"
+  ],
+  "m": "hat",
+  "ver": true
+ },
+ {
+  "id": "b15-lq2",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · lendas portuguesas",
+  "t": "Na Nazaré, um cavaleiro parou à beira do abismo",
+  "b": "Conta a lenda que D. Fuas Roupinho perseguia um veado no nevoeiro quando o animal se lançou de um penhasco. Fuas pediu ajuda a Nossa Senhora e o cavalo parou à beira da falésia.",
+  "p": "No Sítio da Nazaré, procura a marca da ferradura que a tradição mostra na rocha.",
+  "q": "O que aconteceu a D. Fuas Roupinho, segundo a lenda da Nazaré?",
+  "a": "O cavalo parou à beira da falésia depois de ele pedir ajuda a Nossa Senhora.",
+  "x": null,
+  "d": [
+   "A tradição situa o milagre em 1182.",
+   "Fuas mandou construir a Ermida da Memória, que ainda existe no Sítio.",
+   "A Nazaré é hoje famosa também pelas ondas gigantes da Praia do Norte."
+  ],
+  "r": [
+   "Tema: Nazaré",
+   "Tema: lendas marianas"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b15-lq3",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · lendas portuguesas",
+  "t": "O Adamastor era o Cabo das Tormentas",
+  "b": "Em Os Lusíadas, Camões transforma o Cabo da Boa Esperança num gigante, o Adamastor, que ameaça os navegadores portugueses. Representa os perigos do mar desconhecido.",
+  "p": "Lê o episódio do Adamastor no Canto V de Os Lusíadas.",
+  "q": "O que representa o Adamastor em Os Lusíadas?",
+  "a": "O Cabo das Tormentas, ou da Boa Esperança, e os perigos do mar.",
+  "x": null,
+  "d": [
+   "Bartolomeu Dias chamou-lhe primeiro Cabo das Tormentas.",
+   "O Adamastor era, na história de Camões, um titã que se apaixonou por uma ninfa e foi castigado.",
+   "Fernando Pessoa retomou o tema no poema O Mostrengo."
+  ],
+  "r": [
+   "Livro: Os Lusíadas · Luís de Camões",
+   "Livro: Mensagem · Fernando Pessoa"
+  ],
+  "m": "helmet",
+  "ver": true
+ },
+ {
+  "id": "b15-lq4",
+  "k": "mitos-e-lendas",
+  "s": "Lendas · lendas portuguesas",
+  "t": "Santarém tem nome de santa",
+  "b": "Conta a lenda que Santa Iria, morta em Tomar no século VII, foi lançada ao rio e o corpo chegou a Scallabis. A cidade passou a chamar-se Santa Iria, que deu Santarém.",
+  "p": "Em Santarém, procura o padrão de Santa Iria junto ao Tejo.",
+  "q": "Que santa terá dado o nome a Santarém, segundo a tradição?",
+  "a": "Santa Iria.",
+  "x": null,
+  "d": [
+   "Scallabis era o nome romano da cidade.",
+   "Segundo a lenda, o rio afastou-se para revelar um túmulo junto ao corpo da santa.",
+   "Há outras localidades com o nome de Santa Iria, como Santa Iria de Azóia."
+  ],
+  "r": [
+   "Tema: Santarém",
+   "Tema: toponímia"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b16-ap1",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · Portugal",
+  "t": "O manuelino pôs o mar nas pedras",
+  "b": "O estilo manuelino, do reinado de D. Manuel I, enche os edifícios de cordas, nós, esferas armilares e elementos marinhos. O Mosteiro dos Jerónimos e a Torre de Belém são os exemplos mais famosos.",
+  "p": "Em Belém, procura cordas e conchas esculpidas nas portas e janelas.",
+  "q": "Que temas decorativos marcam o estilo manuelino?",
+  "a": "Motivos marítimos, cordas, nós e esferas armilares.",
+  "x": null,
+  "d": [
+   "O estilo floresceu no início do século XVI, com a riqueza dos Descobrimentos.",
+   "A janela do Capítulo do Convento de Cristo, em Tomar, é um dos exemplos mais exuberantes.",
+   "O nome manuelino só foi criado no século XIX."
+  ],
+  "r": [
+   "Tema: Mosteiro dos Jerónimos",
+   "Tema: Convento de Cristo"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b16-ap2",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · Portugal",
+  "t": "O azulejo chegou do mundo árabe e tornou-se português",
+  "b": "A palavra azulejo vem do árabe. Portugal adotou os azulejos no século XV e transformou-os numa arte própria, que cobre igrejas, estações e fachadas.",
+  "p": "Visita o Museu Nacional do Azulejo, em Lisboa, no antigo Convento da Madre de Deus.",
+  "q": "De onde vem a palavra «azulejo»?",
+  "a": "Do árabe.",
+  "x": null,
+  "d": [
+   "Os primeiros azulejos usados em Portugal vinham de Sevilha.",
+   "O azul e branco popularizou-se no século XVII, com influência da porcelana chinesa.",
+   "A estação de São Bento, no Porto, tem painéis de azulejo com cenas da história de Portugal."
+  ],
+  "r": [
+   "Tema: Museu Nacional do Azulejo",
+   "Tema: estação de São Bento"
+  ],
+  "m": "quad",
+  "ver": true
+ },
+ {
+  "id": "b16-ap3",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · Portugal",
+  "t": "A calçada portuguesa começou com presos no castelo",
+  "b": "Em 1842, o engenheiro Eusébio Furtado pôs presos a calcetar um caminho no Castelo de São Jorge com pedras brancas e pretas. O resultado agradou e a calçada espalhou-se por Lisboa e pelo mundo lusófono.",
+  "p": "Repara nos desenhos da calçada do Rossio, com ondas que lembram o mar.",
+  "q": "Quando começou a calçada portuguesa decorativa?",
+  "a": "Em 1842, no Castelo de São Jorge.",
+  "x": null,
+  "d": [
+   "As pedras são calcário branco e basalto ou calcário escuro.",
+   "A calçada de ondas do Rossio inspirou a de Copacabana, no Rio de Janeiro.",
+   "É bonita mas escorregadia, e muitas cidades discutem como conciliar património e segurança."
+  ],
+  "r": [
+   "Tema: calceteiros",
+   "Tema: Rossio"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b16-ap4",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · Portugal",
+  "t": "Portugal tem dois prémios Pritzker",
+  "b": "Álvaro Siza Vieira, em 1992, e Eduardo Souto de Moura, em 2011, receberam o Prémio Pritzker, o mais prestigiado da arquitetura. Ambos são da chamada escola do Porto.",
+  "p": "Visita a Piscina das Marés, em Leça da Palmeira, uma das obras mais conhecidas de Siza.",
+  "q": "Que arquitetos portugueses receberam o Prémio Pritzker?",
+  "a": "Álvaro Siza Vieira e Eduardo Souto de Moura.",
+  "x": null,
+  "d": [
+   "Siza desenhou também a reconstrução do Chiado depois do incêndio de 1988.",
+   "Souto de Moura projetou o Estádio Municipal de Braga, escavado numa pedreira.",
+   "Souto de Moura trabalhou no ateliê de Siza no início da carreira."
+  ],
+  "r": [
+   "Tema: escola do Porto",
+   "Tema: Piscina das Marés"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b16-ur1",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · urbanismo",
+  "t": "As cidades romanas tinham duas ruas principais",
+  "b": "As cidades romanas planeadas organizavam-se a partir de duas ruas perpendiculares: o cardo, de norte a sul, e o decumano, de leste a oeste. No cruzamento ficava o fórum.",
+  "p": "Num mapa de uma cidade de origem romana, como Braga, procura vestígios desta grelha.",
+  "q": "Como se chamavam as duas ruas principais das cidades romanas?",
+  "a": "Cardo e decumano.",
+  "x": null,
+  "d": [
+   "O modelo vinha também dos acampamentos militares romanos.",
+   "Braga, a antiga Bracara Augusta, foi fundada pelos romanos.",
+   "Muitas cidades europeias ainda mostram o traçado romano no centro."
+  ],
+  "r": [
+   "Tema: Bracara Augusta",
+   "Tema: urbanismo romano"
+  ],
+  "m": "quad",
+  "ver": true
+ },
+ {
+  "id": "b16-ur2",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · urbanismo",
+  "t": "Paris foi rasgada por avenidas no século XIX",
+  "b": "Entre as décadas de 1850 e 1870, o barão Haussmann demoliu bairros medievais de Paris e abriu grandes avenidas, com prédios de fachadas uniformes, esgotos e parques.",
+  "p": "Repara nas avenidas largas de Lisboa, como a da Liberdade, inspiradas neste modelo.",
+  "q": "Quem dirigiu a grande remodelação de Paris no século XIX?",
+  "a": "O barão Haussmann.",
+  "x": null,
+  "d": [
+   "A obra foi encomendada por Napoleão III.",
+   "Melhorou a saúde pública, mas expulsou muitas famílias pobres do centro.",
+   "Críticos diziam que as avenidas largas também serviam para controlar revoltas."
+  ],
+  "r": [
+   "Tema: Napoleão III",
+   "Tema: Avenida da Liberdade"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b16-ur3",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · urbanismo",
+  "t": "Os quarteirões de Barcelona têm esquinas cortadas",
+  "b": "No bairro do Eixample, em Barcelona, Ildefons Cerdà desenhou quarteirões com as esquinas cortadas em diagonal, para dar mais luz, espaço e visibilidade nos cruzamentos.",
+  "p": "Procura uma vista aérea do Eixample e repara nos quarteirões octogonais.",
+  "q": "Porque têm os quarteirões do Eixample esquinas cortadas?",
+  "a": "Para dar mais luz, espaço e visibilidade nos cruzamentos.",
+  "x": null,
+  "d": [
+   "Cerdà apresentou o plano em 1859, pensando em higiene e circulação.",
+   "Os interiores dos quarteirões deviam ser jardins, mas muitos foram construídos.",
+   "Hoje, Barcelona cria superquarteirões, fechando ruas ao trânsito para ganhar espaço público."
+  ],
+  "r": [
+   "Tema: superquarteirões",
+   "Tema: Ildefons Cerdà"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b16-ur4",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · urbanismo",
+  "t": "Brasília foi desenhada do zero em poucos anos",
+  "b": "A capital do Brasil foi planeada por Lúcio Costa, com edifícios de Oscar Niemeyer, e inaugurada em 1960. Vista de cima, o plano lembra um avião ou uma ave.",
+  "p": "Procura uma imagem aérea de Brasília e o Plano Piloto.",
+  "q": "Quem planeou Brasília e quem desenhou os seus edifícios principais?",
+  "a": "Lúcio Costa planeou-a e Oscar Niemeyer desenhou os edifícios.",
+  "x": null,
+  "d": [
+   "A cidade foi construída em cerca de quatro anos, no interior do país.",
+   "É Património Mundial da UNESCO desde 1987.",
+   "Os críticos apontam que foi pensada para o automóvel e é difícil de percorrer a pé."
+  ],
+  "r": [
+   "Tema: Oscar Niemeyer",
+   "Tema: modernismo"
+  ],
+  "m": "range",
+  "ver": true
+ },
+ {
+  "id": "b16-cm1",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · cidades modernas",
+  "t": "O elevador tornou possíveis os arranha-céus",
+  "b": "Antes dos elevadores seguros, poucos queriam subir mais do que alguns andares. O elevador e as estruturas de aço permitiram construir em altura no fim do século XIX, em Chicago e Nova Iorque.",
+  "p": "Repara que, nos prédios antigos sem elevador, os andares de cima eram os mais baratos.",
+  "q": "Que duas inovações tornaram possíveis os arranha-céus?",
+  "a": "O elevador seguro e as estruturas de aço.",
+  "x": null,
+  "d": [
+   "O Home Insurance Building, de Chicago, de 1885, é muitas vezes apontado como o primeiro arranha-céu.",
+   "O elevador inverteu a lógica: os andares altos passaram a ser os mais caros.",
+   "Hoje há edifícios tão altos que precisam de elevadores em vários troços."
+  ],
+  "r": [
+   "Tema: escola de Chicago",
+   "Tema: Elisha Otis"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b16-cm2",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · cidades modernas",
+  "t": "O edifício mais alto do mundo tem mais de 800 metros",
+  "b": "O Burj Khalifa, no Dubai, inaugurado em 2010, tem 828 metros. Mantém-se como o edifício mais alto do mundo.",
+  "p": "Pensa que é quase três vezes a altura da Torre Eiffel.",
+  "q": "Qual é a altura do Burj Khalifa?",
+  "a": "828 metros.",
+  "x": null,
+  "d": [
+   "A forma em degraus ajuda a reduzir o efeito do vento.",
+   "No topo, a temperatura pode ser vários graus mais baixa do que na base.",
+   "A Arábia Saudita constrói uma torre que pretende ultrapassar o Burj Khalifa."
+  ],
+  "r": [
+   "Tema: arranha-céus",
+   "Tema: engenharia do vento"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b16-cm3",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · cidades modernas",
+  "t": "Na cidade de 15 minutos, tudo fica perto",
+  "b": "O urbanista Carlos Moreno propôs a cidade de 15 minutos: trabalho, escola, compras e lazer a um quarto de hora a pé ou de bicicleta de casa. Paris adotou a ideia.",
+  "p": "Faz o teste: o que tens a 15 minutos a pé de casa?",
+  "q": "O que propõe a cidade de 15 minutos?",
+  "a": "Ter os serviços do dia a dia a 15 minutos a pé ou de bicicleta.",
+  "x": null,
+  "d": [
+   "A ideia retoma o modelo dos bairros tradicionais, com comércio de proximidade.",
+   "Reduz a dependência do carro e o tempo perdido em deslocações.",
+   "Também gerou teorias da conspiração, que a apresentavam falsamente como forma de confinar as pessoas."
+  ],
+  "r": [
+   "Tema: urbanismo de proximidade",
+   "Tema: mobilidade suave"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b16-cm4",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · cidades modernas",
+  "t": "As árvores arrefecem as cidades",
+  "b": "As cidades aquecem mais do que o campo, por causa do asfalto, do betão e da falta de vegetação. As árvores dão sombra e libertam vapor de água, baixando a temperatura das ruas.",
+  "p": "Num dia quente, compara a temperatura numa rua com árvores e numa sem sombra.",
+  "q": "Porque são as cidades mais quentes do que o campo?",
+  "a": "Pelo asfalto, betão e falta de vegetação, no chamado efeito de ilha de calor.",
+  "x": null,
+  "d": [
+   "Ao fenómeno chama-se ilha de calor urbana.",
+   "Telhados claros e verdes também ajudam a reduzir o calor.",
+   "Com ondas de calor mais frequentes, a sombra nas cidades tornou-se uma questão de saúde pública."
+  ],
+  "r": [
+   "Tema: ilha de calor urbana",
+   "Tema: espaços verdes"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b16-am1",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · arquitetos e movimentos",
+  "t": "A Sagrada Família está em obras desde 1882",
+  "b": "A basílica da Sagrada Família, em Barcelona, começou a ser construída em 1882. Antoni Gaudí dedicou-lhe décadas e morreu em 1926, com a obra muito longe de acabar.",
+  "p": "Se fores a Barcelona, repara nas colunas que imitam árvores no interior.",
+  "q": "Desde quando está em construção a Sagrada Família?",
+  "a": "Desde 1882.",
+  "x": null,
+  "d": [
+   "Gaudí inspirava-se muito na natureza e usava modelos com fios e pesos para calcular os arcos.",
+   "A obra é financiada sobretudo por donativos e bilhetes de visitantes.",
+   "Parte dos desenhos originais perdeu-se num incêndio em 1936, durante a Guerra Civil."
+  ],
+  "r": [
+   "Tema: Antoni Gaudí",
+   "Tema: modernismo catalão"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b16-am2",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · arquitetos e movimentos",
+  "t": "A Bauhaus juntou arte, design e indústria",
+  "b": "A escola Bauhaus, fundada por Walter Gropius em 1919, na Alemanha, defendia formas simples e funcionais e a ligação entre arte e produção industrial. Influenciou o design de móveis, objetos e edifícios.",
+  "p": "Repara em cadeiras de tubo de aço: muitas descendem de desenhos da Bauhaus.",
+  "q": "Quem fundou a Bauhaus e quando?",
+  "a": "Walter Gropius, em 1919.",
+  "x": null,
+  "d": [
+   "A escola foi fechada em 1933, sob pressão do regime nazi.",
+   "Muitos professores emigraram para os EUA, espalhando as ideias.",
+   "A cidade de Telavive tem milhares de edifícios ao estilo Bauhaus, a chamada Cidade Branca."
+  ],
+  "r": [
+   "Tema: design moderno",
+   "Tema: Cidade Branca de Telavive"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b16-am3",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · arquitetos e movimentos",
+  "t": "Uma casa sobre uma cascata",
+  "b": "A Casa da Cascata, desenhada por Frank Lloyd Wright nos anos 1930, nos EUA, está construída por cima de uma queda de água. É um exemplo de arquitetura que procura integrar-se na natureza.",
+  "p": "Procura fotografias da Casa da Cascata e repara nas varandas sobre a água.",
+  "q": "Que arquiteto desenhou a Casa da Cascata?",
+  "a": "Frank Lloyd Wright.",
+  "x": null,
+  "d": [
+   "Wright chamava arquitetura orgânica à sua procura de harmonia com o lugar.",
+   "As varandas em consola deram problemas estruturais e foram reforçadas décadas depois.",
+   "A casa é hoje um museu e Património Mundial da UNESCO, com outras obras de Wright."
+  ],
+  "r": [
+   "Tema: arquitetura orgânica",
+   "Tema: Frank Lloyd Wright"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b16-am4",
+  "k": "arquitetura-e-cidades",
+  "s": "Arquitetura · arquitetos e movimentos",
+  "t": "Para Le Corbusier, a casa era uma máquina de habitar",
+  "b": "O arquiteto Le Corbusier defendia casas funcionais e definiu cinco pontos para a arquitetura moderna, como pilares que elevam o edifício, janelas em faixa e terraços-jardim.",
+  "p": "Repara nos prédios modernistas assentes em pilares, com o rés-do-chão aberto.",
+  "q": "Como descreveu Le Corbusier a casa?",
+  "a": "Como uma máquina de habitar.",
+  "x": null,
+  "d": [
+   "A Villa Savoye, perto de Paris, é o exemplo mais conhecido dos cinco pontos.",
+   "As suas ideias sobre cidades de torres e autoestradas foram muito criticadas.",
+   "Várias das suas obras são Património Mundial da UNESCO."
+  ],
+  "r": [
+   "Tema: Villa Savoye",
+   "Tema: modernismo"
+  ],
+  "m": "cubes",
+  "ver": true
  }
 ]

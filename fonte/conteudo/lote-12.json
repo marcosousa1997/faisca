@@ -1,0 +1,706 @@
+[
+ {
+  "id": "b12-fr1",
+  "k": "xmx685sor1",
+  "s": "Vieses · enquadramento",
+  "t": "A mesma escolha muda conforme é apresentada",
+  "b": "Num estudo de 1981, Tversky e Kahneman descreveram um plano para uma doença de duas formas: em vidas salvas ou em mortes. As pessoas preferiam opções diferentes, embora os números fossem iguais.",
+  "p": "Antes de decidir, reformula a escolha ao contrário e vê se a tua preferência muda.",
+  "q": "O que é o efeito de enquadramento?",
+  "a": "A tendência para decidir de forma diferente conforme a mesma informação é apresentada.",
+  "x": null,
+  "d": [
+   "Quando falavam de vidas salvas, as pessoas preferiam a opção segura; quando falavam de mortes, preferiam arriscar.",
+   "O problema ficou conhecido como problema da doença asiática.",
+   "O efeito liga-se à aversão à perda: as perdas pesam mais do que os ganhos."
+  ],
+  "r": [
+   "Livro: Pensar, Depressa e Devagar · Daniel Kahneman",
+   "Tema: aversão à perda"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b12-fr2",
+  "k": "xmx685sor1",
+  "s": "Vieses · enquadramento",
+  "t": "Carne 75% magra parece melhor do que 25% gorda",
+  "b": "Num estudo de 1988, as pessoas avaliaram melhor carne picada descrita como 75% magra do que como 25% gorda, e até a acharam mais saborosa depois de provar.",
+  "p": "Num rótulo, converte a percentagem para o lado contrário e vê se a opinião muda.",
+  "q": "Que mostrou o estudo da carne «75% magra»?",
+  "a": "Que a forma positiva levou a avaliações melhores, mesmo sendo a mesma carne.",
+  "x": null,
+  "d": [
+   "O estudo foi feito por Irwin Levin e Gary Gaeth.",
+   "O efeito diminuía, mas não desaparecia, depois de as pessoas provarem a carne.",
+   "A publicidade escolhe sempre o enquadramento mais favorável."
+  ],
+  "r": [
+   "Tema: rotulagem alimentar",
+   "Tema: marketing"
+  ],
+  "m": "banana",
+  "ver": true
+ },
+ {
+  "id": "b12-fr3",
+  "k": "xmx685sor1",
+  "s": "Vieses · enquadramento",
+  "t": "Sobrevivência ou mortalidade: até os médicos se deixam influenciar",
+  "b": "Num estudo de 1982, médicos e doentes preferiram mais uma cirurgia quando lhes diziam que 90% sobreviviam do que quando diziam que 10% morriam.",
+  "p": "Numa decisão de saúde, pede os números das duas formas.",
+  "q": "Que efeito teve dizer «90% sobrevivem» em vez de «10% morrem»?",
+  "a": "Mais pessoas escolheram a cirurgia, incluindo médicos.",
+  "x": null,
+  "d": [
+   "O estudo foi publicado na revista New England Journal of Medicine.",
+   "Os especialistas não estavam imunes ao efeito.",
+   "Por isso as recomendações de comunicação em saúde sugerem apresentar ambos os lados."
+  ],
+  "r": [
+   "Tema: decisões partilhadas em saúde",
+   "Livro: Risk Savvy · Gerd Gigerenzer"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b12-fr4",
+  "k": "xmx685sor1",
+  "s": "Vieses · enquadramento",
+  "t": "Pagar com desconto ou sem sobretaxa parece diferente",
+  "b": "Um preço pode ser apresentado como desconto por pagar em dinheiro ou como sobretaxa por pagar com cartão. Aceitamos melhor o desconto, embora a diferença seja a mesma.",
+  "p": "Quando vires um preço com condições, calcula o valor final de cada opção.",
+  "q": "Porque preferimos «desconto» a «sobretaxa», se a diferença for igual?",
+  "a": "Porque o desconto é sentido como ganho e a sobretaxa como perda.",
+  "x": null,
+  "d": [
+   "Richard Thaler usou este exemplo para explicar a contabilidade mental.",
+   "As empresas de cartões preferiam que a diferença fosse chamada desconto.",
+   "O mesmo efeito explica porque «poupas 10 euros» convence mais do que «gastas menos 10 euros»."
+  ],
+  "r": [
+   "Livro: Misbehaving · Richard Thaler",
+   "Tema: contabilidade mental"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b12-sq1",
+  "k": "xmx685sor1",
+  "s": "Vieses · status quo",
+  "t": "Tendemos a manter as coisas como estão",
+  "b": "O viés do status quo leva-nos a preferir a opção atual, mesmo quando há alternativas melhores. Mudar exige esforço e expõe-nos ao arrependimento.",
+  "p": "Revê uma vez por ano os teus contratos de luz, telecomunicações e seguros.",
+  "q": "O que é o viés do status quo?",
+  "a": "A preferência por manter a situação atual, mesmo havendo opções melhores.",
+  "x": null,
+  "d": [
+   "William Samuelson e Richard Zeckhauser descreveram o viés em 1988.",
+   "Muitas pessoas mantêm os mesmos planos de reforma ou fundos durante anos sem os rever.",
+   "Arrependermo-nos de uma mudança dói mais do que de uma inação, o que reforça o efeito."
+  ],
+  "r": [
+   "Livro: Nudge · Thaler e Sunstein",
+   "Tema: aversão ao arrependimento"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b12-sq2",
+  "k": "xmx685sor1",
+  "s": "Vieses · status quo",
+  "t": "A opção por defeito decide muito",
+  "b": "Em países onde todos são dadores de órgãos a não ser que recusem, as taxas de dadores são muito mais altas do que onde é preciso inscrever-se. Portugal segue o primeiro modelo.",
+  "p": "Repara nas opções que vêm já selecionadas quando te inscreves em algo.",
+  "q": "Que modelo de doação de órgãos segue Portugal?",
+  "a": "O consentimento presumido: todos são dadores, salvo quem se inscreve como não dador.",
+  "x": null,
+  "d": [
+   "Um estudo de 2003, de Eric Johnson e Daniel Goldstein, comparou vários países europeus.",
+   "Em Portugal, quem não quer ser dador inscreve-se no Registo Nacional de Não Dadores.",
+   "As famílias continuam muitas vezes a ser consultadas na prática."
+  ],
+  "r": [
+   "Livro: Nudge · Thaler e Sunstein",
+   "Tema: transplantes"
+  ],
+  "m": "tray",
+  "ver": true
+ },
+ {
+  "id": "b12-sq3",
+  "k": "xmx685sor1",
+  "s": "Vieses · status quo",
+  "t": "Valorizamos mais o que já é nosso",
+  "b": "Numa experiência clássica, estudantes que receberam uma caneca pediam cerca do dobro para a vender do que os outros estavam dispostos a pagar. É o efeito de dotação.",
+  "p": "Antes de recusar vender algo, pergunta quanto pagarias para o comprar hoje.",
+  "q": "O que é o efeito de dotação?",
+  "a": "A tendência para valorizar mais algo só porque nos pertence.",
+  "x": null,
+  "d": [
+   "A experiência foi feita por Kahneman, Knetsch e Thaler, em 1990.",
+   "O efeito liga-se à aversão à perda: abdicar de algo é sentido como perda.",
+   "Explica porque é difícil destralhar a casa ou vender ações em perda."
+  ],
+  "r": [
+   "Livro: Misbehaving · Richard Thaler",
+   "Tema: aversão à perda"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b12-sq4",
+  "k": "xmx685sor1",
+  "s": "Vieses · status quo",
+  "t": "As subscrições esquecidas vivem do status quo",
+  "b": "Muitos serviços contam com a inércia: uma vez subscritos, poucos cancelam, mesmo sem uso. Os períodos gratuitos que passam a pagos aproveitam isso.",
+  "p": "Revê hoje as subscrições no teu extrato e cancela as que não usas.",
+  "q": "Porque mantemos subscrições que não usamos?",
+  "a": "Por inércia e pelo esforço de cancelar.",
+  "x": null,
+  "d": [
+   "A União Europeia e outros países têm regras para facilitar o cancelamento online.",
+   "Pôr um lembrete antes do fim do período gratuito ajuda.",
+   "Desenhos de sites que dificultam o cancelamento chamam-se padrões obscuros."
+  ],
+  "r": [
+   "Tema: padrões obscuros",
+   "Tema: direitos do consumidor"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b12-ot1",
+  "k": "xmx685sor1",
+  "s": "Vieses · otimismo",
+  "t": "A maioria acha que o futuro lhe vai correr melhor do que aos outros",
+  "b": "O viés do otimismo leva a sobrestimar as boas coisas que nos vão acontecer e a subestimar as más. A neurocientista Tali Sharot estima que afeta a maioria das pessoas.",
+  "p": "Ao planear, pergunta o que aconteceria a uma pessoa média na tua situação.",
+  "q": "O que é o viés do otimismo?",
+  "a": "A tendência para esperar mais coisas boas e menos más do que é provável.",
+  "x": null,
+  "d": [
+   "Sharot mostrou que atualizamos mais as crenças com boas notícias do que com más.",
+   "O viés aparece em várias culturas e idades.",
+   "Pessoas com depressão tendem a mostrar menos este viés."
+  ],
+  "r": [
+   "Livro: The Optimism Bias · Tali Sharot",
+   "Tema: crenças e evidência"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b12-ot2",
+  "k": "xmx685sor1",
+  "s": "Vieses · otimismo",
+  "t": "Quase ninguém espera divorciar-se",
+  "b": "Num estudo de 1993, recém-casados sabiam que muitos casamentos acabavam em divórcio, mas estimavam que o seu tinha quase nenhuma probabilidade de acabar.",
+  "p": "Usa as estatísticas gerais como ponto de partida para planos pessoais, sem dramatismo.",
+  "q": "O que mostrou o estudo com recém-casados sobre o divórcio?",
+  "a": "Que sabiam as taxas gerais, mas achavam que o seu risco era quase nulo.",
+  "x": null,
+  "d": [
+   "O estudo foi feito por Lynn Baker e Robert Emery.",
+   "O mesmo padrão aparece em saúde, acidentes e negócios.",
+   "Este otimismo pode levar a não fazer planos de proteção, como seguros ou acordos."
+  ],
+  "r": [
+   "Tema: visão de fora",
+   "Tema: planeamento financeiro"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b12-ot3",
+  "k": "xmx685sor1",
+  "s": "Vieses · otimismo",
+  "t": "Algum otimismo faz bem",
+  "b": "O otimismo está associado a mais persistência, melhor humor e, em alguns estudos, melhor saúde. O problema é quando leva a ignorar riscos reais.",
+  "p": "Mantém o otimismo nos objetivos e o realismo nos planos.",
+  "q": "Que vantagens se associam ao otimismo?",
+  "a": "Mais persistência, melhor humor e, em alguns estudos, melhor saúde.",
+  "x": null,
+  "d": [
+   "A psicóloga Gabriele Oettingen mostrou que só fantasiar com o sucesso pode reduzir o esforço.",
+   "Propõe juntar o desejo à análise dos obstáculos, num método chamado WOOP.",
+   "O otimismo realista, ou esperança com plano, parece a combinação mais útil."
+  ],
+  "r": [
+   "Livro: Rethinking Positive Thinking · Gabriele Oettingen",
+   "Tema: método WOOP"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b12-ot4",
+  "k": "xmx685sor1",
+  "s": "Vieses · otimismo",
+  "t": "Os empreendedores sobrestimam as hipóteses de sucesso",
+  "b": "Muitos empreendedores acham que as suas hipóteses de sucesso são muito superiores à média do setor. Sem este otimismo, poucos arriscariam.",
+  "p": "Antes de lançar um projeto, procura a taxa de sucesso de projetos semelhantes.",
+  "q": "Que viés é comum entre empreendedores?",
+  "a": "Sobrestimar as próprias hipóteses de sucesso.",
+  "x": null,
+  "d": [
+   "Kahneman considerava o otimismo dos empreendedores um motor do capitalismo.",
+   "A maioria das pequenas empresas novas fecha nos primeiros anos.",
+   "Conhecer a taxa de base não impede de arriscar, mas ajuda a preparar a sobrevivência."
+  ],
+  "r": [
+   "Livro: Pensar, Depressa e Devagar · Daniel Kahneman",
+   "Tema: taxa de base"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b12-em1",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · emoções",
+  "t": "Algumas emoções reconhecem-se em quase todas as culturas",
+  "b": "O psicólogo Paul Ekman defendeu que emoções como alegria, tristeza, medo, raiva, nojo e surpresa têm expressões faciais reconhecidas em todo o mundo. A ideia é hoje debatida.",
+  "p": "Repara como interpretas as expressões de pessoas de outras culturas.",
+  "q": "Que ideia defendeu Paul Ekman sobre as emoções?",
+  "a": "Que algumas emoções básicas têm expressões faciais universais.",
+  "x": null,
+  "d": [
+   "Ekman estudou povos da Papua-Nova Guiné com pouco contacto com o Ocidente.",
+   "Investigadores como Lisa Feldman Barrett defendem que as emoções são mais construídas e variáveis.",
+   "O contexto pesa muito: a mesma expressão pode significar coisas diferentes."
+  ],
+  "r": [
+   "Livro: How Emotions Are Made · Lisa Feldman Barrett",
+   "Tema: expressões faciais"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b12-em2",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · emoções",
+  "t": "Reinterpretar funciona melhor do que reprimir",
+  "b": "O psicólogo James Gross mostrou que reavaliar uma situação, vendo-a de outro ângulo, reduz a emoção negativa. Reprimir a expressão não reduz o que se sente e custa mais.",
+  "p": "Numa situação tensa, pergunta como a verias daqui a um ano.",
+  "q": "Que estratégia de regulação emocional tende a funcionar melhor do que a repressão?",
+  "a": "A reavaliação cognitiva.",
+  "x": null,
+  "d": [
+   "Reprimir pode aumentar a ativação fisiológica e prejudicar a memória da conversa.",
+   "A reavaliação não é negar o problema, mas mudar a interpretação.",
+   "Distanciar-se, por exemplo falando de si na terceira pessoa, também ajuda."
+  ],
+  "r": [
+   "Tema: regulação emocional",
+   "Livro: Chatter · Ethan Kross"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b12-em3",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · emoções",
+  "t": "Dar nomes precisos às emoções ajuda a geri-las",
+  "b": "Quem distingue frustração, desilusão e ansiedade, em vez de dizer só «sinto-me mal», tende a gerir melhor as emoções. Chama-se granularidade emocional.",
+  "p": "Em vez de «estou mal», tenta encontrar a palavra mais precisa para o que sentes.",
+  "q": "O que é a granularidade emocional?",
+  "a": "A capacidade de distinguir e nomear as emoções com precisão.",
+  "x": null,
+  "d": [
+   "O conceito foi estudado pela psicóloga Lisa Feldman Barrett.",
+   "Aprender mais palavras para emoções pode ajudar, incluindo de outras línguas.",
+   "Escrever sobre o que se sente ajuda a encontrar as palavras certas."
+  ],
+  "r": [
+   "Livro: How Emotions Are Made · Lisa Feldman Barrett",
+   "Tema: vocabulário emocional"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b12-em4",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · emoções",
+  "t": "Respirar devagar acalma o corpo",
+  "b": "Expirar devagar ativa o sistema nervoso parassimpático, que reduz o ritmo cardíaco. Por isso a respiração lenta ajuda em momentos de ansiedade.",
+  "p": "Experimenta inspirar em quatro tempos e expirar em seis, durante um minuto.",
+  "q": "Porque ajuda a respiração lenta a acalmar?",
+  "a": "Porque a expiração lenta ativa o sistema nervoso parassimpático.",
+  "x": null,
+  "d": [
+   "O nervo vago participa nesta resposta.",
+   "Um estudo de 2023 da Universidade de Stanford comparou técnicas de respiração e encontrou benefícios no humor com expirações longas.",
+   "Não substitui tratamento em casos de ansiedade intensa, mas é uma ferramenta útil."
+  ],
+  "r": [
+   "Livro: Breath · James Nestor",
+   "Tema: nervo vago"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b12-rg1",
+  "k": "liv",
+  "s": "Range · David Epstein",
+  "t": "Tiger Woods especializou-se cedo; Roger Federer não",
+  "b": "Epstein contrapõe Tiger Woods, que treinou golfe desde bebé, a Roger Federer, que experimentou vários desportos antes de se dedicar ao ténis. A especialização precoce não é o único caminho.",
+  "p": "Se tens filhos, deixa-os experimentar várias atividades antes de escolherem uma.",
+  "q": "Que exemplo usa Epstein para mostrar um caminho diferente da especialização precoce?",
+  "a": "Roger Federer, que experimentou vários desportos antes do ténis.",
+  "x": null,
+  "d": [
+   "Federer jogou futebol, badminton, basquetebol e outros desportos em criança.",
+   "Estudos em vários desportos sugerem que muitos atletas de elite começaram por diversificar.",
+   "Epstein não diz que a especialização é sempre má, mas que é sobrevalorizada."
+  ],
+  "r": [
+   "Livro: Range · David Epstein",
+   "Livro: Peak · Anders Ericsson"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b12-rg2",
+  "k": "liv",
+  "s": "Range · David Epstein",
+  "t": "Há mundos que ensinam bem e mundos que enganam",
+  "b": "Epstein usa a distinção entre ambientes gentis, com regras claras e feedback rápido, como o xadrez, e ambientes perversos, com regras pouco claras e feedback tardio. A experiência ensina bem nos primeiros, mal nos segundos.",
+  "p": "Pergunta-te se a tua área dá feedback rápido e claro, ou lento e confuso.",
+  "q": "Que diferença há entre ambientes gentis e perversos?",
+  "a": "Os gentis têm regras claras e feedback rápido; os perversos, regras pouco claras e feedback tardio.",
+  "x": null,
+  "d": [
+   "Os termos vêm do psicólogo Robin Hogarth.",
+   "Em ambientes perversos, a intuição de especialistas pode ser pouco fiável.",
+   "Aí, ter uma visão ampla e ferramentas de várias áreas ajuda mais."
+  ],
+  "r": [
+   "Livro: Range · David Epstein",
+   "Tema: intuição de especialistas"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b12-rg3",
+  "k": "liv",
+  "s": "Range · David Epstein",
+  "t": "Os cientistas premiados costumam ter hobbies artísticos",
+  "b": "Epstein cita estudos segundo os quais cientistas premiados com o Nobel têm muito mais probabilidade de ter hobbies como música, pintura ou escrita do que os seus colegas.",
+  "p": "Mantém um interesse fora da tua área: pode alimentar ideias novas.",
+  "q": "Que característica é comum entre cientistas premiados, segundo os estudos citados por Epstein?",
+  "a": "Ter hobbies artísticos.",
+  "x": null,
+  "d": [
+   "Os estudos foram feitos por Robert Root-Bernstein e colegas.",
+   "As analogias entre áreas distantes ajudam a resolver problemas difíceis.",
+   "Kepler, por exemplo, usou analogias com a luz e o som para pensar nas órbitas."
+  ],
+  "r": [
+   "Livro: Range · David Epstein",
+   "Tema: pensamento analógico"
+  ],
+  "m": "range",
+  "ver": true
+ },
+ {
+  "id": "b12-rg4",
+  "k": "liv",
+  "s": "Range · David Epstein",
+  "t": "Mudar de rumo pode ser a melhor escolha",
+  "b": "Epstein defende que experimentar antes de escolher ajuda a encontrar o que encaixa connosco. Pessoas que mudam de área podem ganhar com a melhor correspondência entre o trabalho e quem são.",
+  "p": "Se pensas mudar de área, faz pequenas experiências antes de decidir.",
+  "q": "Porque pode ser vantajoso mudar de rumo, segundo Epstein?",
+  "a": "Porque ajuda a encontrar um trabalho que encaixa melhor connosco.",
+  "x": null,
+  "d": [
+   "Os economistas chamam a isto qualidade da correspondência.",
+   "Um estudo citado compara sistemas de ensino que obrigam a escolher cedo com outros que deixam experimentar.",
+   "Mudar tarde tem custos, mas também traz uma visão de várias áreas."
+  ],
+  "r": [
+   "Livro: Range · David Epstein",
+   "Livro: Designing Your Life · Burnett e Evans"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b12-md1",
+  "k": "cur",
+  "s": "Curiosidade · matemática do dia a dia",
+  "t": "Os preços acabados em 99 enganam o olho",
+  "b": "Um preço de 9,99 euros parece muito mais barato do que 10 euros, porque lemos primeiro o algarismo da esquerda. Chama-se efeito do algarismo da esquerda.",
+  "p": "Arredonda os preços para cima de cabeça quando comparas.",
+  "q": "Porque parecem os preços acabados em 99 mais baratos?",
+  "a": "Porque lemos primeiro o algarismo da esquerda.",
+  "x": null,
+  "d": [
+   "O efeito aparece até em carros usados, cujo preço cai quando o conta-quilómetros passa um milhar.",
+   "Algumas lojas de luxo evitam os 99 para parecer mais exclusivas.",
+   "Os preços redondos também parecem mais fáceis de pagar em compras emocionais."
+  ],
+  "r": [
+   "Tema: psicologia dos preços",
+   "Tema: marketing"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b12-md2",
+  "k": "cur",
+  "s": "Curiosidade · matemática do dia a dia",
+  "t": "Dois descontos de 20% não dão 40%",
+  "b": "Um desconto de 20% seguido de outro de 20% dá 36% no total, porque o segundo se aplica sobre o preço já reduzido.",
+  "p": "Calcula descontos sucessivos multiplicando: 0,8 vezes 0,8 é 0,64.",
+  "q": "Quanto dá um desconto de 20% seguido de outro de 20%?",
+  "a": "36% no total.",
+  "x": null,
+  "d": [
+   "O mesmo acontece com aumentos: dois aumentos de 10% dão 21%.",
+   "Multiplicar fatores é o método mais simples para descontos e aumentos sucessivos.",
+   "As lojas por vezes anunciam descontos acumulados de forma confusa."
+  ],
+  "r": [
+   "Tema: percentagens",
+   "Tema: juros compostos"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b12-md3",
+  "k": "cur",
+  "s": "Curiosidade · matemática do dia a dia",
+  "t": "Para comparar créditos, olha para a TAEG",
+  "b": "A taxa de juro não conta tudo: comissões e seguros também pesam. A TAEG, taxa anual de encargos efetiva global, junta tudo num número e permite comparar créditos.",
+  "p": "Ao pedir um crédito, compara sempre a TAEG e o montante total a pagar.",
+  "q": "Que indicador permite comparar o custo total de créditos?",
+  "a": "A TAEG.",
+  "x": null,
+  "d": [
+   "Os bancos são obrigados a indicar a TAEG na publicidade e nas propostas.",
+   "O Banco de Portugal publica limites máximos de TAEG para o crédito aos consumidores.",
+   "O montante total imputado ao consumidor mostra quanto vais pagar no fim."
+  ],
+  "r": [
+   "Tema: Portal do Cliente Bancário",
+   "Tema: crédito ao consumo"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b12-md4",
+  "k": "cur",
+  "s": "Curiosidade · matemática do dia a dia",
+  "t": "8% de 25 é igual a 25% de 8",
+  "b": "Uma percentagem de um número é igual à percentagem trocada: x% de y é igual a y% de x. Por isso 8% de 25 é o mesmo que 25% de 8, que é 2.",
+  "p": "Da próxima vez que tiveres de calcular uma percentagem difícil, troca os números.",
+  "q": "Quanto é 8% de 25?",
+  "a": "2, o mesmo que 25% de 8.",
+  "x": null,
+  "d": [
+   "Funciona porque ambos são o produto dos dois números a dividir por cem.",
+   "Para 10%, basta mover a vírgula uma casa para a esquerda.",
+   "Para 5%, calcula 10% e divide por dois."
+  ],
+  "r": [
+   "Tema: cálculo mental",
+   "Tema: percentagens"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b12-sm1",
+  "k": "cie",
+  "s": "Ciência · sono",
+  "t": "Uma sesta curta reanima sem estragar a noite",
+  "b": "Sestas de 10 a 20 minutos melhoram o alerta sem deixar aquela sensação pesada. Sestas longas entram em sono profundo e podem deixar-te mais cansado e dificultar o sono à noite.",
+  "p": "Se precisares de sesta, põe um alarme para 20 minutos e faz-la no início da tarde.",
+  "q": "Qual é a duração recomendada para uma sesta que reanima sem deixar cansaço?",
+  "a": "Cerca de 10 a 20 minutos.",
+  "x": null,
+  "d": [
+   "A sensação pesada depois de uma sesta longa chama-se inércia do sono.",
+   "A NASA estudou sestas curtas em pilotos e encontrou melhorias no desempenho.",
+   "Tomar um café pouco antes de uma sesta curta pode somar efeitos, porque a cafeína demora a atuar."
+  ],
+  "r": [
+   "Livro: Porque Dormimos · Matthew Walker",
+   "Tema: inércia do sono"
+  ],
+  "m": "sleep",
+  "ver": true
+ },
+ {
+  "id": "b12-sm2",
+  "k": "cie",
+  "s": "Ciência · sono",
+  "t": "Ficar acordado muitas horas afeta como o álcool",
+  "b": "Estudos mostraram que, depois de 17 a 19 horas acordado, o desempenho em testes desce para níveis semelhantes aos de alguém com álcool no sangue perto do limite legal.",
+  "p": "Não conduzas cansado: para e descansa.",
+  "q": "A que se compara o efeito de estar acordado 17 a 19 horas?",
+  "a": "Ao efeito de uma taxa de álcool perto do limite legal.",
+  "x": null,
+  "d": [
+   "O estudo de 2000, de Williamson e Feyer, comparou privação de sono e álcool.",
+   "A sonolência ao volante é uma causa importante de acidentes.",
+   "Microssonos de poucos segundos podem acontecer sem que a pessoa dê por isso."
+  ],
+  "r": [
+   "Tema: sonolência ao volante",
+   "Tema: privação de sono"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b12-sm3",
+  "k": "cie",
+  "s": "Ciência · sono",
+  "t": "Os golfinhos dormem com metade do cérebro",
+  "b": "Golfinhos e algumas aves dormem com um hemisfério do cérebro de cada vez. Assim continuam a nadar, a respirar e atentos aos predadores.",
+  "p": "Pensa nas soluções que a evolução encontrou para necessidades universais como o sono.",
+  "q": "Como dormem os golfinhos?",
+  "a": "Com metade do cérebro de cada vez.",
+  "x": null,
+  "d": [
+   "Os golfinhos precisam de subir à superfície para respirar, por isso não podem desligar-se totalmente.",
+   "Algumas aves dormem a voar desta forma, durante migrações longas.",
+   "Os humanos mostram algo parecido em versão fraca: dormimos pior na primeira noite num sítio novo."
+  ],
+  "r": [
+   "Tema: sono nos animais",
+   "Tema: efeito da primeira noite"
+  ],
+  "m": "shark",
+  "ver": true
+ },
+ {
+  "id": "b12-sm4",
+  "k": "cie",
+  "s": "Ciência · sono",
+  "t": "A paralisia do sono assusta, mas não é perigosa",
+  "b": "Ao acordar ou adormecer, algumas pessoas ficam conscientes mas sem conseguir mexer-se, por vezes com alucinações. É uma mistura entre o sono REM e a vigília.",
+  "p": "Se acontecer, lembra-te de que passa em segundos ou minutos; tenta mexer um dedo e respirar com calma.",
+  "q": "O que é a paralisia do sono?",
+  "a": "Ficar consciente sem conseguir mexer-se, ao adormecer ou acordar.",
+  "x": null,
+  "d": [
+   "No sono REM, o corpo fica paralisado para não representarmos os sonhos.",
+   "Muitas lendas de espíritos que se sentam no peito podem vir destas experiências.",
+   "Falta de sono e horários irregulares aumentam a probabilidade."
+  ],
+  "r": [
+   "Tema: sono REM",
+   "Tema: folclore e sono"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b12-op1",
+  "k": "cur",
+  "s": "Curiosidade · origens de palavras",
+  "t": "Em português, os dias da semana são números",
+  "b": "O português usa segunda-feira, terça-feira e assim por diante, em vez de nomes de deuses, como as outras línguas latinas. Atribui-se a mudança a São Martinho de Dume, no século VI.",
+  "p": "Repara como «segunda-feira» vem de «segunda feira», o segundo dia de festa da semana litúrgica.",
+  "q": "A quem se atribui a mudança dos nomes dos dias da semana em português?",
+  "a": "A São Martinho de Dume, no século VI.",
+  "x": null,
+  "d": [
+   "Martinho de Dume queria afastar os nomes de deuses pagãos, como Marte e Mercúrio.",
+   "Espanhol, francês e italiano mantiveram os nomes antigos: martes, mardi, martedì.",
+   "Sábado e domingo vêm do hebraico e do latim dominicus, dia do Senhor."
+  ],
+  "r": [
+   "Tema: Martinho de Dume",
+   "Tema: calendário"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b12-op2",
+  "k": "cur",
+  "s": "Curiosidade · origens de palavras",
+  "t": "«Portugal» vem de um porto romano",
+  "b": "O nome Portugal vem de Portus Cale, um povoado romano na foz do Douro, na zona do Porto e de Gaia. O condado formado na região deu nome ao país.",
+  "p": "Numa visita ao Porto, lembra-te de que a cidade deu nome ao país.",
+  "q": "De onde vem o nome «Portugal»?",
+  "a": "De Portus Cale, um povoado romano na foz do Douro.",
+  "x": null,
+  "d": [
+   "O Condado Portucalense foi entregue a D. Henrique de Borgonha no fim do século XI.",
+   "O filho, D. Afonso Henriques, tornou-se o primeiro rei de Portugal.",
+   "A origem exata de «Cale» é discutida pelos historiadores."
+  ],
+  "r": [
+   "Tema: Condado Portucalense",
+   "Tema: D. Afonso Henriques"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b12-op3",
+  "k": "cur",
+  "s": "Curiosidade · origens de palavras",
+  "t": "«Obrigado» quer dizer que ficas em dívida",
+  "b": "Quando dizes obrigado, estás a dizer que ficas obrigado para com a outra pessoa, ou seja, em dívida. Por isso uma mulher diz, tradicionalmente, obrigada.",
+  "p": "Repara no sentido da palavra da próxima vez que agradeceres.",
+  "q": "Que sentido original tem a palavra «obrigado»?",
+  "a": "Ficar em dívida ou obrigado para com alguém.",
+  "x": null,
+  "d": [
+   "Outras línguas agradecem de forma diferente: o espanhol gracias e o italiano grazie vêm de graça.",
+   "Em inglês, thank you vem de uma raiz ligada a pensar, lembrar-se de alguém.",
+   "A concordância obrigado ou obrigada segue a pessoa que agradece."
+  ],
+  "r": [
+   "Tema: etimologia portuguesa",
+   "Tema: cortesia"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b12-op4",
+  "k": "cur",
+  "s": "Curiosidade · origens de palavras",
+  "t": "O Brasil tem nome de árvore",
+  "b": "O nome Brasil vem do pau-brasil, uma árvore com madeira avermelhada, cor de brasa, usada para fazer tinta. Foi o primeiro grande produto explorado pelos portugueses na região.",
+  "p": "Procura imagens do pau-brasil e da sua madeira vermelha.",
+  "q": "De onde vem o nome «Brasil»?",
+  "a": "Do pau-brasil, árvore de madeira cor de brasa.",
+  "x": null,
+  "d": [
+   "Inicialmente, os portugueses chamaram à terra Ilha de Vera Cruz e depois Terra de Santa Cruz.",
+   "O pau-brasil foi tão explorado que hoje é uma espécie ameaçada.",
+   "A madeira é muito usada para fazer arcos de violino."
+  ],
+  "r": [
+   "Tema: pau-brasil",
+   "Tema: história do Brasil"
+  ],
+  "m": "sprout",
+  "ver": true
+ }
+]

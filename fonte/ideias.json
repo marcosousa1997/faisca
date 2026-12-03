@@ -8507,7 +8507,7 @@
   "k": "xmx685fb93",
   "s": "Memória · efeito Mandela",
   "t": "O homem do Monopólio não usa monóculo",
-  "b": "Muitas pessoas lembram-se do Tio Patinhas do Monopólio, Rich Uncle Pennybags, com monóculo. Ele nunca teve. Talvez a memória misture outra figura parecida, como o Sr. Amendoim.",
+  "b": "Muitas pessoas lembram-se do senhor do Monopólio, conhecido como Rich Uncle Pennybags, com monóculo. Ele nunca teve. Talvez a memória misture outra figura parecida, como o Sr. Amendoim.",
   "p": "Repara como a memória junta pormenores de imagens semelhantes.",
   "q": "O homem do Monopólio usa monóculo?",
   "a": "Não, nunca usou.",
@@ -9072,6 +9072,1414 @@
    "Tema: humildade intelectual"
   ],
   "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b11-pm1",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · pânicos morais",
+  "t": "Um pânico moral transforma um grupo em ameaça",
+  "b": "O sociólogo Stanley Cohen descreveu em 1972 os pânicos morais: uma sociedade passa a ver um grupo ou comportamento como grande ameaça, e os media e as autoridades amplificam o medo.",
+  "p": "Perante um alarme social, pergunta quais são os números reais e quem ganha com o medo.",
+  "q": "Quem descreveu o conceito de pânico moral?",
+  "a": "O sociólogo Stanley Cohen, em 1972.",
+  "x": null,
+  "d": [
+   "Cohen estudou o alarme sobre os confrontos entre grupos de jovens mods e rockers no Reino Unido, nos anos 1960.",
+   "Os pânicos morais costumam ter um bode expiatório, a que Cohen chamou demónios populares.",
+   "Muitos passam depressa, mas podem deixar leis e preconceitos."
+  ],
+  "r": [
+   "Livro: Folk Devils and Moral Panics · Stanley Cohen",
+   "Tema: bodes expiatórios"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b11-pm2",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · pânicos morais",
+  "t": "A banda desenhada já foi acusada de criar delinquentes",
+  "b": "Em 1954, o psiquiatra Fredric Wertham publicou um livro a acusar a banda desenhada de corromper os jovens. Houve audições no Senado americano e a indústria criou um código de censura.",
+  "p": "Lembra-te deste caso quando uma nova forma de entretenimento for acusada de todos os males.",
+  "q": "Que forma de entretenimento foi acusada nos anos 1950 de corromper os jovens?",
+  "a": "A banda desenhada.",
+  "x": null,
+  "d": [
+   "O livro chamava-se Seduction of the Innocent, a sedução dos inocentes.",
+   "Décadas depois, investigadores mostraram que Wertham manipulou e exagerou dados.",
+   "O código de censura da banda desenhada durou, com mudanças, até ao início do século XXI."
+  ],
+  "r": [
+   "Tema: censura",
+   "Tema: história da banda desenhada"
+  ],
+  "m": "book",
+  "ver": true
+ },
+ {
+  "id": "b11-pm3",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · pânicos morais",
+  "t": "O pânico satânico dos anos 1980 não tinha base",
+  "b": "Nos anos 1980, nos EUA, espalhou-se o medo de rituais satânicos em creches. Houve julgamentos longos, mas investigações não encontraram provas destas redes.",
+  "p": "Desconfia de alegações extraordinárias baseadas só em testemunhos obtidos com perguntas sugestivas.",
+  "q": "Que provas foram encontradas das redes satânicas nas creches dos anos 1980?",
+  "a": "Nenhuma, apesar de investigações e julgamentos.",
+  "x": null,
+  "d": [
+   "O julgamento McMartin, na Califórnia, durou vários anos e terminou sem condenações.",
+   "Muitas acusações vieram de entrevistas a crianças com perguntas muito sugestivas.",
+   "O caso influenciou as regras sobre como entrevistar crianças."
+  ],
+  "r": [
+   "Tema: entrevistas a crianças",
+   "Tema: falsas memórias"
+  ],
+  "m": "fence",
+  "ver": true
+ },
+ {
+  "id": "b11-pm4",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · pânicos morais",
+  "t": "Cada nova tecnologia já foi acusada de estragar os jovens",
+  "b": "Os romances, o rádio, a televisão, os videojogos e as redes sociais foram, cada um a seu tempo, acusados de prejudicar os jovens. Alguns riscos eram reais, outros exagerados.",
+  "p": "Ao avaliar uma nova tecnologia, procura estudos sérios e não só manchetes.",
+  "q": "Que padrão se repete com as novas tecnologias?",
+  "a": "São acusadas de prejudicar os jovens, umas vezes com razão, outras com exagero.",
+  "x": null,
+  "d": [
+   "No século XVIII, criticava-se a leitura de romances por raparigas como perigosa.",
+   "A investigação sobre videojogos e violência encontrou, em geral, efeitos pequenos ou nulos.",
+   "Sobre as redes sociais, os investigadores continuam a debater a dimensão dos efeitos na saúde mental."
+  ],
+  "r": [
+   "Tema: tecnologia e juventude",
+   "Livro: The Anxious Generation · Jonathan Haidt"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b11-as1",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · conformidade",
+  "t": "Muita gente nega o que vê para acompanhar o grupo",
+  "b": "Nas experiências de Solomon Asch, nos anos 1950, participantes comparavam o comprimento de linhas. Quando os outros, combinados, davam respostas erradas, muitos participantes acompanhavam-nos.",
+  "p": "Numa reunião, dá a tua opinião antes de ouvir a dos outros.",
+  "q": "O que mostraram as experiências de Asch?",
+  "a": "Que muitas pessoas dão respostas erradas para acompanhar o grupo.",
+  "x": null,
+  "d": [
+   "Cerca de três quartos dos participantes acompanharam o grupo pelo menos uma vez.",
+   "Cerca de um terço das respostas foi conforme ao grupo errado.",
+   "Os outros membros eram atores que davam respostas erradas de propósito."
+  ],
+  "r": [
+   "Tema: Solomon Asch",
+   "Tema: pressão social"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b11-as2",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · conformidade",
+  "t": "Basta um aliado para resistir ao grupo",
+  "b": "Quando havia na sala uma única pessoa que dava a resposta certa, a conformidade nas experiências de Asch caía muito. Não estar sozinho dá coragem.",
+  "p": "Se discordas numa reunião, procura apoio antes, ou apoia quem discorda.",
+  "q": "Que efeito tinha um aliado nas experiências de Asch?",
+  "a": "Reduzia muito a conformidade.",
+  "x": null,
+  "d": [
+   "O aliado nem precisava de concordar com o participante, bastava discordar do grupo.",
+   "Isto ajuda a perceber a importância das vozes dissidentes nas organizações.",
+   "Proteger quem discorda pode evitar decisões erradas em grupo."
+  ],
+  "r": [
+   "Tema: pensamento de grupo",
+   "Livro: Rebel Ideas · Matthew Syed"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b11-as3",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · conformidade",
+  "t": "Responder em privado reduz a pressão do grupo",
+  "b": "Quando os participantes escreviam a resposta em vez de a dizer em voz alta, a conformidade diminuía bastante. A pressão vem sobretudo de ser visto a discordar.",
+  "p": "Em decisões de equipa, usa votação anónima antes da discussão.",
+  "q": "Como se reduzia a conformidade nas variações da experiência de Asch?",
+  "a": "Deixando os participantes responder em privado.",
+  "x": null,
+  "d": [
+   "Isto sugere que muitos sabiam a resposta certa, mas não queriam parecer diferentes.",
+   "Técnicas como o método Delphi usam respostas anónimas para evitar este efeito.",
+   "A conformidade pública nem sempre muda a opinião privada."
+  ],
+  "r": [
+   "Tema: método Delphi",
+   "Tema: votação anónima"
+  ],
+  "m": "votes",
+  "ver": true
+ },
+ {
+  "id": "b11-as4",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · conformidade",
+  "t": "A conformidade varia entre culturas",
+  "b": "Repetições da experiência em vários países mostraram níveis de conformidade diferentes, em geral maiores em culturas mais coletivistas. Também diminuiu nos EUA ao longo do tempo.",
+  "p": "Repara como a cultura em que vives influencia a facilidade com que discordas.",
+  "q": "Que fator cultural se associa a mais conformidade nas experiências de Asch?",
+  "a": "O coletivismo.",
+  "x": null,
+  "d": [
+   "Uma meta-análise de 1996 reuniu mais de cem estudos baseados no modelo de Asch.",
+   "A conformidade também pode ser uma forma de manter a harmonia, não só fraqueza.",
+   "Os resultados dependem muito de como as experiências são feitas."
+  ],
+  "r": [
+   "Tema: psicologia transcultural",
+   "Tema: coletivismo e individualismo"
+  ],
+  "m": "range",
+  "ver": true
+ },
+ {
+  "id": "b11-id1",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · identificações",
+  "t": "Um psicólogo foi acusado porque estava na televisão",
+  "b": "O psicólogo australiano Donald Thomson foi acusado de violação porque a vítima o descreveu ao pormenor. Ele estava a dar uma entrevista em direto na televisão à hora do crime, e a vítima vira-o no ecrã.",
+  "p": "Lembra-te de que um rosto familiar pode ser associado à memória errada.",
+  "q": "Porque foi Donald Thomson identificado como suspeito?",
+  "a": "Porque a vítima o tinha visto na televisão, e misturou o seu rosto com a memória do agressor.",
+  "x": null,
+  "d": [
+   "Ironicamente, Thomson estava a falar sobre a memória das testemunhas.",
+   "O caso é um exemplo de transferência inconsciente: atribuir um rosto conhecido ao contexto errado.",
+   "O álibi não podia ser mais sólido, porque havia milhares de testemunhas."
+  ],
+  "r": [
+   "Tema: transferência inconsciente",
+   "Livro: Eyewitness Testimony · Elizabeth Loftus"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b11-id2",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · identificações",
+  "t": "Reconhecemos pior rostos de outras origens",
+  "b": "Em média, as pessoas reconhecem com mais precisão rostos do seu próprio grupo étnico do que de outros. Chama-se efeito de outra raça e afeta as identificações de suspeitos.",
+  "p": "Se fores testemunha, diz o grau de certeza com honestidade.",
+  "q": "O que é o efeito de outra raça?",
+  "a": "A tendência para reconhecer pior rostos de grupos étnicos diferentes do nosso.",
+  "x": null,
+  "d": [
+   "O efeito parece depender sobretudo da experiência: quem convive mais com outros grupos mostra menos.",
+   "É uma das razões apontadas para identificações erradas em casos judiciais.",
+   "Não tem a ver com preconceito consciente, mas com a forma como aprendemos a distinguir rostos."
+  ],
+  "r": [
+   "Tema: reconhecimento facial",
+   "Tema: identificações erradas"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b11-id3",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · identificações",
+  "t": "Quem conduz o reconhecimento não deve saber quem é o suspeito",
+  "b": "Se o agente que mostra os rostos sabe quem é o suspeito, pode, sem querer, dar pistas. Reconhecimentos conduzidos às cegas reduzem este risco.",
+  "p": "Repara como pequenas pistas involuntárias podem influenciar respostas, também noutros contextos.",
+  "q": "Porque se recomenda que o reconhecimento de suspeitos seja feito às cegas?",
+  "a": "Para que quem o conduz não dê pistas involuntárias.",
+  "x": null,
+  "d": [
+   "É o mesmo princípio dos ensaios clínicos em dupla ocultação.",
+   "Um gesto, uma pausa ou um comentário podem influenciar a escolha.",
+   "O caso do cavalo Hans, que parecia contar, mostrou como pistas involuntárias enganam."
+  ],
+  "r": [
+   "Tema: cavalo Hans",
+   "Tema: dupla ocultação"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b11-id4",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · identificações",
+  "t": "Avisar que o suspeito pode não estar lá reduz erros",
+  "b": "Quando a testemunha é avisada de que o culpado pode não estar entre os rostos mostrados, escolhe menos inocentes. Sem esse aviso, tende a escolher quem se parece mais.",
+  "p": "Em qualquer escolha forçada, lembra-te de que «nenhum destes» pode ser a resposta certa.",
+  "q": "Que instrução reduz identificações erradas num reconhecimento?",
+  "a": "Avisar que o suspeito pode não estar presente.",
+  "x": null,
+  "d": [
+   "As testemunhas tendem a comparar os rostos entre si e a escolher o mais parecido.",
+   "Mostrar os rostos um de cada vez, e não todos juntos, é outra técnica estudada.",
+   "Muitas polícias adotaram estas recomendações depois de casos de erro judicial."
+  ],
+  "r": [
+   "Tema: reconhecimento sequencial",
+   "Tema: erros judiciais"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b11-ru1",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · rumores",
+  "t": "Um rumor espalha-se com importância e ambiguidade",
+  "b": "Gordon Allport e Leo Postman propuseram em 1947 que um rumor se espalha mais quando o tema é importante e a informação é ambígua. Sem uma das duas, morre.",
+  "p": "Numa crise, procura e partilha informação clara de fontes oficiais.",
+  "q": "Que dois fatores, segundo Allport e Postman, fazem um rumor espalhar-se?",
+  "a": "A importância do tema e a ambiguidade da informação.",
+  "x": null,
+  "d": [
+   "O livro chamava-se The Psychology of Rumor.",
+   "Por isso os rumores multiplicam-se em catástrofes e epidemias, quando há medo e pouca informação.",
+   "Informar cedo e com clareza é a melhor forma de reduzir rumores."
+  ],
+  "r": [
+   "Tema: comunicação de crise",
+   "Tema: Gordon Allport"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b11-ru2",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · rumores",
+  "t": "As notícias falsas espalham-se mais depressa do que as verdadeiras",
+  "b": "Um estudo do MIT de 2018 analisou anos de publicações no Twitter e concluiu que as notícias falsas eram partilhadas mais e mais depressa do que as verdadeiras. A novidade e a surpresa ajudavam.",
+  "p": "Antes de partilhar algo surpreendente, espera e confirma.",
+  "q": "O que concluiu o estudo do MIT de 2018 sobre notícias falsas?",
+  "a": "Que se espalhavam mais e mais depressa do que as verdadeiras.",
+  "x": null,
+  "d": [
+   "As notícias falsas tinham cerca de 70% mais probabilidade de ser partilhadas.",
+   "O efeito vinha sobretudo de pessoas, não de contas automáticas.",
+   "As notícias falsas despertavam mais surpresa e nojo; as verdadeiras, mais tristeza e confiança."
+  ],
+  "r": [
+   "Tema: desinformação",
+   "Tema: redes sociais"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b11-ru3",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · rumores",
+  "t": "Para desmentir, começa pela verdade",
+  "b": "Repetir um mito para o desmentir pode reforçá-lo. O linguista George Lakoff sugere a sanduíche da verdade: começar pelo facto, referir o mito brevemente e terminar com o facto.",
+  "p": "Quando corrigires alguém, diz primeiro o que é verdade, não o que é falso.",
+  "q": "O que é a sanduíche da verdade?",
+  "a": "Começar e terminar com o facto, referindo o mito só brevemente no meio.",
+  "x": null,
+  "d": [
+   "A repetição torna as afirmações mais familiares, e o familiar parece verdadeiro.",
+   "Investigação mais recente sugere que desmentir raramente reforça o mito, mas a ordem ainda ajuda.",
+   "Dar uma explicação alternativa ajuda a substituir a ideia errada."
+  ],
+  "r": [
+   "Livro: The Debunking Handbook · Cook e Lewandowsky",
+   "Tema: George Lakoff"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b11-ru4",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · rumores",
+  "t": "Conhecer as técnicas de manipulação vacina contra elas",
+  "b": "A ideia de inoculação psicológica é mostrar às pessoas, antes, as técnicas usadas na desinformação. Assim reconhecem-nas quando aparecem.",
+  "p": "Aprende as técnicas comuns: falsos dilemas, ataques pessoais, apelos ao medo e falsos especialistas.",
+  "q": "O que é a inoculação psicológica contra a desinformação?",
+  "a": "Expor as pessoas antecipadamente às técnicas de manipulação, para as reconhecerem.",
+  "x": null,
+  "d": [
+   "Investigadores da Universidade de Cambridge criaram jogos, como o Bad News, para treinar esta capacidade.",
+   "Vídeos curtos sobre técnicas de manipulação foram testados com milhões de utilizadores do YouTube.",
+   "O efeito existe, mas tende a diminuir com o tempo, como uma vacina que precisa de reforço."
+  ],
+  "r": [
+   "Livro: Foolproof · Sander van der Linden",
+   "Tema: literacia mediática"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b11-af1",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · avaliar fontes",
+  "t": "Os verificadores de factos saem logo da página",
+  "b": "Num estudo de Stanford, verificadores de factos profissionais avaliavam sites muito melhor do que historiadores e estudantes. O segredo: abriam outros separadores para ver o que diziam outras fontes sobre aquele site.",
+  "p": "Antes de confiar num site desconhecido, pesquisa o nome dele noutro separador.",
+  "q": "Que técnica usavam os verificadores de factos no estudo de Stanford?",
+  "a": "A leitura lateral: procurar noutras fontes o que se diz sobre o site.",
+  "x": null,
+  "d": [
+   "Os historiadores e estudantes liam o site com atenção, mas eram enganados por aparências profissionais.",
+   "Chama-se leitura lateral, por oposição a ler de cima a baixo.",
+   "Um design cuidado ou um domínio .org não garantem fiabilidade."
+  ],
+  "r": [
+   "Tema: leitura lateral",
+   "Tema: literacia mediática"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b11-af2",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · avaliar fontes",
+  "t": "Quatro passos para verificar uma informação",
+  "b": "O método SIFT, proposto por Mike Caulfield, resume a verificação em quatro passos: parar, investigar a fonte, procurar melhor cobertura e encontrar a origem da afirmação.",
+  "p": "Usa os quatro passos da próxima vez que algo te indignar online.",
+  "q": "Quais são os quatro passos do método SIFT?",
+  "a": "Parar, investigar a fonte, procurar melhor cobertura e encontrar a origem.",
+  "x": null,
+  "d": [
+   "O primeiro passo, parar, é o mais importante: emoções fortes levam a partilhar sem pensar.",
+   "Encontrar a origem permite ver se a citação ou imagem foi tirada de contexto.",
+   "O método foi pensado para ser rápido, em poucos minutos."
+  ],
+  "r": [
+   "Tema: verificação de factos",
+   "Tema: Mike Caulfield"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b11-af3",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · avaliar fontes",
+  "t": "Uma imagem pode ser verdadeira e a legenda falsa",
+  "b": "Muitas imagens virais são reais, mas de outro sítio ou de outra época. A pesquisa inversa de imagens mostra onde a imagem apareceu primeiro.",
+  "p": "Faz uma pesquisa inversa a uma imagem viral antes de a partilhar.",
+  "q": "Como se pode descobrir onde uma imagem apareceu primeiro?",
+  "a": "Com a pesquisa inversa de imagens.",
+  "x": null,
+  "d": [
+   "Ferramentas como o Google Lens e o TinEye permitem a pesquisa inversa.",
+   "Em catástrofes, circulam muitas vezes fotos de outros acontecimentos.",
+   "Com a inteligência artificial, também há imagens totalmente criadas, o que exige mais cuidado."
+  ],
+  "r": [
+   "Tema: imagens geradas por IA",
+   "Tema: pesquisa inversa"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b11-af4",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · avaliar fontes",
+  "t": "Em Portugal há verificadores de factos profissionais",
+  "b": "Projetos como o Polígrafo e secções de verificação em jornais analisam afirmações virais e de políticos, explicando as fontes. Fazem parte de redes internacionais com regras de transparência.",
+  "p": "Quando vires uma afirmação duvidosa, procura se já foi verificada.",
+  "q": "Que tipo de projetos verificam afirmações virais em Portugal?",
+  "a": "Projetos de verificação de factos, como o Polígrafo.",
+  "x": null,
+  "d": [
+   "A Rede Internacional de Verificação de Factos tem um código de princípios, incluindo apartidarismo e transparência.",
+   "Os verificadores mostram as fontes, para qualquer pessoa poder confirmar.",
+   "Nenhum verificador é infalível; comparar várias fontes continua a ser útil."
+  ],
+  "r": [
+   "Tema: verificação de factos",
+   "Tema: International Fact-Checking Network"
+  ],
+  "m": "target",
+  "ver": true
+ },
+ {
+  "id": "b11-cm1",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · citações",
+  "t": "Einstein não disse que loucura é repetir e esperar resultados diferentes",
+  "b": "A frase sobre a insanidade ser fazer sempre o mesmo e esperar resultados diferentes é muitas vezes atribuída a Einstein. Não há registo de que a tenha dito; aparece em textos dos anos 1980.",
+  "p": "Antes de partilhar uma citação famosa, pesquisa a fonte original.",
+  "q": "Einstein disse a frase sobre a insanidade e os resultados diferentes?",
+  "a": "Não há registo disso.",
+  "x": null,
+  "d": [
+   "Uma das primeiras versões aparece em material dos Narcóticos Anónimos, de 1981.",
+   "Citações ganham autoridade quando atribuídas a pessoas famosas.",
+   "Sites como o Quote Investigator investigam a origem de citações."
+  ],
+  "r": [
+   "Tema: Quote Investigator",
+   "Tema: citações apócrifas"
+  ],
+  "m": "hat",
+  "ver": true
+ },
+ {
+  "id": "b11-cm2",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · citações",
+  "t": "Voltaire não escreveu «discordo do que dizes, mas defenderei até à morte o teu direito de o dizer»",
+  "b": "A frase foi escrita em 1906 pela biógrafa Evelyn Beatrice Hall, para resumir a atitude de Voltaire. Com o tempo, passou a ser citada como dele.",
+  "p": "Repara que um resumo de uma ideia pode ser confundido com uma citação.",
+  "q": "Quem escreveu a frase atribuída a Voltaire sobre defender o direito de dizer?",
+  "a": "A biógrafa Evelyn Beatrice Hall, em 1906.",
+  "x": null,
+  "d": [
+   "Hall escreveu sob o pseudónimo S. G. Tallentyre.",
+   "A frase resume bem a defesa da liberdade de expressão associada a Voltaire.",
+   "Mais tarde, a própria Hall esclareceu que a frase era sua."
+  ],
+  "r": [
+   "Tema: liberdade de expressão",
+   "Tema: Voltaire"
+  ],
+  "m": "mail",
+  "ver": true
+ },
+ {
+  "id": "b11-cm3",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · citações",
+  "t": "Darwin não disse que sobrevive o mais adaptável à mudança",
+  "b": "A frase «não é o mais forte que sobrevive, mas o mais adaptável à mudança» é atribuída a Darwin. Vem de um professor de gestão, Leon Megginson, num discurso de 1963.",
+  "p": "Desconfia de citações de cientistas que parecem frases de gestão.",
+  "q": "Quem é o autor da frase sobre o mais adaptável à mudança?",
+  "a": "Leon Megginson, professor de gestão, em 1963.",
+  "x": null,
+  "d": [
+   "Megginson parafraseou a sua interpretação de Darwin.",
+   "A frase até foi gravada no chão da Academia de Ciências da Califórnia, que depois a retirou.",
+   "Na teoria de Darwin, sobreviver não chega: o que conta é reproduzir-se."
+  ],
+  "r": [
+   "Livro: A Origem das Espécies · Charles Darwin",
+   "Tema: citações mal atribuídas"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b11-cm4",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · citações",
+  "t": "Gandhi não disse «sê a mudança que queres ver no mundo»",
+  "b": "Não há registo desta frase nos escritos de Gandhi. Ele escreveu algo parecido, mas mais longo, sobre como mudar a si próprio muda a atitude do mundo.",
+  "p": "Quando encontrares uma citação curta e perfeita, desconfia: as reais costumam ser mais longas.",
+  "q": "Gandhi escreveu a frase «sê a mudança que queres ver no mundo»?",
+  "a": "Não, é uma versão simplificada de uma ideia sua.",
+  "x": null,
+  "d": [
+   "A versão curta terá surgido nos anos 1970.",
+   "Simplificar citações torna-as mais partilháveis, mas pode mudar o sentido.",
+   "O mesmo acontece com muitas frases atribuídas a Buda, Lincoln ou Churchill."
+  ],
+  "r": [
+   "Tema: citações simplificadas",
+   "Tema: Mahatma Gandhi"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b11-pf1",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · previsões",
+  "t": "Não há prova de que o presidente da IBM previu só cinco computadores",
+  "b": "A frase «há mercado mundial para talvez cinco computadores», atribuída a Thomas Watson, da IBM, em 1943, não tem fonte fiável. Mesmo assim, repete-se como exemplo de má previsão.",
+  "p": "Antes de usar uma previsão falhada como exemplo, confirma se foi mesmo feita.",
+  "q": "Thomas Watson disse que haveria mercado para cinco computadores?",
+  "a": "Não há fonte fiável para essa frase.",
+  "x": null,
+  "d": [
+   "A frase pode vir de uma interpretação errada de comentários sobre um modelo específico de computador.",
+   "Muitas previsões falhadas famosas são apócrifas ou tiradas de contexto.",
+   "As previsões verdadeiramente falhadas já são lição suficiente."
+  ],
+  "r": [
+   "Tema: IBM",
+   "Tema: citações apócrifas"
+  ],
+  "m": "bug",
+  "ver": true
+ },
+ {
+  "id": "b11-pf2",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · previsões",
+  "t": "A Decca recusou os Beatles",
+  "b": "Em 1962, a editora Decca fez uma audição aos Beatles e recusou-os. Segundo o relato de Brian Epstein, disseram-lhe que os grupos de guitarras estavam a passar de moda.",
+  "p": "Lembra-te de que rejeições também fazem parte das histórias de sucesso.",
+  "q": "Que editora recusou os Beatles em 1962?",
+  "a": "A Decca.",
+  "x": null,
+  "d": [
+   "Os Beatles assinaram depois com a Parlophone, da EMI.",
+   "A Decca contratou os Brian Poole and the Tremeloes, que eram de perto de Londres.",
+   "Mais tarde, a Decca contratou os Rolling Stones, por recomendação de George Harrison."
+  ],
+  "r": [
+   "Tema: história da música pop",
+   "Tema: avaliar talento"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b11-pf3",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · previsões",
+  "t": "Um economista famoso disse que a bolsa estava num patamar alto permanente",
+  "b": "Em outubro de 1929, dias antes do crash, o economista Irving Fisher disse que as ações tinham atingido um patamar permanentemente alto. A bolsa caiu e Fisher perdeu grande parte da fortuna.",
+  "p": "Desconfia de quem garante que os preços nunca vão cair.",
+  "q": "Que previsão famosa fez Irving Fisher em 1929?",
+  "a": "Que as ações tinham atingido um patamar permanentemente alto.",
+  "x": null,
+  "d": [
+   "Fisher era um dos economistas mais respeitados do seu tempo e fez contributos importantes.",
+   "O crash de 1929 deu início à Grande Depressão.",
+   "O caso mostra que até especialistas erram nas previsões de mercados."
+  ],
+  "r": [
+   "Tema: crash de 1929",
+   "Livro: A Psicologia do Dinheiro · Morgan Housel"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b11-pf4",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · previsões",
+  "t": "A Blockbuster teve a oportunidade de comprar a Netflix",
+  "b": "Em 2000, os fundadores da Netflix propuseram vender a empresa à Blockbuster por cerca de 50 milhões de dólares. A Blockbuster recusou. Uma década depois, abriu falência.",
+  "p": "Pergunta-te que novidade no teu setor estás a desvalorizar.",
+  "q": "Que proposta recusou a Blockbuster em 2000?",
+  "a": "Comprar a Netflix por cerca de 50 milhões de dólares.",
+  "x": null,
+  "d": [
+   "Na altura, a Netflix alugava DVD por correio e perdia dinheiro.",
+   "A Blockbuster ganhava muito com as multas por atraso, que a Netflix não cobrava.",
+   "Clayton Christensen chamou a estes casos inovação disruptiva."
+  ],
+  "r": [
+   "Livro: O Dilema da Inovação · Clayton Christensen",
+   "Livro: No Rules Rules · Reed Hastings"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b11-eg1",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · engenharia",
+  "t": "A ponte de Tacoma dançou até cair",
+  "b": "Em 1940, a ponte de Tacoma Narrows, nos EUA, começou a oscilar com o vento e acabou por ruir, quatro meses depois de abrir. O colapso foi filmado.",
+  "p": "Procura o vídeo do colapso: é uma lição de física.",
+  "q": "Porque caiu a ponte de Tacoma Narrows?",
+  "a": "Por oscilações provocadas pelo vento, num fenómeno aerodinâmico.",
+  "x": null,
+  "d": [
+   "O único morto foi um cão que ficou num carro abandonado na ponte.",
+   "A causa é muitas vezes explicada como ressonância, mas os engenheiros falam de um efeito chamado flutter aeroelástico.",
+   "O desastre mudou a forma de projetar pontes suspensas, com testes em túnel de vento."
+  ],
+  "r": [
+   "Tema: aerodinâmica",
+   "Tema: pontes suspensas"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b11-eg2",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · engenharia",
+  "t": "Uma sonda perdeu-se por confusão entre unidades",
+  "b": "Em 1999, a sonda Mars Climate Orbiter perdeu-se em Marte porque uma equipa usou unidades imperiais e outra métricas. A sonda aproximou-se demasiado do planeta.",
+  "p": "Num projeto em equipa, combina as unidades e os formatos logo no início.",
+  "q": "Porque se perdeu a Mars Climate Orbiter?",
+  "a": "Porque uma equipa usou unidades imperiais e outra métricas.",
+  "x": null,
+  "d": [
+   "A sonda custou mais de cem milhões de dólares.",
+   "Havia sinais de que a trajetória estava errada, mas não foram levados a sério a tempo.",
+   "O caso é usado para ensinar a importância da verificação e da comunicação entre equipas."
+  ],
+  "r": [
+   "Tema: sistema métrico",
+   "Tema: gestão de projetos"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b11-eg3",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · engenharia",
+  "t": "O telescópio Hubble foi lançado com o espelho errado",
+  "b": "Depois do lançamento em 1990, percebeu-se que o espelho principal do Hubble tinha um erro de forma de uma fração da espessura de um cabelo. As imagens saíam desfocadas.",
+  "p": "Lembra-te de que um erro minúsculo pode ter grandes efeitos.",
+  "q": "Que problema tinha o telescópio Hubble quando foi lançado?",
+  "a": "Um erro de forma no espelho principal que desfocava as imagens.",
+  "x": null,
+  "d": [
+   "O erro resultou de um instrumento de teste mal montado durante o fabrico.",
+   "Em 1993, astronautas instalaram ópticas corretivas, como uns óculos para o telescópio.",
+   "Depois da reparação, o Hubble tornou-se um dos instrumentos científicos mais produtivos de sempre."
+  ],
+  "r": [
+   "Tema: telescópio Hubble",
+   "Tema: controlo de qualidade"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b11-eg4",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · engenharia",
+  "t": "A queda da ponte de Entre-os-Rios mudou a inspeção de pontes em Portugal",
+  "b": "Em março de 2001, a ponte Hintze Ribeiro, em Entre-os-Rios, ruiu sobre o Douro e caiu um autocarro e carros. Morreram 59 pessoas.",
+  "p": "Repara que a manutenção invisível é tão importante como a construção.",
+  "q": "Quantas pessoas morreram na queda da ponte de Entre-os-Rios?",
+  "a": "59.",
+  "x": null,
+  "d": [
+   "A erosão do leito do rio, agravada pela extração de areia, enfraqueceu um pilar.",
+   "O ministro do Equipamento Social, Jorge Coelho, demitiu-se na noite do acidente.",
+   "O acidente levou a inspeções mais rigorosas às pontes em todo o país."
+  ],
+  "r": [
+   "Tema: inspeção de infraestruturas",
+   "Tema: extração de areia"
+  ],
+  "m": "quake",
+  "ver": true
+ },
+ {
+  "id": "b12-fr1",
+  "k": "xmx685sor1",
+  "s": "Vieses · enquadramento",
+  "t": "A mesma escolha muda conforme é apresentada",
+  "b": "Num estudo de 1981, Tversky e Kahneman descreveram um plano para uma doença de duas formas: em vidas salvas ou em mortes. As pessoas preferiam opções diferentes, embora os números fossem iguais.",
+  "p": "Antes de decidir, reformula a escolha ao contrário e vê se a tua preferência muda.",
+  "q": "O que é o efeito de enquadramento?",
+  "a": "A tendência para decidir de forma diferente conforme a mesma informação é apresentada.",
+  "x": null,
+  "d": [
+   "Quando falavam de vidas salvas, as pessoas preferiam a opção segura; quando falavam de mortes, preferiam arriscar.",
+   "O problema ficou conhecido como problema da doença asiática.",
+   "O efeito liga-se à aversão à perda: as perdas pesam mais do que os ganhos."
+  ],
+  "r": [
+   "Livro: Pensar, Depressa e Devagar · Daniel Kahneman",
+   "Tema: aversão à perda"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b12-fr2",
+  "k": "xmx685sor1",
+  "s": "Vieses · enquadramento",
+  "t": "Carne 75% magra parece melhor do que 25% gorda",
+  "b": "Num estudo de 1988, as pessoas avaliaram melhor carne picada descrita como 75% magra do que como 25% gorda, e até a acharam mais saborosa depois de provar.",
+  "p": "Num rótulo, converte a percentagem para o lado contrário e vê se a opinião muda.",
+  "q": "Que mostrou o estudo da carne «75% magra»?",
+  "a": "Que a forma positiva levou a avaliações melhores, mesmo sendo a mesma carne.",
+  "x": null,
+  "d": [
+   "O estudo foi feito por Irwin Levin e Gary Gaeth.",
+   "O efeito diminuía, mas não desaparecia, depois de as pessoas provarem a carne.",
+   "A publicidade escolhe sempre o enquadramento mais favorável."
+  ],
+  "r": [
+   "Tema: rotulagem alimentar",
+   "Tema: marketing"
+  ],
+  "m": "banana",
+  "ver": true
+ },
+ {
+  "id": "b12-fr3",
+  "k": "xmx685sor1",
+  "s": "Vieses · enquadramento",
+  "t": "Sobrevivência ou mortalidade: até os médicos se deixam influenciar",
+  "b": "Num estudo de 1982, médicos e doentes preferiram mais uma cirurgia quando lhes diziam que 90% sobreviviam do que quando diziam que 10% morriam.",
+  "p": "Numa decisão de saúde, pede os números das duas formas.",
+  "q": "Que efeito teve dizer «90% sobrevivem» em vez de «10% morrem»?",
+  "a": "Mais pessoas escolheram a cirurgia, incluindo médicos.",
+  "x": null,
+  "d": [
+   "O estudo foi publicado na revista New England Journal of Medicine.",
+   "Os especialistas não estavam imunes ao efeito.",
+   "Por isso as recomendações de comunicação em saúde sugerem apresentar ambos os lados."
+  ],
+  "r": [
+   "Tema: decisões partilhadas em saúde",
+   "Livro: Risk Savvy · Gerd Gigerenzer"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b12-fr4",
+  "k": "xmx685sor1",
+  "s": "Vieses · enquadramento",
+  "t": "Pagar com desconto ou sem sobretaxa parece diferente",
+  "b": "Um preço pode ser apresentado como desconto por pagar em dinheiro ou como sobretaxa por pagar com cartão. Aceitamos melhor o desconto, embora a diferença seja a mesma.",
+  "p": "Quando vires um preço com condições, calcula o valor final de cada opção.",
+  "q": "Porque preferimos «desconto» a «sobretaxa», se a diferença for igual?",
+  "a": "Porque o desconto é sentido como ganho e a sobretaxa como perda.",
+  "x": null,
+  "d": [
+   "Richard Thaler usou este exemplo para explicar a contabilidade mental.",
+   "As empresas de cartões preferiam que a diferença fosse chamada desconto.",
+   "O mesmo efeito explica porque «poupas 10 euros» convence mais do que «gastas menos 10 euros»."
+  ],
+  "r": [
+   "Livro: Misbehaving · Richard Thaler",
+   "Tema: contabilidade mental"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b12-sq1",
+  "k": "xmx685sor1",
+  "s": "Vieses · status quo",
+  "t": "Tendemos a manter as coisas como estão",
+  "b": "O viés do status quo leva-nos a preferir a opção atual, mesmo quando há alternativas melhores. Mudar exige esforço e expõe-nos ao arrependimento.",
+  "p": "Revê uma vez por ano os teus contratos de luz, telecomunicações e seguros.",
+  "q": "O que é o viés do status quo?",
+  "a": "A preferência por manter a situação atual, mesmo havendo opções melhores.",
+  "x": null,
+  "d": [
+   "William Samuelson e Richard Zeckhauser descreveram o viés em 1988.",
+   "Muitas pessoas mantêm os mesmos planos de reforma ou fundos durante anos sem os rever.",
+   "Arrependermo-nos de uma mudança dói mais do que de uma inação, o que reforça o efeito."
+  ],
+  "r": [
+   "Livro: Nudge · Thaler e Sunstein",
+   "Tema: aversão ao arrependimento"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b12-sq2",
+  "k": "xmx685sor1",
+  "s": "Vieses · status quo",
+  "t": "A opção por defeito decide muito",
+  "b": "Em países onde todos são dadores de órgãos a não ser que recusem, as taxas de dadores são muito mais altas do que onde é preciso inscrever-se. Portugal segue o primeiro modelo.",
+  "p": "Repara nas opções que vêm já selecionadas quando te inscreves em algo.",
+  "q": "Que modelo de doação de órgãos segue Portugal?",
+  "a": "O consentimento presumido: todos são dadores, salvo quem se inscreve como não dador.",
+  "x": null,
+  "d": [
+   "Um estudo de 2003, de Eric Johnson e Daniel Goldstein, comparou vários países europeus.",
+   "Em Portugal, quem não quer ser dador inscreve-se no Registo Nacional de Não Dadores.",
+   "As famílias continuam muitas vezes a ser consultadas na prática."
+  ],
+  "r": [
+   "Livro: Nudge · Thaler e Sunstein",
+   "Tema: transplantes"
+  ],
+  "m": "tray",
+  "ver": true
+ },
+ {
+  "id": "b12-sq3",
+  "k": "xmx685sor1",
+  "s": "Vieses · status quo",
+  "t": "Valorizamos mais o que já é nosso",
+  "b": "Numa experiência clássica, estudantes que receberam uma caneca pediam cerca do dobro para a vender do que os outros estavam dispostos a pagar. É o efeito de dotação.",
+  "p": "Antes de recusar vender algo, pergunta quanto pagarias para o comprar hoje.",
+  "q": "O que é o efeito de dotação?",
+  "a": "A tendência para valorizar mais algo só porque nos pertence.",
+  "x": null,
+  "d": [
+   "A experiência foi feita por Kahneman, Knetsch e Thaler, em 1990.",
+   "O efeito liga-se à aversão à perda: abdicar de algo é sentido como perda.",
+   "Explica porque é difícil destralhar a casa ou vender ações em perda."
+  ],
+  "r": [
+   "Livro: Misbehaving · Richard Thaler",
+   "Tema: aversão à perda"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b12-sq4",
+  "k": "xmx685sor1",
+  "s": "Vieses · status quo",
+  "t": "As subscrições esquecidas vivem do status quo",
+  "b": "Muitos serviços contam com a inércia: uma vez subscritos, poucos cancelam, mesmo sem uso. Os períodos gratuitos que passam a pagos aproveitam isso.",
+  "p": "Revê hoje as subscrições no teu extrato e cancela as que não usas.",
+  "q": "Porque mantemos subscrições que não usamos?",
+  "a": "Por inércia e pelo esforço de cancelar.",
+  "x": null,
+  "d": [
+   "A União Europeia e outros países têm regras para facilitar o cancelamento online.",
+   "Pôr um lembrete antes do fim do período gratuito ajuda.",
+   "Desenhos de sites que dificultam o cancelamento chamam-se padrões obscuros."
+  ],
+  "r": [
+   "Tema: padrões obscuros",
+   "Tema: direitos do consumidor"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b12-ot1",
+  "k": "xmx685sor1",
+  "s": "Vieses · otimismo",
+  "t": "A maioria acha que o futuro lhe vai correr melhor do que aos outros",
+  "b": "O viés do otimismo leva a sobrestimar as boas coisas que nos vão acontecer e a subestimar as más. A neurocientista Tali Sharot estima que afeta a maioria das pessoas.",
+  "p": "Ao planear, pergunta o que aconteceria a uma pessoa média na tua situação.",
+  "q": "O que é o viés do otimismo?",
+  "a": "A tendência para esperar mais coisas boas e menos más do que é provável.",
+  "x": null,
+  "d": [
+   "Sharot mostrou que atualizamos mais as crenças com boas notícias do que com más.",
+   "O viés aparece em várias culturas e idades.",
+   "Pessoas com depressão tendem a mostrar menos este viés."
+  ],
+  "r": [
+   "Livro: The Optimism Bias · Tali Sharot",
+   "Tema: crenças e evidência"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b12-ot2",
+  "k": "xmx685sor1",
+  "s": "Vieses · otimismo",
+  "t": "Quase ninguém espera divorciar-se",
+  "b": "Num estudo de 1993, recém-casados sabiam que muitos casamentos acabavam em divórcio, mas estimavam que o seu tinha quase nenhuma probabilidade de acabar.",
+  "p": "Usa as estatísticas gerais como ponto de partida para planos pessoais, sem dramatismo.",
+  "q": "O que mostrou o estudo com recém-casados sobre o divórcio?",
+  "a": "Que sabiam as taxas gerais, mas achavam que o seu risco era quase nulo.",
+  "x": null,
+  "d": [
+   "O estudo foi feito por Lynn Baker e Robert Emery.",
+   "O mesmo padrão aparece em saúde, acidentes e negócios.",
+   "Este otimismo pode levar a não fazer planos de proteção, como seguros ou acordos."
+  ],
+  "r": [
+   "Tema: visão de fora",
+   "Tema: planeamento financeiro"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b12-ot3",
+  "k": "xmx685sor1",
+  "s": "Vieses · otimismo",
+  "t": "Algum otimismo faz bem",
+  "b": "O otimismo está associado a mais persistência, melhor humor e, em alguns estudos, melhor saúde. O problema é quando leva a ignorar riscos reais.",
+  "p": "Mantém o otimismo nos objetivos e o realismo nos planos.",
+  "q": "Que vantagens se associam ao otimismo?",
+  "a": "Mais persistência, melhor humor e, em alguns estudos, melhor saúde.",
+  "x": null,
+  "d": [
+   "A psicóloga Gabriele Oettingen mostrou que só fantasiar com o sucesso pode reduzir o esforço.",
+   "Propõe juntar o desejo à análise dos obstáculos, num método chamado WOOP.",
+   "O otimismo realista, ou esperança com plano, parece a combinação mais útil."
+  ],
+  "r": [
+   "Livro: Rethinking Positive Thinking · Gabriele Oettingen",
+   "Tema: método WOOP"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b12-ot4",
+  "k": "xmx685sor1",
+  "s": "Vieses · otimismo",
+  "t": "Os empreendedores sobrestimam as hipóteses de sucesso",
+  "b": "Muitos empreendedores acham que as suas hipóteses de sucesso são muito superiores à média do setor. Sem este otimismo, poucos arriscariam.",
+  "p": "Antes de lançar um projeto, procura a taxa de sucesso de projetos semelhantes.",
+  "q": "Que viés é comum entre empreendedores?",
+  "a": "Sobrestimar as próprias hipóteses de sucesso.",
+  "x": null,
+  "d": [
+   "Kahneman considerava o otimismo dos empreendedores um motor do capitalismo.",
+   "A maioria das pequenas empresas novas fecha nos primeiros anos.",
+   "Conhecer a taxa de base não impede de arriscar, mas ajuda a preparar a sobrevivência."
+  ],
+  "r": [
+   "Livro: Pensar, Depressa e Devagar · Daniel Kahneman",
+   "Tema: taxa de base"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b12-em1",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · emoções",
+  "t": "Algumas emoções reconhecem-se em quase todas as culturas",
+  "b": "O psicólogo Paul Ekman defendeu que emoções como alegria, tristeza, medo, raiva, nojo e surpresa têm expressões faciais reconhecidas em todo o mundo. A ideia é hoje debatida.",
+  "p": "Repara como interpretas as expressões de pessoas de outras culturas.",
+  "q": "Que ideia defendeu Paul Ekman sobre as emoções?",
+  "a": "Que algumas emoções básicas têm expressões faciais universais.",
+  "x": null,
+  "d": [
+   "Ekman estudou povos da Papua-Nova Guiné com pouco contacto com o Ocidente.",
+   "Investigadores como Lisa Feldman Barrett defendem que as emoções são mais construídas e variáveis.",
+   "O contexto pesa muito: a mesma expressão pode significar coisas diferentes."
+  ],
+  "r": [
+   "Livro: How Emotions Are Made · Lisa Feldman Barrett",
+   "Tema: expressões faciais"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b12-em2",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · emoções",
+  "t": "Reinterpretar funciona melhor do que reprimir",
+  "b": "O psicólogo James Gross mostrou que reavaliar uma situação, vendo-a de outro ângulo, reduz a emoção negativa. Reprimir a expressão não reduz o que se sente e custa mais.",
+  "p": "Numa situação tensa, pergunta como a verias daqui a um ano.",
+  "q": "Que estratégia de regulação emocional tende a funcionar melhor do que a repressão?",
+  "a": "A reavaliação cognitiva.",
+  "x": null,
+  "d": [
+   "Reprimir pode aumentar a ativação fisiológica e prejudicar a memória da conversa.",
+   "A reavaliação não é negar o problema, mas mudar a interpretação.",
+   "Distanciar-se, por exemplo falando de si na terceira pessoa, também ajuda."
+  ],
+  "r": [
+   "Tema: regulação emocional",
+   "Livro: Chatter · Ethan Kross"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b12-em3",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · emoções",
+  "t": "Dar nomes precisos às emoções ajuda a geri-las",
+  "b": "Quem distingue frustração, desilusão e ansiedade, em vez de dizer só «sinto-me mal», tende a gerir melhor as emoções. Chama-se granularidade emocional.",
+  "p": "Em vez de «estou mal», tenta encontrar a palavra mais precisa para o que sentes.",
+  "q": "O que é a granularidade emocional?",
+  "a": "A capacidade de distinguir e nomear as emoções com precisão.",
+  "x": null,
+  "d": [
+   "O conceito foi estudado pela psicóloga Lisa Feldman Barrett.",
+   "Aprender mais palavras para emoções pode ajudar, incluindo de outras línguas.",
+   "Escrever sobre o que se sente ajuda a encontrar as palavras certas."
+  ],
+  "r": [
+   "Livro: How Emotions Are Made · Lisa Feldman Barrett",
+   "Tema: vocabulário emocional"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b12-em4",
+  "k": "xmx682h8sy",
+  "s": "Psicologia · emoções",
+  "t": "Respirar devagar acalma o corpo",
+  "b": "Expirar devagar ativa o sistema nervoso parassimpático, que reduz o ritmo cardíaco. Por isso a respiração lenta ajuda em momentos de ansiedade.",
+  "p": "Experimenta inspirar em quatro tempos e expirar em seis, durante um minuto.",
+  "q": "Porque ajuda a respiração lenta a acalmar?",
+  "a": "Porque a expiração lenta ativa o sistema nervoso parassimpático.",
+  "x": null,
+  "d": [
+   "O nervo vago participa nesta resposta.",
+   "Um estudo de 2023 da Universidade de Stanford comparou técnicas de respiração e encontrou benefícios no humor com expirações longas.",
+   "Não substitui tratamento em casos de ansiedade intensa, mas é uma ferramenta útil."
+  ],
+  "r": [
+   "Livro: Breath · James Nestor",
+   "Tema: nervo vago"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b12-rg1",
+  "k": "liv",
+  "s": "Range · David Epstein",
+  "t": "Tiger Woods especializou-se cedo; Roger Federer não",
+  "b": "Epstein contrapõe Tiger Woods, que treinou golfe desde bebé, a Roger Federer, que experimentou vários desportos antes de se dedicar ao ténis. A especialização precoce não é o único caminho.",
+  "p": "Se tens filhos, deixa-os experimentar várias atividades antes de escolherem uma.",
+  "q": "Que exemplo usa Epstein para mostrar um caminho diferente da especialização precoce?",
+  "a": "Roger Federer, que experimentou vários desportos antes do ténis.",
+  "x": null,
+  "d": [
+   "Federer jogou futebol, badminton, basquetebol e outros desportos em criança.",
+   "Estudos em vários desportos sugerem que muitos atletas de elite começaram por diversificar.",
+   "Epstein não diz que a especialização é sempre má, mas que é sobrevalorizada."
+  ],
+  "r": [
+   "Livro: Range · David Epstein",
+   "Livro: Peak · Anders Ericsson"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b12-rg2",
+  "k": "liv",
+  "s": "Range · David Epstein",
+  "t": "Há mundos que ensinam bem e mundos que enganam",
+  "b": "Epstein usa a distinção entre ambientes gentis, com regras claras e feedback rápido, como o xadrez, e ambientes perversos, com regras pouco claras e feedback tardio. A experiência ensina bem nos primeiros, mal nos segundos.",
+  "p": "Pergunta-te se a tua área dá feedback rápido e claro, ou lento e confuso.",
+  "q": "Que diferença há entre ambientes gentis e perversos?",
+  "a": "Os gentis têm regras claras e feedback rápido; os perversos, regras pouco claras e feedback tardio.",
+  "x": null,
+  "d": [
+   "Os termos vêm do psicólogo Robin Hogarth.",
+   "Em ambientes perversos, a intuição de especialistas pode ser pouco fiável.",
+   "Aí, ter uma visão ampla e ferramentas de várias áreas ajuda mais."
+  ],
+  "r": [
+   "Livro: Range · David Epstein",
+   "Tema: intuição de especialistas"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b12-rg3",
+  "k": "liv",
+  "s": "Range · David Epstein",
+  "t": "Os cientistas premiados costumam ter hobbies artísticos",
+  "b": "Epstein cita estudos segundo os quais cientistas premiados com o Nobel têm muito mais probabilidade de ter hobbies como música, pintura ou escrita do que os seus colegas.",
+  "p": "Mantém um interesse fora da tua área: pode alimentar ideias novas.",
+  "q": "Que característica é comum entre cientistas premiados, segundo os estudos citados por Epstein?",
+  "a": "Ter hobbies artísticos.",
+  "x": null,
+  "d": [
+   "Os estudos foram feitos por Robert Root-Bernstein e colegas.",
+   "As analogias entre áreas distantes ajudam a resolver problemas difíceis.",
+   "Kepler, por exemplo, usou analogias com a luz e o som para pensar nas órbitas."
+  ],
+  "r": [
+   "Livro: Range · David Epstein",
+   "Tema: pensamento analógico"
+  ],
+  "m": "range",
+  "ver": true
+ },
+ {
+  "id": "b12-rg4",
+  "k": "liv",
+  "s": "Range · David Epstein",
+  "t": "Mudar de rumo pode ser a melhor escolha",
+  "b": "Epstein defende que experimentar antes de escolher ajuda a encontrar o que encaixa connosco. Pessoas que mudam de área podem ganhar com a melhor correspondência entre o trabalho e quem são.",
+  "p": "Se pensas mudar de área, faz pequenas experiências antes de decidir.",
+  "q": "Porque pode ser vantajoso mudar de rumo, segundo Epstein?",
+  "a": "Porque ajuda a encontrar um trabalho que encaixa melhor connosco.",
+  "x": null,
+  "d": [
+   "Os economistas chamam a isto qualidade da correspondência.",
+   "Um estudo citado compara sistemas de ensino que obrigam a escolher cedo com outros que deixam experimentar.",
+   "Mudar tarde tem custos, mas também traz uma visão de várias áreas."
+  ],
+  "r": [
+   "Livro: Range · David Epstein",
+   "Livro: Designing Your Life · Burnett e Evans"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b12-md1",
+  "k": "cur",
+  "s": "Curiosidade · matemática do dia a dia",
+  "t": "Os preços acabados em 99 enganam o olho",
+  "b": "Um preço de 9,99 euros parece muito mais barato do que 10 euros, porque lemos primeiro o algarismo da esquerda. Chama-se efeito do algarismo da esquerda.",
+  "p": "Arredonda os preços para cima de cabeça quando comparas.",
+  "q": "Porque parecem os preços acabados em 99 mais baratos?",
+  "a": "Porque lemos primeiro o algarismo da esquerda.",
+  "x": null,
+  "d": [
+   "O efeito aparece até em carros usados, cujo preço cai quando o conta-quilómetros passa um milhar.",
+   "Algumas lojas de luxo evitam os 99 para parecer mais exclusivas.",
+   "Os preços redondos também parecem mais fáceis de pagar em compras emocionais."
+  ],
+  "r": [
+   "Tema: psicologia dos preços",
+   "Tema: marketing"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b12-md2",
+  "k": "cur",
+  "s": "Curiosidade · matemática do dia a dia",
+  "t": "Dois descontos de 20% não dão 40%",
+  "b": "Um desconto de 20% seguido de outro de 20% dá 36% no total, porque o segundo se aplica sobre o preço já reduzido.",
+  "p": "Calcula descontos sucessivos multiplicando: 0,8 vezes 0,8 é 0,64.",
+  "q": "Quanto dá um desconto de 20% seguido de outro de 20%?",
+  "a": "36% no total.",
+  "x": null,
+  "d": [
+   "O mesmo acontece com aumentos: dois aumentos de 10% dão 21%.",
+   "Multiplicar fatores é o método mais simples para descontos e aumentos sucessivos.",
+   "As lojas por vezes anunciam descontos acumulados de forma confusa."
+  ],
+  "r": [
+   "Tema: percentagens",
+   "Tema: juros compostos"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b12-md3",
+  "k": "cur",
+  "s": "Curiosidade · matemática do dia a dia",
+  "t": "Para comparar créditos, olha para a TAEG",
+  "b": "A taxa de juro não conta tudo: comissões e seguros também pesam. A TAEG, taxa anual de encargos efetiva global, junta tudo num número e permite comparar créditos.",
+  "p": "Ao pedir um crédito, compara sempre a TAEG e o montante total a pagar.",
+  "q": "Que indicador permite comparar o custo total de créditos?",
+  "a": "A TAEG.",
+  "x": null,
+  "d": [
+   "Os bancos são obrigados a indicar a TAEG na publicidade e nas propostas.",
+   "O Banco de Portugal publica limites máximos de TAEG para o crédito aos consumidores.",
+   "O montante total imputado ao consumidor mostra quanto vais pagar no fim."
+  ],
+  "r": [
+   "Tema: Portal do Cliente Bancário",
+   "Tema: crédito ao consumo"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b12-md4",
+  "k": "cur",
+  "s": "Curiosidade · matemática do dia a dia",
+  "t": "8% de 25 é igual a 25% de 8",
+  "b": "Uma percentagem de um número é igual à percentagem trocada: x% de y é igual a y% de x. Por isso 8% de 25 é o mesmo que 25% de 8, que é 2.",
+  "p": "Da próxima vez que tiveres de calcular uma percentagem difícil, troca os números.",
+  "q": "Quanto é 8% de 25?",
+  "a": "2, o mesmo que 25% de 8.",
+  "x": null,
+  "d": [
+   "Funciona porque ambos são o produto dos dois números a dividir por cem.",
+   "Para 10%, basta mover a vírgula uma casa para a esquerda.",
+   "Para 5%, calcula 10% e divide por dois."
+  ],
+  "r": [
+   "Tema: cálculo mental",
+   "Tema: percentagens"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b12-sm1",
+  "k": "cie",
+  "s": "Ciência · sono",
+  "t": "Uma sesta curta reanima sem estragar a noite",
+  "b": "Sestas de 10 a 20 minutos melhoram o alerta sem deixar aquela sensação pesada. Sestas longas entram em sono profundo e podem deixar-te mais cansado e dificultar o sono à noite.",
+  "p": "Se precisares de sesta, põe um alarme para 20 minutos e faz-la no início da tarde.",
+  "q": "Qual é a duração recomendada para uma sesta que reanima sem deixar cansaço?",
+  "a": "Cerca de 10 a 20 minutos.",
+  "x": null,
+  "d": [
+   "A sensação pesada depois de uma sesta longa chama-se inércia do sono.",
+   "A NASA estudou sestas curtas em pilotos e encontrou melhorias no desempenho.",
+   "Tomar um café pouco antes de uma sesta curta pode somar efeitos, porque a cafeína demora a atuar."
+  ],
+  "r": [
+   "Livro: Porque Dormimos · Matthew Walker",
+   "Tema: inércia do sono"
+  ],
+  "m": "sleep",
+  "ver": true
+ },
+ {
+  "id": "b12-sm2",
+  "k": "cie",
+  "s": "Ciência · sono",
+  "t": "Ficar acordado muitas horas afeta como o álcool",
+  "b": "Estudos mostraram que, depois de 17 a 19 horas acordado, o desempenho em testes desce para níveis semelhantes aos de alguém com álcool no sangue perto do limite legal.",
+  "p": "Não conduzas cansado: para e descansa.",
+  "q": "A que se compara o efeito de estar acordado 17 a 19 horas?",
+  "a": "Ao efeito de uma taxa de álcool perto do limite legal.",
+  "x": null,
+  "d": [
+   "O estudo de 2000, de Williamson e Feyer, comparou privação de sono e álcool.",
+   "A sonolência ao volante é uma causa importante de acidentes.",
+   "Microssonos de poucos segundos podem acontecer sem que a pessoa dê por isso."
+  ],
+  "r": [
+   "Tema: sonolência ao volante",
+   "Tema: privação de sono"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b12-sm3",
+  "k": "cie",
+  "s": "Ciência · sono",
+  "t": "Os golfinhos dormem com metade do cérebro",
+  "b": "Golfinhos e algumas aves dormem com um hemisfério do cérebro de cada vez. Assim continuam a nadar, a respirar e atentos aos predadores.",
+  "p": "Pensa nas soluções que a evolução encontrou para necessidades universais como o sono.",
+  "q": "Como dormem os golfinhos?",
+  "a": "Com metade do cérebro de cada vez.",
+  "x": null,
+  "d": [
+   "Os golfinhos precisam de subir à superfície para respirar, por isso não podem desligar-se totalmente.",
+   "Algumas aves dormem a voar desta forma, durante migrações longas.",
+   "Os humanos mostram algo parecido em versão fraca: dormimos pior na primeira noite num sítio novo."
+  ],
+  "r": [
+   "Tema: sono nos animais",
+   "Tema: efeito da primeira noite"
+  ],
+  "m": "shark",
+  "ver": true
+ },
+ {
+  "id": "b12-sm4",
+  "k": "cie",
+  "s": "Ciência · sono",
+  "t": "A paralisia do sono assusta, mas não é perigosa",
+  "b": "Ao acordar ou adormecer, algumas pessoas ficam conscientes mas sem conseguir mexer-se, por vezes com alucinações. É uma mistura entre o sono REM e a vigília.",
+  "p": "Se acontecer, lembra-te de que passa em segundos ou minutos; tenta mexer um dedo e respirar com calma.",
+  "q": "O que é a paralisia do sono?",
+  "a": "Ficar consciente sem conseguir mexer-se, ao adormecer ou acordar.",
+  "x": null,
+  "d": [
+   "No sono REM, o corpo fica paralisado para não representarmos os sonhos.",
+   "Muitas lendas de espíritos que se sentam no peito podem vir destas experiências.",
+   "Falta de sono e horários irregulares aumentam a probabilidade."
+  ],
+  "r": [
+   "Tema: sono REM",
+   "Tema: folclore e sono"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b12-op1",
+  "k": "cur",
+  "s": "Curiosidade · origens de palavras",
+  "t": "Em português, os dias da semana são números",
+  "b": "O português usa segunda-feira, terça-feira e assim por diante, em vez de nomes de deuses, como as outras línguas latinas. Atribui-se a mudança a São Martinho de Dume, no século VI.",
+  "p": "Repara como «segunda-feira» vem de «segunda feira», o segundo dia de festa da semana litúrgica.",
+  "q": "A quem se atribui a mudança dos nomes dos dias da semana em português?",
+  "a": "A São Martinho de Dume, no século VI.",
+  "x": null,
+  "d": [
+   "Martinho de Dume queria afastar os nomes de deuses pagãos, como Marte e Mercúrio.",
+   "Espanhol, francês e italiano mantiveram os nomes antigos: martes, mardi, martedì.",
+   "Sábado e domingo vêm do hebraico e do latim dominicus, dia do Senhor."
+  ],
+  "r": [
+   "Tema: Martinho de Dume",
+   "Tema: calendário"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b12-op2",
+  "k": "cur",
+  "s": "Curiosidade · origens de palavras",
+  "t": "«Portugal» vem de um porto romano",
+  "b": "O nome Portugal vem de Portus Cale, um povoado romano na foz do Douro, na zona do Porto e de Gaia. O condado formado na região deu nome ao país.",
+  "p": "Numa visita ao Porto, lembra-te de que a cidade deu nome ao país.",
+  "q": "De onde vem o nome «Portugal»?",
+  "a": "De Portus Cale, um povoado romano na foz do Douro.",
+  "x": null,
+  "d": [
+   "O Condado Portucalense foi entregue a D. Henrique de Borgonha no fim do século XI.",
+   "O filho, D. Afonso Henriques, tornou-se o primeiro rei de Portugal.",
+   "A origem exata de «Cale» é discutida pelos historiadores."
+  ],
+  "r": [
+   "Tema: Condado Portucalense",
+   "Tema: D. Afonso Henriques"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b12-op3",
+  "k": "cur",
+  "s": "Curiosidade · origens de palavras",
+  "t": "«Obrigado» quer dizer que ficas em dívida",
+  "b": "Quando dizes obrigado, estás a dizer que ficas obrigado para com a outra pessoa, ou seja, em dívida. Por isso uma mulher diz, tradicionalmente, obrigada.",
+  "p": "Repara no sentido da palavra da próxima vez que agradeceres.",
+  "q": "Que sentido original tem a palavra «obrigado»?",
+  "a": "Ficar em dívida ou obrigado para com alguém.",
+  "x": null,
+  "d": [
+   "Outras línguas agradecem de forma diferente: o espanhol gracias e o italiano grazie vêm de graça.",
+   "Em inglês, thank you vem de uma raiz ligada a pensar, lembrar-se de alguém.",
+   "A concordância obrigado ou obrigada segue a pessoa que agradece."
+  ],
+  "r": [
+   "Tema: etimologia portuguesa",
+   "Tema: cortesia"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b12-op4",
+  "k": "cur",
+  "s": "Curiosidade · origens de palavras",
+  "t": "O Brasil tem nome de árvore",
+  "b": "O nome Brasil vem do pau-brasil, uma árvore com madeira avermelhada, cor de brasa, usada para fazer tinta. Foi o primeiro grande produto explorado pelos portugueses na região.",
+  "p": "Procura imagens do pau-brasil e da sua madeira vermelha.",
+  "q": "De onde vem o nome «Brasil»?",
+  "a": "Do pau-brasil, árvore de madeira cor de brasa.",
+  "x": null,
+  "d": [
+   "Inicialmente, os portugueses chamaram à terra Ilha de Vera Cruz e depois Terra de Santa Cruz.",
+   "O pau-brasil foi tão explorado que hoje é uma espécie ameaçada.",
+   "A madeira é muito usada para fazer arcos de violino."
+  ],
+  "r": [
+   "Tema: pau-brasil",
+   "Tema: história do Brasil"
+  ],
+  "m": "sprout",
   "ver": true
  }
 ]

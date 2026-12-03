@@ -1,0 +1,706 @@
+[
+ {
+  "id": "b11-pm1",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · pânicos morais",
+  "t": "Um pânico moral transforma um grupo em ameaça",
+  "b": "O sociólogo Stanley Cohen descreveu em 1972 os pânicos morais: uma sociedade passa a ver um grupo ou comportamento como grande ameaça, e os media e as autoridades amplificam o medo.",
+  "p": "Perante um alarme social, pergunta quais são os números reais e quem ganha com o medo.",
+  "q": "Quem descreveu o conceito de pânico moral?",
+  "a": "O sociólogo Stanley Cohen, em 1972.",
+  "x": null,
+  "d": [
+   "Cohen estudou o alarme sobre os confrontos entre grupos de jovens mods e rockers no Reino Unido, nos anos 1960.",
+   "Os pânicos morais costumam ter um bode expiatório, a que Cohen chamou demónios populares.",
+   "Muitos passam depressa, mas podem deixar leis e preconceitos."
+  ],
+  "r": [
+   "Livro: Folk Devils and Moral Panics · Stanley Cohen",
+   "Tema: bodes expiatórios"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b11-pm2",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · pânicos morais",
+  "t": "A banda desenhada já foi acusada de criar delinquentes",
+  "b": "Em 1954, o psiquiatra Fredric Wertham publicou um livro a acusar a banda desenhada de corromper os jovens. Houve audições no Senado americano e a indústria criou um código de censura.",
+  "p": "Lembra-te deste caso quando uma nova forma de entretenimento for acusada de todos os males.",
+  "q": "Que forma de entretenimento foi acusada nos anos 1950 de corromper os jovens?",
+  "a": "A banda desenhada.",
+  "x": null,
+  "d": [
+   "O livro chamava-se Seduction of the Innocent, a sedução dos inocentes.",
+   "Décadas depois, investigadores mostraram que Wertham manipulou e exagerou dados.",
+   "O código de censura da banda desenhada durou, com mudanças, até ao início do século XXI."
+  ],
+  "r": [
+   "Tema: censura",
+   "Tema: história da banda desenhada"
+  ],
+  "m": "book",
+  "ver": true
+ },
+ {
+  "id": "b11-pm3",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · pânicos morais",
+  "t": "O pânico satânico dos anos 1980 não tinha base",
+  "b": "Nos anos 1980, nos EUA, espalhou-se o medo de rituais satânicos em creches. Houve julgamentos longos, mas investigações não encontraram provas destas redes.",
+  "p": "Desconfia de alegações extraordinárias baseadas só em testemunhos obtidos com perguntas sugestivas.",
+  "q": "Que provas foram encontradas das redes satânicas nas creches dos anos 1980?",
+  "a": "Nenhuma, apesar de investigações e julgamentos.",
+  "x": null,
+  "d": [
+   "O julgamento McMartin, na Califórnia, durou vários anos e terminou sem condenações.",
+   "Muitas acusações vieram de entrevistas a crianças com perguntas muito sugestivas.",
+   "O caso influenciou as regras sobre como entrevistar crianças."
+  ],
+  "r": [
+   "Tema: entrevistas a crianças",
+   "Tema: falsas memórias"
+  ],
+  "m": "fence",
+  "ver": true
+ },
+ {
+  "id": "b11-pm4",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · pânicos morais",
+  "t": "Cada nova tecnologia já foi acusada de estragar os jovens",
+  "b": "Os romances, o rádio, a televisão, os videojogos e as redes sociais foram, cada um a seu tempo, acusados de prejudicar os jovens. Alguns riscos eram reais, outros exagerados.",
+  "p": "Ao avaliar uma nova tecnologia, procura estudos sérios e não só manchetes.",
+  "q": "Que padrão se repete com as novas tecnologias?",
+  "a": "São acusadas de prejudicar os jovens, umas vezes com razão, outras com exagero.",
+  "x": null,
+  "d": [
+   "No século XVIII, criticava-se a leitura de romances por raparigas como perigosa.",
+   "A investigação sobre videojogos e violência encontrou, em geral, efeitos pequenos ou nulos.",
+   "Sobre as redes sociais, os investigadores continuam a debater a dimensão dos efeitos na saúde mental."
+  ],
+  "r": [
+   "Tema: tecnologia e juventude",
+   "Livro: The Anxious Generation · Jonathan Haidt"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b11-as1",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · conformidade",
+  "t": "Muita gente nega o que vê para acompanhar o grupo",
+  "b": "Nas experiências de Solomon Asch, nos anos 1950, participantes comparavam o comprimento de linhas. Quando os outros, combinados, davam respostas erradas, muitos participantes acompanhavam-nos.",
+  "p": "Numa reunião, dá a tua opinião antes de ouvir a dos outros.",
+  "q": "O que mostraram as experiências de Asch?",
+  "a": "Que muitas pessoas dão respostas erradas para acompanhar o grupo.",
+  "x": null,
+  "d": [
+   "Cerca de três quartos dos participantes acompanharam o grupo pelo menos uma vez.",
+   "Cerca de um terço das respostas foi conforme ao grupo errado.",
+   "Os outros membros eram atores que davam respostas erradas de propósito."
+  ],
+  "r": [
+   "Tema: Solomon Asch",
+   "Tema: pressão social"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b11-as2",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · conformidade",
+  "t": "Basta um aliado para resistir ao grupo",
+  "b": "Quando havia na sala uma única pessoa que dava a resposta certa, a conformidade nas experiências de Asch caía muito. Não estar sozinho dá coragem.",
+  "p": "Se discordas numa reunião, procura apoio antes, ou apoia quem discorda.",
+  "q": "Que efeito tinha um aliado nas experiências de Asch?",
+  "a": "Reduzia muito a conformidade.",
+  "x": null,
+  "d": [
+   "O aliado nem precisava de concordar com o participante, bastava discordar do grupo.",
+   "Isto ajuda a perceber a importância das vozes dissidentes nas organizações.",
+   "Proteger quem discorda pode evitar decisões erradas em grupo."
+  ],
+  "r": [
+   "Tema: pensamento de grupo",
+   "Livro: Rebel Ideas · Matthew Syed"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b11-as3",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · conformidade",
+  "t": "Responder em privado reduz a pressão do grupo",
+  "b": "Quando os participantes escreviam a resposta em vez de a dizer em voz alta, a conformidade diminuía bastante. A pressão vem sobretudo de ser visto a discordar.",
+  "p": "Em decisões de equipa, usa votação anónima antes da discussão.",
+  "q": "Como se reduzia a conformidade nas variações da experiência de Asch?",
+  "a": "Deixando os participantes responder em privado.",
+  "x": null,
+  "d": [
+   "Isto sugere que muitos sabiam a resposta certa, mas não queriam parecer diferentes.",
+   "Técnicas como o método Delphi usam respostas anónimas para evitar este efeito.",
+   "A conformidade pública nem sempre muda a opinião privada."
+  ],
+  "r": [
+   "Tema: método Delphi",
+   "Tema: votação anónima"
+  ],
+  "m": "votes",
+  "ver": true
+ },
+ {
+  "id": "b11-as4",
+  "k": "xmx685rf2c",
+  "s": "Verdade partilhada · conformidade",
+  "t": "A conformidade varia entre culturas",
+  "b": "Repetições da experiência em vários países mostraram níveis de conformidade diferentes, em geral maiores em culturas mais coletivistas. Também diminuiu nos EUA ao longo do tempo.",
+  "p": "Repara como a cultura em que vives influencia a facilidade com que discordas.",
+  "q": "Que fator cultural se associa a mais conformidade nas experiências de Asch?",
+  "a": "O coletivismo.",
+  "x": null,
+  "d": [
+   "Uma meta-análise de 1996 reuniu mais de cem estudos baseados no modelo de Asch.",
+   "A conformidade também pode ser uma forma de manter a harmonia, não só fraqueza.",
+   "Os resultados dependem muito de como as experiências são feitas."
+  ],
+  "r": [
+   "Tema: psicologia transcultural",
+   "Tema: coletivismo e individualismo"
+  ],
+  "m": "range",
+  "ver": true
+ },
+ {
+  "id": "b11-id1",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · identificações",
+  "t": "Um psicólogo foi acusado porque estava na televisão",
+  "b": "O psicólogo australiano Donald Thomson foi acusado de violação porque a vítima o descreveu ao pormenor. Ele estava a dar uma entrevista em direto na televisão à hora do crime, e a vítima vira-o no ecrã.",
+  "p": "Lembra-te de que um rosto familiar pode ser associado à memória errada.",
+  "q": "Porque foi Donald Thomson identificado como suspeito?",
+  "a": "Porque a vítima o tinha visto na televisão, e misturou o seu rosto com a memória do agressor.",
+  "x": null,
+  "d": [
+   "Ironicamente, Thomson estava a falar sobre a memória das testemunhas.",
+   "O caso é um exemplo de transferência inconsciente: atribuir um rosto conhecido ao contexto errado.",
+   "O álibi não podia ser mais sólido, porque havia milhares de testemunhas."
+  ],
+  "r": [
+   "Tema: transferência inconsciente",
+   "Livro: Eyewitness Testimony · Elizabeth Loftus"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b11-id2",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · identificações",
+  "t": "Reconhecemos pior rostos de outras origens",
+  "b": "Em média, as pessoas reconhecem com mais precisão rostos do seu próprio grupo étnico do que de outros. Chama-se efeito de outra raça e afeta as identificações de suspeitos.",
+  "p": "Se fores testemunha, diz o grau de certeza com honestidade.",
+  "q": "O que é o efeito de outra raça?",
+  "a": "A tendência para reconhecer pior rostos de grupos étnicos diferentes do nosso.",
+  "x": null,
+  "d": [
+   "O efeito parece depender sobretudo da experiência: quem convive mais com outros grupos mostra menos.",
+   "É uma das razões apontadas para identificações erradas em casos judiciais.",
+   "Não tem a ver com preconceito consciente, mas com a forma como aprendemos a distinguir rostos."
+  ],
+  "r": [
+   "Tema: reconhecimento facial",
+   "Tema: identificações erradas"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b11-id3",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · identificações",
+  "t": "Quem conduz o reconhecimento não deve saber quem é o suspeito",
+  "b": "Se o agente que mostra os rostos sabe quem é o suspeito, pode, sem querer, dar pistas. Reconhecimentos conduzidos às cegas reduzem este risco.",
+  "p": "Repara como pequenas pistas involuntárias podem influenciar respostas, também noutros contextos.",
+  "q": "Porque se recomenda que o reconhecimento de suspeitos seja feito às cegas?",
+  "a": "Para que quem o conduz não dê pistas involuntárias.",
+  "x": null,
+  "d": [
+   "É o mesmo princípio dos ensaios clínicos em dupla ocultação.",
+   "Um gesto, uma pausa ou um comentário podem influenciar a escolha.",
+   "O caso do cavalo Hans, que parecia contar, mostrou como pistas involuntárias enganam."
+  ],
+  "r": [
+   "Tema: cavalo Hans",
+   "Tema: dupla ocultação"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b11-id4",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · identificações",
+  "t": "Avisar que o suspeito pode não estar lá reduz erros",
+  "b": "Quando a testemunha é avisada de que o culpado pode não estar entre os rostos mostrados, escolhe menos inocentes. Sem esse aviso, tende a escolher quem se parece mais.",
+  "p": "Em qualquer escolha forçada, lembra-te de que «nenhum destes» pode ser a resposta certa.",
+  "q": "Que instrução reduz identificações erradas num reconhecimento?",
+  "a": "Avisar que o suspeito pode não estar presente.",
+  "x": null,
+  "d": [
+   "As testemunhas tendem a comparar os rostos entre si e a escolher o mais parecido.",
+   "Mostrar os rostos um de cada vez, e não todos juntos, é outra técnica estudada.",
+   "Muitas polícias adotaram estas recomendações depois de casos de erro judicial."
+  ],
+  "r": [
+   "Tema: reconhecimento sequencial",
+   "Tema: erros judiciais"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b11-ru1",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · rumores",
+  "t": "Um rumor espalha-se com importância e ambiguidade",
+  "b": "Gordon Allport e Leo Postman propuseram em 1947 que um rumor se espalha mais quando o tema é importante e a informação é ambígua. Sem uma das duas, morre.",
+  "p": "Numa crise, procura e partilha informação clara de fontes oficiais.",
+  "q": "Que dois fatores, segundo Allport e Postman, fazem um rumor espalhar-se?",
+  "a": "A importância do tema e a ambiguidade da informação.",
+  "x": null,
+  "d": [
+   "O livro chamava-se The Psychology of Rumor.",
+   "Por isso os rumores multiplicam-se em catástrofes e epidemias, quando há medo e pouca informação.",
+   "Informar cedo e com clareza é a melhor forma de reduzir rumores."
+  ],
+  "r": [
+   "Tema: comunicação de crise",
+   "Tema: Gordon Allport"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b11-ru2",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · rumores",
+  "t": "As notícias falsas espalham-se mais depressa do que as verdadeiras",
+  "b": "Um estudo do MIT de 2018 analisou anos de publicações no Twitter e concluiu que as notícias falsas eram partilhadas mais e mais depressa do que as verdadeiras. A novidade e a surpresa ajudavam.",
+  "p": "Antes de partilhar algo surpreendente, espera e confirma.",
+  "q": "O que concluiu o estudo do MIT de 2018 sobre notícias falsas?",
+  "a": "Que se espalhavam mais e mais depressa do que as verdadeiras.",
+  "x": null,
+  "d": [
+   "As notícias falsas tinham cerca de 70% mais probabilidade de ser partilhadas.",
+   "O efeito vinha sobretudo de pessoas, não de contas automáticas.",
+   "As notícias falsas despertavam mais surpresa e nojo; as verdadeiras, mais tristeza e confiança."
+  ],
+  "r": [
+   "Tema: desinformação",
+   "Tema: redes sociais"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b11-ru3",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · rumores",
+  "t": "Para desmentir, começa pela verdade",
+  "b": "Repetir um mito para o desmentir pode reforçá-lo. O linguista George Lakoff sugere a sanduíche da verdade: começar pelo facto, referir o mito brevemente e terminar com o facto.",
+  "p": "Quando corrigires alguém, diz primeiro o que é verdade, não o que é falso.",
+  "q": "O que é a sanduíche da verdade?",
+  "a": "Começar e terminar com o facto, referindo o mito só brevemente no meio.",
+  "x": null,
+  "d": [
+   "A repetição torna as afirmações mais familiares, e o familiar parece verdadeiro.",
+   "Investigação mais recente sugere que desmentir raramente reforça o mito, mas a ordem ainda ajuda.",
+   "Dar uma explicação alternativa ajuda a substituir a ideia errada."
+  ],
+  "r": [
+   "Livro: The Debunking Handbook · Cook e Lewandowsky",
+   "Tema: George Lakoff"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b11-ru4",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · rumores",
+  "t": "Conhecer as técnicas de manipulação vacina contra elas",
+  "b": "A ideia de inoculação psicológica é mostrar às pessoas, antes, as técnicas usadas na desinformação. Assim reconhecem-nas quando aparecem.",
+  "p": "Aprende as técnicas comuns: falsos dilemas, ataques pessoais, apelos ao medo e falsos especialistas.",
+  "q": "O que é a inoculação psicológica contra a desinformação?",
+  "a": "Expor as pessoas antecipadamente às técnicas de manipulação, para as reconhecerem.",
+  "x": null,
+  "d": [
+   "Investigadores da Universidade de Cambridge criaram jogos, como o Bad News, para treinar esta capacidade.",
+   "Vídeos curtos sobre técnicas de manipulação foram testados com milhões de utilizadores do YouTube.",
+   "O efeito existe, mas tende a diminuir com o tempo, como uma vacina que precisa de reforço."
+  ],
+  "r": [
+   "Livro: Foolproof · Sander van der Linden",
+   "Tema: literacia mediática"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b11-af1",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · avaliar fontes",
+  "t": "Os verificadores de factos saem logo da página",
+  "b": "Num estudo de Stanford, verificadores de factos profissionais avaliavam sites muito melhor do que historiadores e estudantes. O segredo: abriam outros separadores para ver o que diziam outras fontes sobre aquele site.",
+  "p": "Antes de confiar num site desconhecido, pesquisa o nome dele noutro separador.",
+  "q": "Que técnica usavam os verificadores de factos no estudo de Stanford?",
+  "a": "A leitura lateral: procurar noutras fontes o que se diz sobre o site.",
+  "x": null,
+  "d": [
+   "Os historiadores e estudantes liam o site com atenção, mas eram enganados por aparências profissionais.",
+   "Chama-se leitura lateral, por oposição a ler de cima a baixo.",
+   "Um design cuidado ou um domínio .org não garantem fiabilidade."
+  ],
+  "r": [
+   "Tema: leitura lateral",
+   "Tema: literacia mediática"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b11-af2",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · avaliar fontes",
+  "t": "Quatro passos para verificar uma informação",
+  "b": "O método SIFT, proposto por Mike Caulfield, resume a verificação em quatro passos: parar, investigar a fonte, procurar melhor cobertura e encontrar a origem da afirmação.",
+  "p": "Usa os quatro passos da próxima vez que algo te indignar online.",
+  "q": "Quais são os quatro passos do método SIFT?",
+  "a": "Parar, investigar a fonte, procurar melhor cobertura e encontrar a origem.",
+  "x": null,
+  "d": [
+   "O primeiro passo, parar, é o mais importante: emoções fortes levam a partilhar sem pensar.",
+   "Encontrar a origem permite ver se a citação ou imagem foi tirada de contexto.",
+   "O método foi pensado para ser rápido, em poucos minutos."
+  ],
+  "r": [
+   "Tema: verificação de factos",
+   "Tema: Mike Caulfield"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b11-af3",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · avaliar fontes",
+  "t": "Uma imagem pode ser verdadeira e a legenda falsa",
+  "b": "Muitas imagens virais são reais, mas de outro sítio ou de outra época. A pesquisa inversa de imagens mostra onde a imagem apareceu primeiro.",
+  "p": "Faz uma pesquisa inversa a uma imagem viral antes de a partilhar.",
+  "q": "Como se pode descobrir onde uma imagem apareceu primeiro?",
+  "a": "Com a pesquisa inversa de imagens.",
+  "x": null,
+  "d": [
+   "Ferramentas como o Google Lens e o TinEye permitem a pesquisa inversa.",
+   "Em catástrofes, circulam muitas vezes fotos de outros acontecimentos.",
+   "Com a inteligência artificial, também há imagens totalmente criadas, o que exige mais cuidado."
+  ],
+  "r": [
+   "Tema: imagens geradas por IA",
+   "Tema: pesquisa inversa"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b11-af4",
+  "k": "xmx685rwn8",
+  "s": "Testemunho · avaliar fontes",
+  "t": "Em Portugal há verificadores de factos profissionais",
+  "b": "Projetos como o Polígrafo e secções de verificação em jornais analisam afirmações virais e de políticos, explicando as fontes. Fazem parte de redes internacionais com regras de transparência.",
+  "p": "Quando vires uma afirmação duvidosa, procura se já foi verificada.",
+  "q": "Que tipo de projetos verificam afirmações virais em Portugal?",
+  "a": "Projetos de verificação de factos, como o Polígrafo.",
+  "x": null,
+  "d": [
+   "A Rede Internacional de Verificação de Factos tem um código de princípios, incluindo apartidarismo e transparência.",
+   "Os verificadores mostram as fontes, para qualquer pessoa poder confirmar.",
+   "Nenhum verificador é infalível; comparar várias fontes continua a ser útil."
+  ],
+  "r": [
+   "Tema: verificação de factos",
+   "Tema: International Fact-Checking Network"
+  ],
+  "m": "target",
+  "ver": true
+ },
+ {
+  "id": "b11-cm1",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · citações",
+  "t": "Einstein não disse que loucura é repetir e esperar resultados diferentes",
+  "b": "A frase sobre a insanidade ser fazer sempre o mesmo e esperar resultados diferentes é muitas vezes atribuída a Einstein. Não há registo de que a tenha dito; aparece em textos dos anos 1980.",
+  "p": "Antes de partilhar uma citação famosa, pesquisa a fonte original.",
+  "q": "Einstein disse a frase sobre a insanidade e os resultados diferentes?",
+  "a": "Não há registo disso.",
+  "x": null,
+  "d": [
+   "Uma das primeiras versões aparece em material dos Narcóticos Anónimos, de 1981.",
+   "Citações ganham autoridade quando atribuídas a pessoas famosas.",
+   "Sites como o Quote Investigator investigam a origem de citações."
+  ],
+  "r": [
+   "Tema: Quote Investigator",
+   "Tema: citações apócrifas"
+  ],
+  "m": "hat",
+  "ver": true
+ },
+ {
+  "id": "b11-cm2",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · citações",
+  "t": "Voltaire não escreveu «discordo do que dizes, mas defenderei até à morte o teu direito de o dizer»",
+  "b": "A frase foi escrita em 1906 pela biógrafa Evelyn Beatrice Hall, para resumir a atitude de Voltaire. Com o tempo, passou a ser citada como dele.",
+  "p": "Repara que um resumo de uma ideia pode ser confundido com uma citação.",
+  "q": "Quem escreveu a frase atribuída a Voltaire sobre defender o direito de dizer?",
+  "a": "A biógrafa Evelyn Beatrice Hall, em 1906.",
+  "x": null,
+  "d": [
+   "Hall escreveu sob o pseudónimo S. G. Tallentyre.",
+   "A frase resume bem a defesa da liberdade de expressão associada a Voltaire.",
+   "Mais tarde, a própria Hall esclareceu que a frase era sua."
+  ],
+  "r": [
+   "Tema: liberdade de expressão",
+   "Tema: Voltaire"
+  ],
+  "m": "mail",
+  "ver": true
+ },
+ {
+  "id": "b11-cm3",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · citações",
+  "t": "Darwin não disse que sobrevive o mais adaptável à mudança",
+  "b": "A frase «não é o mais forte que sobrevive, mas o mais adaptável à mudança» é atribuída a Darwin. Vem de um professor de gestão, Leon Megginson, num discurso de 1963.",
+  "p": "Desconfia de citações de cientistas que parecem frases de gestão.",
+  "q": "Quem é o autor da frase sobre o mais adaptável à mudança?",
+  "a": "Leon Megginson, professor de gestão, em 1963.",
+  "x": null,
+  "d": [
+   "Megginson parafraseou a sua interpretação de Darwin.",
+   "A frase até foi gravada no chão da Academia de Ciências da Califórnia, que depois a retirou.",
+   "Na teoria de Darwin, sobreviver não chega: o que conta é reproduzir-se."
+  ],
+  "r": [
+   "Livro: A Origem das Espécies · Charles Darwin",
+   "Tema: citações mal atribuídas"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b11-cm4",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · citações",
+  "t": "Gandhi não disse «sê a mudança que queres ver no mundo»",
+  "b": "Não há registo desta frase nos escritos de Gandhi. Ele escreveu algo parecido, mas mais longo, sobre como mudar a si próprio muda a atitude do mundo.",
+  "p": "Quando encontrares uma citação curta e perfeita, desconfia: as reais costumam ser mais longas.",
+  "q": "Gandhi escreveu a frase «sê a mudança que queres ver no mundo»?",
+  "a": "Não, é uma versão simplificada de uma ideia sua.",
+  "x": null,
+  "d": [
+   "A versão curta terá surgido nos anos 1970.",
+   "Simplificar citações torna-as mais partilháveis, mas pode mudar o sentido.",
+   "O mesmo acontece com muitas frases atribuídas a Buda, Lincoln ou Churchill."
+  ],
+  "r": [
+   "Tema: citações simplificadas",
+   "Tema: Mahatma Gandhi"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b11-pf1",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · previsões",
+  "t": "Não há prova de que o presidente da IBM previu só cinco computadores",
+  "b": "A frase «há mercado mundial para talvez cinco computadores», atribuída a Thomas Watson, da IBM, em 1943, não tem fonte fiável. Mesmo assim, repete-se como exemplo de má previsão.",
+  "p": "Antes de usar uma previsão falhada como exemplo, confirma se foi mesmo feita.",
+  "q": "Thomas Watson disse que haveria mercado para cinco computadores?",
+  "a": "Não há fonte fiável para essa frase.",
+  "x": null,
+  "d": [
+   "A frase pode vir de uma interpretação errada de comentários sobre um modelo específico de computador.",
+   "Muitas previsões falhadas famosas são apócrifas ou tiradas de contexto.",
+   "As previsões verdadeiramente falhadas já são lição suficiente."
+  ],
+  "r": [
+   "Tema: IBM",
+   "Tema: citações apócrifas"
+  ],
+  "m": "bug",
+  "ver": true
+ },
+ {
+  "id": "b11-pf2",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · previsões",
+  "t": "A Decca recusou os Beatles",
+  "b": "Em 1962, a editora Decca fez uma audição aos Beatles e recusou-os. Segundo o relato de Brian Epstein, disseram-lhe que os grupos de guitarras estavam a passar de moda.",
+  "p": "Lembra-te de que rejeições também fazem parte das histórias de sucesso.",
+  "q": "Que editora recusou os Beatles em 1962?",
+  "a": "A Decca.",
+  "x": null,
+  "d": [
+   "Os Beatles assinaram depois com a Parlophone, da EMI.",
+   "A Decca contratou os Brian Poole and the Tremeloes, que eram de perto de Londres.",
+   "Mais tarde, a Decca contratou os Rolling Stones, por recomendação de George Harrison."
+  ],
+  "r": [
+   "Tema: história da música pop",
+   "Tema: avaliar talento"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b11-pf3",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · previsões",
+  "t": "Um economista famoso disse que a bolsa estava num patamar alto permanente",
+  "b": "Em outubro de 1929, dias antes do crash, o economista Irving Fisher disse que as ações tinham atingido um patamar permanentemente alto. A bolsa caiu e Fisher perdeu grande parte da fortuna.",
+  "p": "Desconfia de quem garante que os preços nunca vão cair.",
+  "q": "Que previsão famosa fez Irving Fisher em 1929?",
+  "a": "Que as ações tinham atingido um patamar permanentemente alto.",
+  "x": null,
+  "d": [
+   "Fisher era um dos economistas mais respeitados do seu tempo e fez contributos importantes.",
+   "O crash de 1929 deu início à Grande Depressão.",
+   "O caso mostra que até especialistas erram nas previsões de mercados."
+  ],
+  "r": [
+   "Tema: crash de 1929",
+   "Livro: A Psicologia do Dinheiro · Morgan Housel"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b11-pf4",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · previsões",
+  "t": "A Blockbuster teve a oportunidade de comprar a Netflix",
+  "b": "Em 2000, os fundadores da Netflix propuseram vender a empresa à Blockbuster por cerca de 50 milhões de dólares. A Blockbuster recusou. Uma década depois, abriu falência.",
+  "p": "Pergunta-te que novidade no teu setor estás a desvalorizar.",
+  "q": "Que proposta recusou a Blockbuster em 2000?",
+  "a": "Comprar a Netflix por cerca de 50 milhões de dólares.",
+  "x": null,
+  "d": [
+   "Na altura, a Netflix alugava DVD por correio e perdia dinheiro.",
+   "A Blockbuster ganhava muito com as multas por atraso, que a Netflix não cobrava.",
+   "Clayton Christensen chamou a estes casos inovação disruptiva."
+  ],
+  "r": [
+   "Livro: O Dilema da Inovação · Clayton Christensen",
+   "Livro: No Rules Rules · Reed Hastings"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b11-eg1",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · engenharia",
+  "t": "A ponte de Tacoma dançou até cair",
+  "b": "Em 1940, a ponte de Tacoma Narrows, nos EUA, começou a oscilar com o vento e acabou por ruir, quatro meses depois de abrir. O colapso foi filmado.",
+  "p": "Procura o vídeo do colapso: é uma lição de física.",
+  "q": "Porque caiu a ponte de Tacoma Narrows?",
+  "a": "Por oscilações provocadas pelo vento, num fenómeno aerodinâmico.",
+  "x": null,
+  "d": [
+   "O único morto foi um cão que ficou num carro abandonado na ponte.",
+   "A causa é muitas vezes explicada como ressonância, mas os engenheiros falam de um efeito chamado flutter aeroelástico.",
+   "O desastre mudou a forma de projetar pontes suspensas, com testes em túnel de vento."
+  ],
+  "r": [
+   "Tema: aerodinâmica",
+   "Tema: pontes suspensas"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b11-eg2",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · engenharia",
+  "t": "Uma sonda perdeu-se por confusão entre unidades",
+  "b": "Em 1999, a sonda Mars Climate Orbiter perdeu-se em Marte porque uma equipa usou unidades imperiais e outra métricas. A sonda aproximou-se demasiado do planeta.",
+  "p": "Num projeto em equipa, combina as unidades e os formatos logo no início.",
+  "q": "Porque se perdeu a Mars Climate Orbiter?",
+  "a": "Porque uma equipa usou unidades imperiais e outra métricas.",
+  "x": null,
+  "d": [
+   "A sonda custou mais de cem milhões de dólares.",
+   "Havia sinais de que a trajetória estava errada, mas não foram levados a sério a tempo.",
+   "O caso é usado para ensinar a importância da verificação e da comunicação entre equipas."
+  ],
+  "r": [
+   "Tema: sistema métrico",
+   "Tema: gestão de projetos"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b11-eg3",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · engenharia",
+  "t": "O telescópio Hubble foi lançado com o espelho errado",
+  "b": "Depois do lançamento em 1990, percebeu-se que o espelho principal do Hubble tinha um erro de forma de uma fração da espessura de um cabelo. As imagens saíam desfocadas.",
+  "p": "Lembra-te de que um erro minúsculo pode ter grandes efeitos.",
+  "q": "Que problema tinha o telescópio Hubble quando foi lançado?",
+  "a": "Um erro de forma no espelho principal que desfocava as imagens.",
+  "x": null,
+  "d": [
+   "O erro resultou de um instrumento de teste mal montado durante o fabrico.",
+   "Em 1993, astronautas instalaram ópticas corretivas, como uns óculos para o telescópio.",
+   "Depois da reparação, o Hubble tornou-se um dos instrumentos científicos mais produtivos de sempre."
+  ],
+  "r": [
+   "Tema: telescópio Hubble",
+   "Tema: controlo de qualidade"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b11-eg4",
+  "k": "xmx685s95w",
+  "s": "Erros famosos · engenharia",
+  "t": "A queda da ponte de Entre-os-Rios mudou a inspeção de pontes em Portugal",
+  "b": "Em março de 2001, a ponte Hintze Ribeiro, em Entre-os-Rios, ruiu sobre o Douro e caiu um autocarro e carros. Morreram 59 pessoas.",
+  "p": "Repara que a manutenção invisível é tão importante como a construção.",
+  "q": "Quantas pessoas morreram na queda da ponte de Entre-os-Rios?",
+  "a": "59.",
+  "x": null,
+  "d": [
+   "A erosão do leito do rio, agravada pela extração de areia, enfraqueceu um pilar.",
+   "O ministro do Equipamento Social, Jorge Coelho, demitiu-se na noite do acidente.",
+   "O acidente levou a inspeções mais rigorosas às pontes em todo o país."
+  ],
+  "r": [
+   "Tema: inspeção de infraestruturas",
+   "Tema: extração de areia"
+  ],
+  "m": "quake",
+  "ver": true
+ }
+]

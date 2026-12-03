@@ -1,0 +1,706 @@
+[
+ {
+  "id": "b05-ma1",
+  "k": "liv",
+  "s": "Meditações · Marco Aurélio",
+  "t": "As Meditações eram um diário que nunca devia ser lido",
+  "b": "Marco Aurélio, imperador romano, escreveu as Meditações só para si, em grego, muitas vezes durante campanhas militares. Eram exercícios para se lembrar de como queria viver.",
+  "p": "Escreve três linhas por noite sobre como agiste e como gostavas de ter agido.",
+  "q": "Para quem escreveu Marco Aurélio as Meditações?",
+  "a": "Para si próprio.",
+  "x": null,
+  "d": [
+   "O título original em grego significa algo como «Para si mesmo».",
+   "Marco Aurélio governou de 161 a 180 d.C. e foi o último dos chamados cinco bons imperadores.",
+   "O texto repete muitas ideias, como quem treina, o que mostra que era um caderno de prática e não um livro."
+  ],
+  "r": [
+   "Livro: Cartas a Lucílio · Séneca",
+   "Livro: Como Pensar como um Imperador Romano · Donald Robertson"
+  ],
+  "m": "board",
+  "ver": true
+ },
+ {
+  "id": "b05-ma2",
+  "k": "liv",
+  "s": "Meditações · Marco Aurélio",
+  "t": "Prepara-te de manhã para as pessoas difíceis",
+  "b": "Marco Aurélio começava o dia a lembrar-se de que ia encontrar pessoas intrometidas, ingratas e arrogantes. Assim não se surpreendia, e lembrava-se de que eram como ele, capazes de errar.",
+  "p": "De manhã, imagina uma situação difícil do dia e decide como queres reagir.",
+  "q": "Que exercício fazia Marco Aurélio de manhã?",
+  "a": "Lembrava-se de que ia encontrar pessoas difíceis e preparava a sua reação.",
+  "x": null,
+  "d": [
+   "Os estoicos chamavam a esta preparação premeditação dos males.",
+   "A ideia não é pessimismo, mas reduzir a surpresa e a raiva.",
+   "Marco Aurélio acrescentava que ninguém o podia prejudicar de verdade sem o seu consentimento interior."
+  ],
+  "r": [
+   "Livro: Manual · Epicteto",
+   "Tema: premeditação dos males"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b05-ma3",
+  "k": "liv",
+  "s": "Meditações · Marco Aurélio",
+  "t": "Olha a tua vida de cima",
+  "b": "Marco Aurélio imaginava ver o mundo do alto: cidades, guerras, festas, tudo pequeno e passageiro. A vista de cima ajudava-o a pôr os problemas em perspetiva.",
+  "p": "Quando um problema parecer enorme, imagina-o visto de um avião ou do espaço.",
+  "q": "O que é o exercício da vista de cima?",
+  "a": "Imaginar o mundo visto do alto para relativizar os problemas.",
+  "x": null,
+  "d": [
+   "Astronautas descrevem algo parecido ao ver a Terra do espaço, o chamado efeito de perspetiva.",
+   "Carl Sagan fez uma reflexão semelhante sobre a fotografia Pale Blue Dot.",
+   "O exercício não pede indiferença, mas proporção."
+  ],
+  "r": [
+   "Livro: Pale Blue Dot · Carl Sagan",
+   "Tema: efeito de perspetiva"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b05-ma4",
+  "k": "liv",
+  "s": "Meditações · Marco Aurélio",
+  "t": "Tudo passa, até os imperadores",
+  "b": "Marco Aurélio lembrava-se muitas vezes da morte e da impermanência. Escreveu que Alexandre, o Grande, e o seu muleteiro acabaram no mesmo lugar depois de mortos.",
+  "p": "Pensa no que gostarias de ter feito se o dia de hoje fosse um dos últimos.",
+  "q": "Que exemplo deu Marco Aurélio sobre a igualdade perante a morte?",
+  "a": "Alexandre, o Grande, e o seu muleteiro, que acabaram iguais depois de mortos.",
+  "x": null,
+  "d": [
+   "Os estoicos usavam a lembrança da morte para dar valor ao presente, não para criar tristeza.",
+   "A expressão latina memento mori, lembra-te de que vais morrer, resume esta ideia.",
+   "Marco Aurélio insistia em agir bem agora, porque o tempo é curto."
+  ],
+  "r": [
+   "Livro: Sobre a Brevidade da Vida · Séneca",
+   "Tema: memento mori"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b05-fr1",
+  "k": "liv",
+  "s": "O Homem em Busca de Sentido · Viktor Frankl",
+  "t": "Quem tem um porquê suporta quase qualquer como",
+  "b": "Frankl cita Nietzsche: quem tem um porquê para viver suporta quase qualquer como. Nos campos de concentração, observou que quem tinha uma razão para continuar resistia melhor.",
+  "p": "Escreve qual é o teu porquê para o desafio mais difícil que tens agora.",
+  "q": "Que frase de Nietzsche Frankl cita sobre o sentido?",
+  "a": "Quem tem um porquê para viver suporta quase qualquer como.",
+  "x": null,
+  "d": [
+   "Frankl sobreviveu a vários campos, incluindo Auschwitz.",
+   "A mulher, os pais e o irmão morreram durante o Holocausto.",
+   "Frankl tinha consigo o manuscrito de um livro e diz que a vontade de o reescrever o ajudou a resistir."
+  ],
+  "r": [
+   "Livro: Assim Falou Zaratustra · Friedrich Nietzsche",
+   "Tema: Holocausto"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b05-fr2",
+  "k": "liv",
+  "s": "O Homem em Busca de Sentido · Viktor Frankl",
+  "t": "Há três caminhos para encontrar sentido",
+  "b": "Para Frankl, encontra-se sentido em três sítios: no que criamos ou fazemos, no que vivemos e nas pessoas que amamos, e na atitude que tomamos perante o sofrimento inevitável.",
+  "p": "Escolhe hoje uma ação de cada caminho: criar algo, cuidar de alguém, aceitar algo difícil com dignidade.",
+  "q": "Quais são as três fontes de sentido segundo Frankl?",
+  "a": "O trabalho ou criação, o amor e as experiências, e a atitude perante o sofrimento.",
+  "x": null,
+  "d": [
+   "Frankl fundou a logoterapia, uma escola de psicoterapia centrada na procura de sentido.",
+   "Chamou-lhe a terceira escola de Viena, depois da psicanálise de Freud e da psicologia de Adler.",
+   "A ideia do sofrimento com sentido aplica-se só ao sofrimento que não se pode evitar."
+  ],
+  "r": [
+   "Tema: logoterapia",
+   "Livro: O Sofrimento de uma Vida sem Sentido · Viktor Frankl"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b05-fr3",
+  "k": "liv",
+  "s": "O Homem em Busca de Sentido · Viktor Frankl",
+  "t": "A felicidade não se persegue, acontece",
+  "b": "No prefácio do livro, Frankl diz que o sucesso e a felicidade não se perseguem diretamente. Surgem como efeito secundário de nos dedicarmos a algo maior do que nós.",
+  "p": "Em vez de perguntares se és feliz, pergunta a que te estás a dedicar.",
+  "q": "Segundo Frankl, como se alcança a felicidade?",
+  "a": "Como efeito secundário da dedicação a uma causa ou a uma pessoa.",
+  "x": null,
+  "d": [
+   "Frankl alertava para o vazio existencial, uma sensação de falta de sentido que via crescer nas sociedades modernas.",
+   "Estudos de psicologia distinguem felicidade momentânea de sentido de vida; nem sempre andam juntos.",
+   "O livro vendeu milhões de exemplares e é um dos mais influentes do século XX."
+  ],
+  "r": [
+   "Livro: O Homem em Busca de Sentido · Viktor Frankl",
+   "Tema: sentido de vida"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b05-fr4",
+  "k": "liv",
+  "s": "O Homem em Busca de Sentido · Viktor Frankl",
+  "t": "Frankl escreveu o livro em nove dias",
+  "b": "Frankl escreveu a primeira versão do livro em cerca de nove dias, em 1945, pouco depois de ser libertado. Queria publicá-lo anonimamente.",
+  "p": "Se viveste algo marcante, escreve sobre isso, mesmo que só para ti.",
+  "q": "Em quanto tempo escreveu Frankl a primeira versão do livro?",
+  "a": "Em cerca de nove dias.",
+  "x": null,
+  "d": [
+   "A primeira parte relata a vida nos campos; a segunda explica a logoterapia.",
+   "Acabou por aceitar pôr o nome no livro, porque assim teria mais credibilidade.",
+   "Frankl continuou a dar aulas e consultas em Viena até idade avançada e morreu em 1997."
+  ],
+  "r": [
+   "Tema: logoterapia",
+   "Tema: literatura do Holocausto"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b05-bn1",
+  "k": "cie",
+  "s": "Ciência · buracos negros",
+  "t": "Nem a luz escapa a um buraco negro",
+  "b": "Um buraco negro tem tanta massa num espaço tão pequeno que, a partir de certa distância, nada escapa, nem a luz. Essa fronteira chama-se horizonte de acontecimentos.",
+  "p": "Lembra-te de que um buraco negro não aspira tudo: longe dele, a gravidade é como a de qualquer outro corpo com a mesma massa.",
+  "q": "O que é o horizonte de acontecimentos?",
+  "a": "A fronteira a partir da qual nada escapa a um buraco negro, nem a luz.",
+  "x": null,
+  "d": [
+   "Os buracos negros estelares formam-se quando estrelas muito grandes colapsam no fim da vida.",
+   "Se o Sol fosse substituído por um buraco negro com a mesma massa, a órbita da Terra não mudava.",
+   "O nome «buraco negro» foi popularizado pelo físico John Wheeler nos anos 1960."
+  ],
+  "r": [
+   "Livro: Uma Breve História do Tempo · Stephen Hawking",
+   "Tema: relatividade geral"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b05-bn2",
+  "k": "cie",
+  "s": "Ciência · buracos negros",
+  "t": "Em 2019 vimos a primeira imagem de um buraco negro",
+  "b": "O Event Horizon Telescope, uma rede de radiotelescópios em vários continentes, mostrou a sombra do buraco negro da galáxia M87. Em 2022 mostrou o do centro da nossa galáxia.",
+  "p": "Procura a imagem: um anel laranja com o centro escuro.",
+  "q": "Que buraco negro apareceu na primeira imagem divulgada em 2019?",
+  "a": "O da galáxia M87.",
+  "x": null,
+  "d": [
+   "Os telescópios funcionaram como um único telescópio do tamanho da Terra.",
+   "O buraco negro do centro da Via Láctea chama-se Sagitário A* e tem cerca de quatro milhões de vezes a massa do Sol.",
+   "O anel brilhante é gás muito quente à volta; o centro escuro é a sombra do buraco negro."
+  ],
+  "r": [
+   "Tema: Event Horizon Telescope",
+   "Tema: Sagitário A*"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b05-bn3",
+  "k": "cie",
+  "s": "Ciência · buracos negros",
+  "t": "Dois buracos negros a chocar fizeram tremer o espaço",
+  "b": "Em 2015, o detetor LIGO captou ondas gravitacionais de dois buracos negros a fundirem-se. Einstein tinha previsto estas ondas cem anos antes.",
+  "p": "Lembra-te de que o espaço pode esticar e encolher, ainda que muito pouco.",
+  "q": "O que detetou o LIGO em 2015?",
+  "a": "Ondas gravitacionais da fusão de dois buracos negros.",
+  "x": null,
+  "d": [
+   "A deformação medida era menor do que o tamanho de um protão em quilómetros de distância.",
+   "A descoberta valeu o Prémio Nobel da Física de 2017.",
+   "As ondas gravitacionais abriram uma nova forma de observar o universo."
+  ],
+  "r": [
+   "Tema: ondas gravitacionais",
+   "Livro: Black Hole Blues · Janna Levin"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b05-bn4",
+  "k": "cie",
+  "s": "Ciência · buracos negros",
+  "t": "Os buracos negros podem evaporar",
+  "b": "Stephen Hawking mostrou nos anos 1970 que os buracos negros emitem uma radiação ténue e perdem massa muito lentamente. Os grandes demorariam muito mais do que a idade do universo a desaparecer.",
+  "p": "Lembra-te de que até os objetos mais extremos do universo podem não ser eternos.",
+  "q": "O que previu Stephen Hawking sobre os buracos negros?",
+  "a": "Que emitem radiação e podem evaporar muito lentamente.",
+  "x": null,
+  "d": [
+   "A chamada radiação de Hawking resulta de efeitos quânticos perto do horizonte.",
+   "Ainda não foi observada diretamente, porque é demasiado fraca.",
+   "A previsão levantou o paradoxo da informação: o que acontece à informação que caiu no buraco negro?"
+  ],
+  "r": [
+   "Livro: Uma Breve História do Tempo · Stephen Hawking",
+   "Tema: paradoxo da informação"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b05-pl1",
+  "k": "cie",
+  "s": "Ciência · efeito placebo",
+  "t": "Um comprimido sem nada pode aliviar sintomas",
+  "b": "O efeito placebo é a melhoria de sintomas depois de um tratamento sem princípio ativo, só porque a pessoa espera melhorar. Funciona sobretudo em dor, náuseas e cansaço.",
+  "p": "Desconfia de testemunhos de cura: podem refletir o placebo e a evolução natural da doença.",
+  "q": "Em que tipo de sintomas o efeito placebo funciona melhor?",
+  "a": "Em sintomas subjetivos como dor, náuseas e cansaço.",
+  "x": null,
+  "d": [
+   "O placebo não encolhe tumores nem cura infeções, mas pode mudar a forma como sentimos os sintomas.",
+   "Por isso os ensaios clínicos comparam medicamentos com placebos, sem que doentes e médicos saibam quem toma o quê.",
+   "Parte da melhoria também vem da evolução natural da doença e da regressão à média."
+  ],
+  "r": [
+   "Tema: ensaios em dupla ocultação",
+   "Livro: Bad Science · Ben Goldacre"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b05-pl2",
+  "k": "cie",
+  "s": "Ciência · efeito placebo",
+  "t": "O placebo pode funcionar mesmo quando sabes que é placebo",
+  "b": "Num estudo de 2010, doentes com síndrome do intestino irritável a quem se disse que tomavam comprimidos sem princípio ativo melhoraram mais do que os que não tomaram nada.",
+  "p": "Repara como os rituais de cuidado, como uma consulta atenta, também ajudam.",
+  "q": "O que mostrou o estudo de 2010 com placebos abertos?",
+  "a": "Que os placebos podem ajudar mesmo quando a pessoa sabe que são placebos.",
+  "x": null,
+  "d": [
+   "O estudo foi conduzido por Ted Kaptchuk, em Harvard.",
+   "Os investigadores pensam que o ritual de tomar um comprimido e a relação com o médico contam.",
+   "Os resultados são promissores, mas os estudos ainda são pequenos."
+  ],
+  "r": [
+   "Tema: placebo aberto",
+   "Tema: relação médico-doente"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b05-pl3",
+  "k": "cie",
+  "s": "Ciência · efeito placebo",
+  "t": "O nocebo: esperar efeitos secundários pode causá-los",
+  "b": "O contrário do placebo é o nocebo: quem espera sentir efeitos secundários tende a senti-los mais, mesmo a tomar uma substância inativa.",
+  "p": "Lê o folheto dos medicamentos sem entrar em pânico: a maioria dos efeitos listados é rara.",
+  "q": "O que é o efeito nocebo?",
+  "a": "Sintomas negativos causados pela expectativa de efeitos secundários.",
+  "x": null,
+  "d": [
+   "Em muitos ensaios, uma parte de quem toma placebo abandona o estudo por efeitos secundários.",
+   "Estudos com estatinas mostraram que muitas queixas de dor muscular também surgiam com placebo.",
+   "A forma como os médicos informam os riscos pode reduzir o nocebo sem esconder informação."
+  ],
+  "r": [
+   "Tema: comunicação de riscos",
+   "Tema: estatinas"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b05-pl4",
+  "k": "cie",
+  "s": "Ciência · efeito placebo",
+  "t": "Um placebo caro parece funcionar melhor",
+  "b": "Numa experiência de 2008, pessoas que achavam que um analgésico falso custava mais relataram mais alívio da dor do que as que achavam que era barato.",
+  "p": "Pergunta-te se valorizas um produto pelo efeito ou pelo preço.",
+  "q": "O que mostrou a experiência com placebos de preços diferentes?",
+  "a": "Que o placebo mais caro provocou mais alívio da dor.",
+  "x": null,
+  "d": [
+   "O estudo foi conduzido por Rebecca Waber, Dan Ariely e colegas.",
+   "A cor, o tamanho e a forma dos comprimidos também influenciam o efeito placebo.",
+   "Injeções falsas tendem a ter um efeito placebo maior do que comprimidos falsos."
+  ],
+  "r": [
+   "Livro: Previsivelmente Irracional · Dan Ariely",
+   "Tema: expectativas e perceção"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b05-ro1",
+  "k": "his",
+  "s": "História · Roma",
+  "t": "Para muitos historiadores, Roma do Ocidente caiu em 476",
+  "b": "Em 476, o chefe germânico Odoacro depôs Rómulo Augústulo, o último imperador do Ocidente, e não nomeou outro. É a data mais usada para o fim do Império Romano do Ocidente.",
+  "p": "Lembra-te de que muitas datas históricas marcam processos longos e não momentos únicos.",
+  "q": "Que acontecimento de 476 marca o fim do Império Romano do Ocidente?",
+  "a": "A deposição de Rómulo Augústulo por Odoacro.",
+  "x": null,
+  "d": [
+   "Odoacro enviou as insígnias imperiais para Constantinopla, reconhecendo o imperador do Oriente.",
+   "Muitas pessoas da época não terão sentido uma rutura brusca.",
+   "Os historiadores debatem se foi uma queda ou uma transformação lenta."
+  ],
+  "r": [
+   "Livro: SPQR · Mary Beard",
+   "Tema: Antiguidade Tardia"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b05-ro2",
+  "k": "his",
+  "s": "História · Roma",
+  "t": "O Império Romano durou até 1453 no Oriente",
+  "b": "A metade oriental do império, com capital em Constantinopla, durou quase mil anos depois de 476. Só caiu em 1453, quando os otomanos tomaram a cidade.",
+  "p": "Visita a Hagia Sophia, se fores a Istambul: foi a maior igreja do império do Oriente.",
+  "q": "Quando caiu o Império Romano do Oriente?",
+  "a": "Em 1453, com a conquista de Constantinopla pelos otomanos.",
+  "x": null,
+  "d": [
+   "Os habitantes chamavam-se a si próprios romanos; o nome «bizantino» foi dado depois.",
+   "O imperador Justiniano mandou compilar o direito romano no século VI.",
+   "A conquista de Constantinopla incentivou a procura de rotas para a Ásia, que os portugueses vieram a encontrar."
+  ],
+  "r": [
+   "Livro: Bizâncio · Judith Herrin",
+   "Tema: Justiniano"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b05-ro3",
+  "k": "his",
+  "s": "História · Roma",
+  "t": "Não houve uma única causa para a queda de Roma",
+  "b": "Os historiadores apontam muitas causas: crises económicas, divisão política, guerras civis, pressão de povos germânicos, epidemias e mudanças climáticas. Nenhuma explica tudo.",
+  "p": "Desconfia de quem explica grandes acontecimentos com uma única causa.",
+  "q": "Porque é difícil explicar a queda de Roma?",
+  "a": "Porque resultou de muitas causas que se combinaram.",
+  "x": null,
+  "d": [
+   "Edward Gibbon publicou A História do Declínio e Queda do Império Romano entre 1776 e 1789.",
+   "Um historiador alemão chegou a listar mais de 200 causas propostas para a queda de Roma.",
+   "Recentemente, estudos sobre clima e epidemias, como a peste de Justiniano, trouxeram novas pistas."
+  ],
+  "r": [
+   "Livro: The Fate of Rome · Kyle Harper",
+   "Livro: Declínio e Queda do Império Romano · Edward Gibbon"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b05-ro4",
+  "k": "his",
+  "s": "História · Roma",
+  "t": "Roma continua viva na língua e nas leis",
+  "b": "O português, o espanhol, o francês e o italiano vêm do latim, e o direito civil de muitos países inspira-se no direito romano. Muitas estradas e cidades portuguesas têm origem romana.",
+  "p": "Procura vestígios romanos perto de ti, como pontes, termas ou mosaicos.",
+  "q": "Que heranças de Roma ainda usamos?",
+  "a": "As línguas românicas, o direito civil, estradas e cidades.",
+  "x": null,
+  "d": [
+   "Em Portugal há ruínas romanas importantes, como Conímbriga e o templo de Évora.",
+   "A Lusitânia era uma província romana que incluía grande parte do atual Portugal.",
+   "Palavras do dia a dia, como mês, semana e calendário, vêm do latim."
+  ],
+  "r": [
+   "Tema: Conímbriga",
+   "Tema: Lusitânia romana"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b05-rs1",
+  "k": "his",
+  "s": "História · Rota da Seda",
+  "t": "A Rota da Seda não era uma estrada",
+  "b": "A Rota da Seda era uma rede de caminhos terrestres e marítimos que ligava a China ao Mediterrâneo. Poucos comerciantes faziam o percurso todo; as mercadorias passavam de mão em mão.",
+  "p": "Num mapa, segue as cidades-oásis da Ásia Central, como Samarcanda.",
+  "q": "O que era, na prática, a Rota da Seda?",
+  "a": "Uma rede de rotas terrestres e marítimas entre a China e o Mediterrâneo.",
+  "x": null,
+  "d": [
+   "O nome foi criado no século XIX pelo geógrafo alemão Ferdinand von Richthofen.",
+   "Além de seda, circulavam especiarias, porcelana, cavalos, metais e papel.",
+   "As rotas marítimas tornaram-se cada vez mais importantes com o tempo."
+  ],
+  "r": [
+   "Livro: As Rotas da Seda · Peter Frankopan",
+   "Tema: Samarcanda"
+  ],
+  "m": "link",
+  "ver": true
+ },
+ {
+  "id": "b05-rs2",
+  "k": "his",
+  "s": "História · Rota da Seda",
+  "t": "Pela Rota da Seda viajavam também ideias e religiões",
+  "b": "O budismo chegou à China pela Rota da Seda, e o papel e a pólvora chinesa acabaram por chegar ao Ocidente. As rotas trocavam conhecimento além de mercadorias.",
+  "p": "Pensa em quantas coisas do dia a dia vieram de longe através do comércio.",
+  "q": "Que religião chegou à China pela Rota da Seda?",
+  "a": "O budismo.",
+  "x": null,
+  "d": [
+   "O islão, o cristianismo nestoriano e o maniqueísmo também se espalharam por estas rotas.",
+   "O papel chegou ao mundo islâmico no século VIII e daí à Europa.",
+   "As rotas também espalharam doenças, como a Peste Negra no século XIV."
+  ],
+  "r": [
+   "Livro: As Rotas da Seda · Peter Frankopan",
+   "Tema: história do papel"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b05-rs3",
+  "k": "his",
+  "s": "História · Rota da Seda",
+  "t": "Monges levaram o segredo da seda para o Ocidente",
+  "b": "Durante séculos, só a China sabia produzir seda. No século VI, segundo o historiador Procópio, monges levaram ovos de bicho-da-seda escondidos para Constantinopla.",
+  "p": "Repara que um segredo industrial pode valer impérios.",
+  "q": "Como chegou a produção de seda ao Império Bizantino, segundo Procópio?",
+  "a": "Monges levaram ovos de bicho-da-seda escondidos para Constantinopla.",
+  "x": null,
+  "d": [
+   "O imperador Justiniano terá apoiado a operação.",
+   "A seda faz-se com o casulo do bicho-da-seda, que se alimenta de folhas de amoreira.",
+   "A produção de seda chegou também a Portugal, onde houve criação de bichos-da-seda até ao século XX."
+  ],
+  "r": [
+   "Tema: sericicultura",
+   "Tema: Justiniano"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b05-rs4",
+  "k": "his",
+  "s": "História · Rota da Seda",
+  "t": "Marco Polo descreveu a China aos europeus",
+  "b": "O veneziano Marco Polo viajou para a corte de Kublai Khan no século XIII e as suas descrições espalharam-se pela Europa. Alguns historiadores duvidam de partes do relato.",
+  "p": "Lê alguns excertos de As Viagens de Marco Polo e repara no que surpreendia os europeus.",
+  "q": "Quem descreveu a corte de Kublai Khan aos europeus no século XIII?",
+  "a": "Marco Polo.",
+  "x": null,
+  "d": [
+   "Marco Polo ditou o relato na prisão, a um escritor chamado Rustichello de Pisa.",
+   "O livro estranha, por exemplo, o papel-moeda e o carvão usados na China.",
+   "A sua omissão da Grande Muralha e do chá alimentou dúvidas, mas muitos detalhes confirmam-se noutras fontes."
+  ],
+  "r": [
+   "Livro: As Viagens de Marco Polo",
+   "Tema: Império Mongol"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b05-ap1",
+  "k": "xmx684tb0w",
+  "s": "Espaço · programa Apollo",
+  "t": "Doze pessoas andaram na Lua",
+  "b": "Entre 1969 e 1972, seis missões Apollo pousaram na Lua e doze astronautas caminharam na sua superfície. Desde então, ninguém voltou.",
+  "p": "Numa noite de Lua cheia, procura a zona do Mar da Tranquilidade, onde pousou a Apollo 11.",
+  "q": "Quantas pessoas andaram na Lua?",
+  "a": "Doze.",
+  "x": null,
+  "d": [
+   "Neil Armstrong e Buzz Aldrin foram os primeiros, a 20 de julho de 1969.",
+   "O último a sair da Lua foi Eugene Cernan, em dezembro de 1972.",
+   "O programa Artemis, da NASA, pretende voltar a levar pessoas à Lua."
+  ],
+  "r": [
+   "Tema: programa Artemis",
+   "Livro: Carrying the Fire · Michael Collins"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b05-ap2",
+  "k": "xmx684tb0w",
+  "s": "Espaço · programa Apollo",
+  "t": "A Apollo 13 transformou um desastre num regresso",
+  "b": "Em 1970, uma explosão num tanque de oxigénio obrigou a abandonar a alunagem. A tripulação usou o módulo lunar como bote salva-vidas e regressou à Terra.",
+  "p": "Num problema grave, foca-te em trazer toda a gente de volta, antes de cumprir o plano original.",
+  "q": "O que aconteceu na Apollo 13?",
+  "a": "Uma explosão obrigou a cancelar a alunagem, mas a tripulação regressou em segurança.",
+  "x": null,
+  "d": [
+   "A frase «Houston, we've had a problem» foi dita por Jack Swigert e repetida por Jim Lovell.",
+   "Os engenheiros improvisaram um adaptador para os filtros de dióxido de carbono com materiais a bordo.",
+   "A missão foi chamada um fracasso bem-sucedido."
+  ],
+  "r": [
+   "Livro: Lost Moon · Jim Lovell e Jeffrey Kluger",
+   "Tema: gestão de crises"
+  ],
+  "m": "bounce",
+  "ver": true
+ },
+ {
+  "id": "b05-ap3",
+  "k": "xmx684tb0w",
+  "s": "Espaço · programa Apollo",
+  "t": "O computador da Apollo tinha muito menos memória do que um telemóvel",
+  "b": "O computador de navegação das naves Apollo tinha uma memória minúscula pelos padrões atuais. Mesmo assim, ajudou a pousar na Lua.",
+  "p": "Lembra-te de que bom software pode fazer muito com poucos recursos.",
+  "q": "Que pessoa liderou o desenvolvimento do software de voo da Apollo?",
+  "a": "Margaret Hamilton.",
+  "x": null,
+  "d": [
+   "Margaret Hamilton liderou a equipa do MIT que escreveu o software de voo.",
+   "Durante a alunagem da Apollo 11, o computador deu alarmes de sobrecarga, mas o software deu prioridade às tarefas essenciais.",
+   "Hamilton recebeu a Medalha Presidencial da Liberdade em 2016."
+  ],
+  "r": [
+   "Tema: Margaret Hamilton",
+   "Tema: engenharia de software"
+  ],
+  "m": "bug",
+  "ver": true
+ },
+ {
+  "id": "b05-ap4",
+  "k": "xmx684tb0w",
+  "s": "Espaço · programa Apollo",
+  "t": "As pegadas na Lua podem durar milhões de anos",
+  "b": "Na Lua não há vento nem chuva, por isso as pegadas dos astronautas não se apagam. Só pequenos meteoritos as vão desgastando, muito devagar.",
+  "p": "Procura fotografias de alta resolução dos locais de alunagem tiradas por sondas.",
+  "q": "Porque duram tanto as pegadas na Lua?",
+  "a": "Porque não há vento nem chuva que as apaguem.",
+  "x": null,
+  "d": [
+   "A sonda Lunar Reconnaissance Orbiter fotografou os locais das missões Apollo e os rastos dos astronautas.",
+   "As bandeiras deixadas terão perdido a cor por causa da radiação solar.",
+   "Os astronautas deixaram também refletores que ainda hoje servem para medir a distância à Lua com laser."
+  ],
+  "r": [
+   "Tema: Lunar Reconnaissance Orbiter",
+   "Tema: distância Terra-Lua"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b05-pt1",
+  "k": "cur",
+  "s": "Curiosidade · planetas",
+  "t": "Vénus é mais quente do que Mercúrio",
+  "b": "Mercúrio está mais perto do Sol, mas Vénus é o planeta mais quente, com mais de 400 °C à superfície. A atmosfera densa de dióxido de carbono retém o calor.",
+  "p": "Ao ver Vénus no céu, a estrela da manhã ou da tarde, lembra-te de que é uma estufa extrema.",
+  "q": "Qual é o planeta mais quente do Sistema Solar?",
+  "a": "Vénus.",
+  "x": null,
+  "d": [
+   "A pressão à superfície de Vénus é cerca de 90 vezes a da Terra.",
+   "As sondas soviéticas Venera pousaram lá e sobreviveram apenas uma ou duas horas.",
+   "Vénus roda ao contrário da maioria dos planetas."
+  ],
+  "r": [
+   "Tema: efeito de estufa",
+   "Tema: sondas Venera"
+  ],
+  "m": "venus",
+  "ver": true
+ },
+ {
+  "id": "b05-pt2",
+  "k": "cur",
+  "s": "Curiosidade · planetas",
+  "t": "Saturno flutuaria na água",
+  "b": "Saturno é tão pouco denso que, numa banheira imaginária gigante, flutuaria. É feito sobretudo de hidrogénio e hélio.",
+  "p": "Com um pequeno telescópio já se veem os anéis de Saturno.",
+  "q": "Porque se diz que Saturno flutuaria na água?",
+  "a": "Porque a sua densidade média é menor do que a da água.",
+  "x": null,
+  "d": [
+   "Os anéis são feitos de gelo e rocha e têm, em geral, poucas dezenas de metros de espessura.",
+   "Saturno tem mais de cem luas conhecidas.",
+   "A sonda Cassini estudou Saturno durante 13 anos e terminou mergulhando no planeta em 2017."
+  ],
+  "r": [
+   "Tema: sonda Cassini",
+   "Tema: luas de Saturno"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b05-pt3",
+  "k": "cur",
+  "s": "Curiosidade · planetas",
+  "t": "O maior vulcão do Sistema Solar fica em Marte",
+  "b": "O Monte Olimpo, em Marte, tem cerca de 22 quilómetros de altura, mais do dobro do Evereste. É tão largo que, do topo, o horizonte esconderia as encostas.",
+  "p": "Procura uma imagem do Monte Olimpo vista de órbita.",
+  "q": "Qual é o maior vulcão conhecido do Sistema Solar?",
+  "a": "O Monte Olimpo, em Marte.",
+  "x": null,
+  "d": [
+   "Pode ter crescido tanto porque Marte não tem placas tectónicas que desloquem o vulcão.",
+   "A gravidade de Marte é cerca de um terço da da Terra.",
+   "Marte tem também um enorme desfiladeiro, o Valles Marineris."
+  ],
+  "r": [
+   "Tema: geologia de Marte",
+   "Tema: Valles Marineris"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b05-pt4",
+  "k": "cur",
+  "s": "Curiosidade · planetas",
+  "t": "Plutão deixou de ser planeta em 2006",
+  "b": "Em 2006, a União Astronómica Internacional definiu planeta e Plutão ficou de fora, por não ter limpado a sua órbita de outros corpos. Passou a ser um planeta anão.",
+  "p": "Repara que as categorias científicas também mudam com novas descobertas.",
+  "q": "Porque deixou Plutão de ser considerado planeta?",
+  "a": "Porque não limpou a sua órbita de outros corpos, um dos critérios da nova definição.",
+  "x": null,
+  "d": [
+   "A descoberta de Éris, um corpo de tamanho semelhante, obrigou a decidir o que era um planeta.",
+   "A sonda New Horizons passou por Plutão em 2015 e revelou uma planície gelada em forma de coração.",
+   "A decisão continua a ser contestada por alguns cientistas."
+  ],
+  "r": [
+   "Tema: New Horizons",
+   "Tema: Cintura de Kuiper"
+  ],
+  "m": "moon",
+  "ver": true
+ }
+]

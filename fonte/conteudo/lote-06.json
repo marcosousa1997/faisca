@@ -1,0 +1,706 @@
+[
+ {
+  "id": "b06-vo1",
+  "k": "liv",
+  "s": "Nunca Dividas a Diferença · Chris Voss",
+  "t": "Dar nome à emoção do outro acalma a conversa",
+  "b": "Chris Voss, antigo negociador de reféns do FBI, recomenda rotular emoções: «parece que estás frustrado com isto». Nomear a emoção ajuda a pessoa a sentir-se compreendida e reduz a tensão.",
+  "p": "Na próxima discussão, diz em voz alta a emoção que achas que o outro sente.",
+  "q": "O que é rotular emoções, segundo Voss?",
+  "a": "Nomear em voz alta a emoção que a outra pessoa parece sentir.",
+  "x": null,
+  "d": [
+   "Voss sugere começar com «parece que…» ou «soa a…», em vez de «eu acho que…».",
+   "Estudos de neurociência sugerem que pôr sentimentos em palavras reduz a atividade de zonas ligadas ao medo.",
+   "Não é concordar: é mostrar que percebeste o que o outro sente."
+  ],
+  "r": [
+   "Livro: Nunca Dividas a Diferença · Chris Voss",
+   "Tema: escuta empática"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b06-vo2",
+  "k": "liv",
+  "s": "Nunca Dividas a Diferença · Chris Voss",
+  "t": "Perguntas com «como» abrem mais do que ordens",
+  "b": "Voss chama perguntas calibradas às que começam por «como» ou «o quê»: «como posso fazer isso?». Obrigam o outro a pensar no problema e dão-lhe sensação de controlo.",
+  "p": "Troca um «não posso» por «como é que eu conseguiria fazer isso?».",
+  "q": "Como começam as perguntas calibradas de Voss?",
+  "a": "Com «como» ou «o quê».",
+  "x": null,
+  "d": [
+   "Voss desaconselha perguntas com «porquê», que soam a acusação.",
+   "A pergunta «como é que eu posso fazer isso?» é uma forma educada de dizer não.",
+   "As perguntas abertas recolhem informação, que é a base de qualquer negociação."
+  ],
+  "r": [
+   "Livro: Nunca Dividas a Diferença · Chris Voss",
+   "Livro: Como Chegar ao Sim · Fisher e Ury"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b06-vo3",
+  "k": "liv",
+  "s": "Nunca Dividas a Diferença · Chris Voss",
+  "t": "Um «não» pode ser o início da conversa",
+  "b": "Voss defende que um «não» faz a pessoa sentir-se segura e no controlo. Perguntas que convidam ao não, como «é má ideia…?», muitas vezes funcionam melhor do que forçar um sim.",
+  "p": "Em vez de «tens um minuto?», experimenta «é mau momento para falarmos?».",
+  "q": "Porque valoriza Voss o «não» numa negociação?",
+  "a": "Porque faz a outra pessoa sentir-se segura e no controlo.",
+  "x": null,
+  "d": [
+   "Voss distingue o sim falso, dado para despachar, do sim de compromisso.",
+   "Pedir a alguém que diga não reduz a defesa e abre espaço para a conversa.",
+   "Num email sem resposta, Voss sugere perguntar se a pessoa desistiu do projeto."
+  ],
+  "r": [
+   "Livro: Nunca Dividas a Diferença · Chris Voss",
+   "Tema: técnicas de negociação"
+  ],
+  "m": "yes",
+  "ver": true
+ },
+ {
+  "id": "b06-vo4",
+  "k": "liv",
+  "s": "Nunca Dividas a Diferença · Chris Voss",
+  "t": "Diz tu as acusações antes do outro",
+  "b": "Voss propõe uma auditoria de acusações: começar por dizer as coisas negativas que o outro pode pensar de ti. Ao ouvi-las ditas, a pessoa tende a desvalorizá-las.",
+  "p": "Antes de um pedido difícil, começa por reconhecer o que pode parecer injusto nele.",
+  "q": "O que é a auditoria de acusações?",
+  "a": "Dizer primeiro as críticas que o outro poderá ter, para lhes tirar força.",
+  "x": null,
+  "d": [
+   "Exemplo: «provavelmente vais achar que estou a pedir demais…».",
+   "A técnica funciona porque tira o efeito surpresa e mostra empatia.",
+   "Usada em excesso ou sem sinceridade, pode parecer manipulação."
+  ],
+  "r": [
+   "Livro: Nunca Dividas a Diferença · Chris Voss",
+   "Tema: empatia tática"
+  ],
+  "m": "mail",
+  "ver": true
+ },
+ {
+  "id": "b06-af1",
+  "k": "liv",
+  "s": "Antifrágil · Nassim Taleb",
+  "t": "Junta muita segurança com um pouco de risco",
+  "b": "Taleb propõe a estratégia da barra: pôr a maior parte dos recursos em algo muito seguro e uma pequena parte em apostas arriscadas com grande potencial. Evita-se o meio-termo de risco médio.",
+  "p": "Pensa em como aplicar isto à carreira: um emprego estável e um projeto paralelo arriscado.",
+  "q": "Em que consiste a estratégia da barra de Taleb?",
+  "a": "Combinar muita segurança com uma pequena parte em apostas arriscadas.",
+  "x": null,
+  "d": [
+   "O nome vem da barra dos halterofilistas, com pesos nas pontas e nada no meio.",
+   "A estratégia limita as perdas e mantém a hipótese de grandes ganhos.",
+   "Taleb aplica-a a investimentos, carreira e até à forma de viver."
+  ],
+  "r": [
+   "Livro: O Cisne Negro · Nassim Taleb",
+   "Tema: opcionalidade"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b06-af2",
+  "k": "liv",
+  "s": "Antifrágil · Nassim Taleb",
+  "t": "O que já dura há muito tende a durar mais",
+  "b": "O efeito Lindy diz que, para coisas não perecíveis como livros e ideias, a esperança de vida aumenta com a idade. Um livro lido há 100 anos deverá ser lido daqui a 100 anos.",
+  "p": "Quando escolheres o que ler, dá prioridade a clássicos que resistiram ao tempo.",
+  "q": "O que diz o efeito Lindy?",
+  "a": "Que, para coisas não perecíveis, quanto mais tempo duraram, mais tempo deverão durar.",
+  "x": null,
+  "d": [
+   "O nome vem do Lindy's, um restaurante de Nova Iorque onde comediantes discutiam a duração das carreiras.",
+   "Taleb usa o efeito para desconfiar de novidades e valorizar o que passou o teste do tempo.",
+   "Não se aplica a pessoas ou a coisas que envelhecem fisicamente."
+  ],
+  "r": [
+   "Livro: Antifrágil · Nassim Taleb",
+   "Tema: clássicos"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b06-af3",
+  "k": "liv",
+  "s": "Antifrágil · Nassim Taleb",
+  "t": "Às vezes o tratamento faz mais mal do que bem",
+  "b": "Taleb chama iatrogenia ao dano causado por quem tenta ajudar. Na medicina, intervir sem necessidade pode trazer riscos maiores do que esperar.",
+  "p": "Antes de intervir num problema que pode passar sozinho, pergunta o que se perde em esperar.",
+  "q": "O que é iatrogenia?",
+  "a": "O dano causado pela própria intervenção destinada a ajudar.",
+  "x": null,
+  "d": [
+   "A palavra vem do grego e significa causado pelo médico.",
+   "Taleb alarga a ideia à economia, à política e à gestão.",
+   "O conselho não é nunca intervir, mas pesar os riscos da intervenção, sobretudo em casos ligeiros."
+  ],
+  "r": [
+   "Livro: Antifrágil · Nassim Taleb",
+   "Tema: medicina baseada na evidência"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b06-af4",
+  "k": "liv",
+  "s": "Antifrágil · Nassim Taleb",
+  "t": "Ter opções vale mais do que prever o futuro",
+  "b": "Taleb valoriza a opcionalidade: situações em que podes ganhar muito se algo correr bem e perder pouco se correr mal. Quem tem opções não precisa de adivinhar o futuro.",
+  "p": "Procura escolhas que deixam portas abertas, em vez das que as fecham.",
+  "q": "O que é a opcionalidade, segundo Taleb?",
+  "a": "Ter escolhas com muito a ganhar e pouco a perder, sem precisar de prever o futuro.",
+  "x": null,
+  "d": [
+   "Taleb defende que muita inovação veio de tentativa e erro com opções baratas, não de planeamento.",
+   "Exemplos: aprender várias competências, guardar dinheiro, fazer pequenas experiências.",
+   "O oposto é a fragilidade: muito a perder e pouco a ganhar com a incerteza."
+  ],
+  "r": [
+   "Livro: Antifrágil · Nassim Taleb",
+   "Tema: tentativa e erro"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b06-ri1",
+  "k": "his",
+  "s": "História · Revolução Industrial",
+  "t": "A Revolução Industrial começou em Inglaterra",
+  "b": "No século XVIII, Inglaterra combinou carvão abundante, salários altos, comércio e inventores, e começou a mecanizar a produção, sobretudo a de têxteis.",
+  "p": "Repara como uma combinação de fatores, e não um só, explica grandes mudanças.",
+  "q": "Onde começou a Revolução Industrial?",
+  "a": "Em Inglaterra, no século XVIII.",
+  "x": null,
+  "d": [
+   "A indústria têxtil foi das primeiras a mecanizar-se, com máquinas como a fiadeira de James Hargreaves.",
+   "O carvão alimentava as máquinas a vapor e as fundições.",
+   "O historiador Robert Allen defende que os salários altos e o carvão barato tornavam as máquinas rentáveis."
+  ],
+  "r": [
+   "Livro: A Revolução Industrial · T. S. Ashton",
+   "Tema: carvão e energia"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b06-ri2",
+  "k": "his",
+  "s": "História · Revolução Industrial",
+  "t": "James Watt melhorou a máquina a vapor, não a inventou",
+  "b": "Já existiam máquinas a vapor quando James Watt patenteou, em 1769, um condensador separado que as tornou muito mais eficientes. As máquinas a vapor espalharam-se pelas fábricas.",
+  "p": "Lembra-te de que muitas grandes invenções são melhorias de algo que já existia.",
+  "q": "Que contribuição deu James Watt à máquina a vapor?",
+  "a": "Um condensador separado que a tornou muito mais eficiente.",
+  "x": null,
+  "d": [
+   "A máquina de Thomas Newcomen, de 1712, já era usada para bombear água das minas.",
+   "Watt associou-se ao empresário Matthew Boulton para fabricar e vender as máquinas.",
+   "A unidade de potência, o watt, tem o seu nome."
+  ],
+  "r": [
+   "Tema: máquina a vapor",
+   "Tema: Matthew Boulton"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b06-ri3",
+  "k": "his",
+  "s": "História · Revolução Industrial",
+  "t": "As primeiras fábricas usavam muito trabalho infantil",
+  "b": "Nas fábricas e minas do século XIX trabalhavam crianças, por vezes muito novas, durante longas horas. As leis de proteção surgiram aos poucos.",
+  "p": "Lembra-te de que muitos direitos laborais de hoje foram conquistados contra resistência.",
+  "q": "Que problema social marcou as primeiras fábricas?",
+  "a": "O trabalho infantil, em condições duras e por longas horas.",
+  "x": null,
+  "d": [
+   "Em Inglaterra, a Lei das Fábricas de 1833 limitou o trabalho de crianças nas fábricas têxteis.",
+   "Romances como Oliver Twist, de Charles Dickens, denunciaram a pobreza nas cidades industriais.",
+   "A pressão de reformadores e sindicatos levou a jornadas mais curtas e escolaridade obrigatória."
+  ],
+  "r": [
+   "Livro: Oliver Twist · Charles Dickens",
+   "Tema: direitos laborais"
+  ],
+  "m": "fence",
+  "ver": true
+ },
+ {
+  "id": "b06-ri4",
+  "k": "his",
+  "s": "História · Revolução Industrial",
+  "t": "Os ludditas não eram contra toda a tecnologia",
+  "b": "Os ludditas, trabalhadores têxteis ingleses que destruíram máquinas entre 1811 e 1816, protestavam sobretudo contra salários baixos e trabalho de má qualidade, não contra a técnica em si.",
+  "p": "Quando ouvires «luddita» como insulto, lembra-te da história real.",
+  "q": "Contra o que protestavam sobretudo os ludditas?",
+  "a": "Contra salários baixos e condições de trabalho, mais do que contra a tecnologia em si.",
+  "x": null,
+  "d": [
+   "O nome vem de Ned Ludd, uma figura talvez lendária.",
+   "O governo britânico chegou a tornar a destruição de máquinas punível com pena de morte.",
+   "O debate sobre tecnologia e empregos regressa hoje com a automação e a inteligência artificial."
+  ],
+  "r": [
+   "Tema: automação e emprego",
+   "Livro: Blood in the Machine · Brian Merchant"
+  ],
+  "m": "bug",
+  "ver": true
+ },
+ {
+  "id": "b06-al1",
+  "k": "his",
+  "s": "História · Biblioteca de Alexandria",
+  "t": "Alexandria queria guardar todos os livros do mundo",
+  "b": "Fundada no século III a.C. pelos reis ptolemaicos do Egito, a Biblioteca de Alexandria tentava reunir todos os livros conhecidos. Os navios que chegavam ao porto eram revistados à procura de livros para copiar.",
+  "p": "Visita uma grande biblioteca e repara no esforço de guardar conhecimento.",
+  "q": "Que dinastia fundou a Biblioteca de Alexandria?",
+  "a": "Os Ptolemeus, reis do Egito.",
+  "x": null,
+  "d": [
+   "As cópias ficavam na biblioteca e os donos recebiam muitas vezes a cópia, não o original.",
+   "Os livros eram rolos de papiro, não livros encadernados.",
+   "As estimativas do número de rolos variam muito e são incertas."
+  ],
+  "r": [
+   "Livro: O Infinito num Junco · Irene Vallejo",
+   "Tema: Ptolemeus"
+  ],
+  "m": "book",
+  "ver": true
+ },
+ {
+  "id": "b06-al2",
+  "k": "his",
+  "s": "História · Biblioteca de Alexandria",
+  "t": "A biblioteca não ardeu num só incêndio",
+  "b": "A ideia de um único grande incêndio é um mito. A biblioteca terá declinado ao longo de séculos, com cortes de dinheiro, perseguições a sábios e danos em guerras.",
+  "p": "Lembra-te de que o conhecimento também se perde por abandono, não só por catástrofes.",
+  "q": "Como terminou, provavelmente, a Biblioteca de Alexandria?",
+  "a": "Num declínio lento ao longo de séculos, não num único incêndio.",
+  "x": null,
+  "d": [
+   "Júlio César provocou um incêndio em Alexandria em 48 a.C., mas não está claro quanto da biblioteca foi destruído.",
+   "A história de que o califa Omar mandou queimar os livros é considerada uma lenda tardia.",
+   "Mais do que um fim brusco, houve séculos de desinvestimento."
+  ],
+  "r": [
+   "Livro: O Infinito num Junco · Irene Vallejo",
+   "Tema: perda de conhecimento"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b06-al3",
+  "k": "his",
+  "s": "História · Biblioteca de Alexandria",
+  "t": "Em Alexandria, mediu-se a Terra com sombras",
+  "b": "Eratóstenes, diretor da biblioteca, comparou a sombra do Sol em Siena e em Alexandria no mesmo dia e calculou a circunferência da Terra com notável aproximação, no século III a.C.",
+  "p": "Experimenta: duas sombras em cidades diferentes ao meio-dia contam muito sobre a forma da Terra.",
+  "q": "Como mediu Eratóstenes a circunferência da Terra?",
+  "a": "Comparando o ângulo das sombras do Sol em duas cidades à mesma hora.",
+  "x": null,
+  "d": [
+   "Em Siena, atual Assuão, o Sol ficava a pique no solstício de verão.",
+   "O resultado depende do valor do estádio, a unidade usada, mas ficou próximo do valor real.",
+   "Mostra que já se sabia que a Terra é redonda muito antes dos Descobrimentos."
+  ],
+  "r": [
+   "Tema: Eratóstenes",
+   "Livro: Cosmos · Carl Sagan"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b06-al4",
+  "k": "his",
+  "s": "História · Biblioteca de Alexandria",
+  "t": "Uma nova biblioteca abriu em Alexandria em 2002",
+  "b": "A Bibliotheca Alexandrina, inaugurada em 2002 com apoio da UNESCO, homenageia a antiga. O edifício tem a forma de um disco inclinado, como um Sol a nascer sobre o mar.",
+  "p": "Explora projetos que guardam conhecimento hoje, como o Internet Archive.",
+  "q": "Quando foi inaugurada a nova Bibliotheca Alexandrina?",
+  "a": "Em 2002.",
+  "x": null,
+  "d": [
+   "A nova biblioteca recebeu uma cópia do arquivo da internet do Internet Archive.",
+   "A fachada tem letras e símbolos de muitas escritas do mundo.",
+   "Hoje, a preservação digital enfrenta riscos próprios, como formatos que deixam de ser lidos."
+  ],
+  "r": [
+   "Tema: Internet Archive",
+   "Tema: preservação digital"
+  ],
+  "m": "book",
+  "ver": true
+ },
+ {
+  "id": "b06-ch1",
+  "k": "cur",
+  "s": "Curiosidade · corpo humano",
+  "t": "Os bebés nascem com mais ossos do que os adultos",
+  "b": "Os bebés têm cerca de 300 ossos e cartilagens que, com o crescimento, se fundem. O adulto fica com 206 ossos.",
+  "p": "Repara na moleirinha de um bebé: é um espaço entre ossos do crânio que ainda não se fundiram.",
+  "q": "Quantos ossos tem um adulto?",
+  "a": "206.",
+  "x": null,
+  "d": [
+   "As fontanelas, as moleirinhas, permitem que o crânio passe no parto e cresça com o cérebro.",
+   "Mais de metade dos ossos estão nas mãos e nos pés.",
+   "O número exato pode variar um pouco entre pessoas, por exemplo com costelas extra."
+  ],
+  "r": [
+   "Tema: esqueleto humano",
+   "Tema: desenvolvimento infantil"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b06-ch2",
+  "k": "cur",
+  "s": "Curiosidade · corpo humano",
+  "t": "O osso mais pequeno do corpo está no ouvido",
+  "b": "O estribo, no ouvido médio, mede cerca de três milímetros. Com o martelo e a bigorna, transmite as vibrações do som ao ouvido interno.",
+  "p": "Lembra-te destes ossinhos quando ouvires música: estão a vibrar com ela.",
+  "q": "Qual é o osso mais pequeno do corpo humano?",
+  "a": "O estribo, no ouvido médio.",
+  "x": null,
+  "d": [
+   "O maior osso é o fémur, na coxa.",
+   "Os três ossinhos do ouvido evoluíram a partir de ossos da mandíbula de antepassados répteis.",
+   "Uma doença chamada otosclerose prende o estribo e causa perda de audição, tratável com cirurgia."
+  ],
+  "r": [
+   "Tema: audição",
+   "Tema: evolução dos mamíferos"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b06-ch3",
+  "k": "cur",
+  "s": "Curiosidade · corpo humano",
+  "t": "A pele é o maior órgão do corpo",
+  "b": "A pele de um adulto tem cerca de dois metros quadrados e pesa vários quilos. Protege, regula a temperatura e sente o toque, o calor e a dor.",
+  "p": "Protege a tua pele do sol nas horas de maior radiação.",
+  "q": "Qual é o maior órgão do corpo humano?",
+  "a": "A pele.",
+  "x": null,
+  "d": [
+   "As células da camada exterior da pele estão sempre a ser substituídas.",
+   "Grande parte do pó em casa inclui células mortas da pele, misturadas com outras partículas.",
+   "A exposição solar excessiva é o principal fator de risco evitável do cancro da pele."
+  ],
+  "r": [
+   "Tema: proteção solar",
+   "Tema: dermatologia"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b06-ch4",
+  "k": "cur",
+  "s": "Curiosidade · corpo humano",
+  "t": "O corpo fabrica milhões de glóbulos vermelhos por segundo",
+  "b": "A medula óssea produz cerca de dois milhões de glóbulos vermelhos por segundo. Cada um vive cerca de quatro meses e transporta oxigénio pelo corpo.",
+  "p": "Lembra-te de que dar sangue repõe-se: o corpo produz glóbulos sem parar.",
+  "q": "Quanto tempo vive, em média, um glóbulo vermelho?",
+  "a": "Cerca de quatro meses, ou 120 dias.",
+  "x": null,
+  "d": [
+   "Os glóbulos vermelhos não têm núcleo, o que deixa mais espaço para a hemoglobina.",
+   "A cor vermelha vem do ferro da hemoglobina.",
+   "Em Portugal, o Instituto Português do Sangue e da Transplantação coordena a dádiva de sangue."
+  ],
+  "r": [
+   "Tema: dádiva de sangue",
+   "Tema: anemia"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b06-ex1",
+  "k": "xmx682erhv",
+  "s": "Palavras · expressões portuguesas",
+  "t": "«Agora Inês é morta» vem de uma tragédia real",
+  "b": "A expressão, usada para dizer que já não há remédio, vem da história de Inês de Castro, morta em 1355 por ordem do rei D. Afonso IV. O amante, D. Pedro, vingou-se quando chegou ao trono.",
+  "p": "Visita os túmulos de D. Pedro e D. Inês no Mosteiro de Alcobaça.",
+  "q": "De que história vem a expressão «agora Inês é morta»?",
+  "a": "Da morte de Inês de Castro, em 1355.",
+  "x": null,
+  "d": [
+   "Diz a lenda que D. Pedro a mandou coroar rainha depois de morta, mas não há prova disso.",
+   "Os túmulos estão frente a frente em Alcobaça, para que se vejam ao ressuscitar, segundo a tradição.",
+   "A história inspirou Camões, n'Os Lusíadas, e muitas outras obras."
+  ],
+  "r": [
+   "Livro: Os Lusíadas · Luís de Camões",
+   "Tema: Inês de Castro"
+  ],
+  "m": "hat",
+  "ver": true
+ },
+ {
+  "id": "b06-ex2",
+  "k": "xmx682erhv",
+  "s": "Palavras · expressões portuguesas",
+  "t": "«Meter o Rossio na Betesga» é uma lição de geografia",
+  "b": "A expressão quer dizer tentar meter algo grande num espaço pequeno. O Rossio é uma das maiores praças de Lisboa e a Rua da Betesga é uma rua muito curta ao lado.",
+  "p": "Quando estiveres no Rossio, procura a pequena Rua da Betesga.",
+  "q": "O que significa «meter o Rossio na Betesga»?",
+  "a": "Tentar meter algo muito grande num espaço muito pequeno.",
+  "x": null,
+  "d": [
+   "A Rua da Betesga liga o Rossio à Praça da Figueira e é das mais curtas da Baixa.",
+   "Muitas expressões portuguesas nasceram de lugares concretos de Lisboa.",
+   "É um bom exemplo de expressão que só se percebe bem conhecendo a cidade."
+  ],
+  "r": [
+   "Tema: toponímia de Lisboa",
+   "Tema: expressões idiomáticas"
+  ],
+  "m": "range",
+  "ver": true
+ },
+ {
+  "id": "b06-ex3",
+  "k": "xmx682erhv",
+  "s": "Palavras · expressões portuguesas",
+  "t": "«Ir para o maneta» lembra um general francês",
+  "b": "A expressão, que significa estragar-se ou morrer, é associada ao general Loison, das invasões francesas, que tinha perdido um braço. Era temido pela violência das repressões.",
+  "p": "Repara como episódios históricos ficam guardados na linguagem do dia a dia.",
+  "q": "A que figura histórica se associa a expressão «ir para o maneta»?",
+  "a": "Ao general francês Loison, que só tinha um braço.",
+  "x": null,
+  "d": [
+   "As invasões francesas aconteceram entre 1807 e 1811.",
+   "Loison perdeu o braço num acidente de caça, segundo os relatos.",
+   "A ligação a Loison é a explicação mais aceite, mas é difícil de provar documentalmente."
+  ],
+  "r": [
+   "Tema: invasões francesas",
+   "Tema: expressões idiomáticas"
+  ],
+  "m": "helmet",
+  "ver": true
+ },
+ {
+  "id": "b06-ex4",
+  "k": "xmx682erhv",
+  "s": "Palavras · expressões portuguesas",
+  "t": "«Ficar a ver navios» tem uma explicação popular",
+  "b": "Uma explicação popular liga a expressão aos que esperavam no alto de Lisboa o regresso de D. Sebastião, desaparecido em 1578. Mas a origem não está confirmada.",
+  "p": "Quando alguém te contar a origem de uma expressão, pergunta se há provas.",
+  "q": "Que explicação popular se dá para «ficar a ver navios»?",
+  "a": "A espera pelo regresso de D. Sebastião, desaparecido em Alcácer-Quibir.",
+  "x": null,
+  "d": [
+   "D. Sebastião desapareceu na batalha de Alcácer-Quibir, em 1578, e nasceu o mito do seu regresso.",
+   "O sebastianismo, a crença no regresso do rei, durou séculos.",
+   "Muitas etimologias populares são histórias bonitas sem documentos que as confirmem."
+  ],
+  "r": [
+   "Tema: sebastianismo",
+   "Livro: Mensagem · Fernando Pessoa"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b06-pe1",
+  "k": "xmx682erhv",
+  "s": "Palavras · português no mundo",
+  "t": "«Arigatō» não vem de «obrigado»",
+  "b": "É comum dizer-se que o japonês arigatō vem do português obrigado. É um mito: a palavra japonesa existia antes da chegada dos portugueses ao Japão.",
+  "p": "Antes de repetires uma curiosidade linguística, confirma a fonte.",
+  "q": "O japonês «arigatō» vem do português «obrigado»?",
+  "a": "Não, a palavra japonesa já existia antes do contacto com os portugueses.",
+  "x": null,
+  "d": [
+   "Os portugueses chegaram ao Japão em 1543.",
+   "Arigatō deriva de uma expressão antiga japonesa que significa algo como «é raro», «é difícil de existir».",
+   "A semelhança de sons entre línguas é muitas vezes coincidência."
+  ],
+  "r": [
+   "Tema: Namban",
+   "Tema: falsos cognatos"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b06-pe2",
+  "k": "xmx682erhv",
+  "s": "Palavras · português no mundo",
+  "t": "No Japão, pão diz-se «pan»",
+  "b": "A palavra japonesa pan, para pão, veio mesmo do português. Os portugueses levaram o pão e a palavra no século XVI.",
+  "p": "Se fores ao Japão, procura o castella, um bolo também ligado aos portugueses.",
+  "q": "De onde vem a palavra japonesa «pan»?",
+  "a": "Do português «pão».",
+  "x": null,
+  "d": [
+   "O bolo castella, de Nagasáqui, terá origem no pão de ló português.",
+   "A palavra tempura poderá vir do português têmporas, dias de jejum, mas essa origem é discutida.",
+   "O período de contacto com europeus no Japão é conhecido como período Namban."
+  ],
+  "r": [
+   "Tema: Nagasáqui",
+   "Tema: pão de ló"
+  ],
+  "m": "banana",
+  "ver": true
+ },
+ {
+  "id": "b06-pe3",
+  "k": "xmx682erhv",
+  "s": "Palavras · português no mundo",
+  "t": "«Fetish» em inglês vem de «feitiço»",
+  "b": "A palavra inglesa fetish, e o francês fétiche, vêm do português feitiço. Os portugueses usavam-na para objetos religiosos que encontravam na costa africana.",
+  "p": "Repara como uma palavra pode mudar de sentido ao viajar entre línguas.",
+  "q": "De que palavra portuguesa vem o inglês «fetish»?",
+  "a": "De «feitiço».",
+  "x": null,
+  "d": [
+   "Feitiço vem do latim facticius, que significa feito artificialmente.",
+   "A palavra foi usada mais tarde em antropologia, economia e psicologia, com sentidos diferentes.",
+   "Outras palavras inglesas de origem portuguesa incluem cobra e albino."
+  ],
+  "r": [
+   "Tema: empréstimos linguísticos",
+   "Tema: português em África"
+  ],
+  "m": "link",
+  "ver": true
+ },
+ {
+  "id": "b06-pe4",
+  "k": "xmx682erhv",
+  "s": "Palavras · português no mundo",
+  "t": "«Marmalade» vem do marmelo",
+  "b": "A palavra inglesa marmalade vem do português marmelada, doce de marmelo. Em inglês passou a designar sobretudo doce de laranja.",
+  "p": "Prova um doce de marmelo e pensa na viagem que a palavra fez.",
+  "q": "De onde vem a palavra inglesa «marmalade»?",
+  "a": "Do português «marmelada».",
+  "x": null,
+  "d": [
+   "Marmelo vem do latim melimelum, uma espécie de maçã doce.",
+   "A Inglaterra importava marmelada de Portugal desde o século XV.",
+   "Na União Europeia, a palavra marmalade em rótulos foi durante anos reservada a doces de citrinos."
+  ],
+  "r": [
+   "Tema: doçaria portuguesa",
+   "Tema: comércio luso-britânico"
+  ],
+  "m": "banana",
+  "ver": true
+ },
+ {
+  "id": "b06-ne1",
+  "k": "xmx682erhv",
+  "s": "Palavras · língua viva",
+  "t": "Todos os anos uma palavra é eleita a palavra do ano",
+  "b": "Desde 2009, a Porto Editora organiza a eleição da Palavra do Ano em Portugal. As palavras escolhidas refletem os temas que marcaram o ano.",
+  "p": "Pensa em que palavra escolherias para resumir o teu ano.",
+  "q": "Que editora organiza a Palavra do Ano em Portugal?",
+  "a": "A Porto Editora.",
+  "x": null,
+  "d": [
+   "Dicionários de outros países fazem eleições semelhantes, como o Oxford e o Collins.",
+   "As palavras escolhidas nem sempre são novas: muitas ganham importância por causa de acontecimentos.",
+   "Os dicionários acrescentam palavras novas quando o uso se generaliza."
+  ],
+  "r": [
+   "Tema: dicionários",
+   "Tema: língua portuguesa"
+  ],
+  "m": "votes",
+  "ver": true
+ },
+ {
+  "id": "b06-ne2",
+  "k": "xmx682erhv",
+  "s": "Palavras · língua viva",
+  "t": "«Futebol» e «bife» vieram do inglês",
+  "b": "Muitas palavras portuguesas são empréstimos adaptados: futebol vem de football, bife de beef e túnel de tunnel. Com o tempo, deixamos de as sentir como estrangeiras.",
+  "p": "Procura à tua volta palavras que vieram de outras línguas e já não parecem estrangeiras.",
+  "q": "De que palavras inglesas vêm «futebol» e «bife»?",
+  "a": "De «football» e «beef».",
+  "x": null,
+  "d": [
+   "Ao adaptar a escrita e a pronúncia, os empréstimos tornam-se aportuguesamentos.",
+   "Hoje há muitos empréstimos diretos do inglês, sobretudo em tecnologia, como «email» ou «software».",
+   "As línguas sempre se influenciaram umas às outras; é um sinal de contacto, não de decadência."
+  ],
+  "r": [
+   "Tema: estrangeirismos",
+   "Tema: aportuguesamento"
+  ],
+  "m": "range",
+  "ver": true
+ },
+ {
+  "id": "b06-ne3",
+  "k": "xmx682erhv",
+  "s": "Palavras · língua viva",
+  "t": "«Laser» e «radar» começaram por ser siglas",
+  "b": "Laser e radar são siglas inglesas que se tornaram palavras comuns. Laser significa amplificação da luz por emissão estimulada de radiação.",
+  "p": "Repara noutras siglas que viraram palavras, como «sida».",
+  "q": "O que eram originalmente as palavras «laser» e «radar»?",
+  "a": "Siglas inglesas.",
+  "x": null,
+  "d": [
+   "Radar vem de «radio detection and ranging», deteção e medição de distância por rádio.",
+   "Em português, sida é a sigla de síndrome da imunodeficiência adquirida.",
+   "Quando uma sigla passa a escrever-se em minúsculas, é sinal de que se tornou palavra."
+  ],
+  "r": [
+   "Tema: siglas e acrónimos",
+   "Tema: formação de palavras"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b06-ne4",
+  "k": "xmx682erhv",
+  "s": "Palavras · língua viva",
+  "t": "«Serendipidade» foi inventada numa carta",
+  "b": "O escritor inglês Horace Walpole inventou a palavra serendipity numa carta de 1754, inspirado num conto sobre três príncipes de Serendip, antigo nome do Sri Lanka, que faziam descobertas por acaso.",
+  "p": "Guarda espaço para o acaso: algumas das melhores descobertas aparecem sem procurar.",
+  "q": "Quem inventou a palavra «serendipidade»?",
+  "a": "Horace Walpole, numa carta de 1754.",
+  "x": null,
+  "d": [
+   "Os príncipes do conto descobriam sempre coisas que não procuravam.",
+   "A palavra é muito usada a propósito de descobertas científicas acidentais, como a penicilina.",
+   "Muitas palavras foram criadas por escritores e ficaram na língua."
+  ],
+  "r": [
+   "Tema: serendipidade na ciência",
+   "Tema: palavras inventadas por escritores"
+  ],
+  "m": "gift",
+  "ver": true
+ }
+]

@@ -1,0 +1,706 @@
+[
+ {
+  "id": "b08-bc1",
+  "k": "xmx682gq9u",
+  "s": "Economia · bancos centrais",
+  "t": "Subir os juros serve para travar a inflação",
+  "b": "Quando a inflação sobe demasiado, o banco central sobe as taxas de juro. O crédito fica mais caro, as pessoas e empresas gastam menos, e os preços abrandam.",
+  "p": "Se tens crédito à habitação com taxa variável, acompanha as decisões do BCE.",
+  "q": "Porque sobe o banco central as taxas de juro quando há inflação alta?",
+  "a": "Para tornar o crédito mais caro, reduzir a procura e abrandar os preços.",
+  "x": null,
+  "d": [
+   "Na zona euro, as decisões são do Banco Central Europeu, em Frankfurt; o Banco de Portugal faz parte do Eurosistema.",
+   "O efeito das mudanças de juros na economia demora meses a sentir-se.",
+   "Juros mais altos também beneficiam quem tem poupanças, embora os bancos nem sempre passem logo o aumento para os depósitos."
+  ],
+  "r": [
+   "Tema: Banco Central Europeu",
+   "Tema: política monetária"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b08-bc2",
+  "k": "xmx682gq9u",
+  "s": "Economia · bancos centrais",
+  "t": "A Euribor decide a prestação de muitas casas",
+  "b": "Em Portugal, a maioria dos créditos à habitação tem taxa variável, ligada à Euribor. Quando a Euribor sobe, a prestação sobe nas revisões seguintes.",
+  "p": "Confirma no teu contrato qual é o indexante e de quanto em quanto tempo a taxa é revista.",
+  "q": "De que depende a prestação de um crédito à habitação com taxa variável?",
+  "a": "Do indexante, geralmente a Euribor, mais o spread do banco.",
+  "x": null,
+  "d": [
+   "A taxa total é o indexante mais o spread, a margem do banco.",
+   "A Euribor reflete o custo a que os bancos se emprestam dinheiro entre si e acompanha as decisões do BCE.",
+   "Depois da subida de juros de 2022 e 2023, muitas famílias renegociaram ou passaram para taxa mista."
+  ],
+  "r": [
+   "Tema: spread",
+   "Tema: taxa fixa e taxa mista"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b08-bc3",
+  "k": "xmx682gq9u",
+  "s": "Economia · bancos centrais",
+  "t": "Os bancos centrais podem criar dinheiro",
+  "b": "Os bancos centrais podem criar dinheiro novo, por exemplo comprando dívida pública. Depois de 2008, vários fizeram-no em grande escala, numa política chamada flexibilização quantitativa.",
+  "p": "Repara que «imprimir dinheiro» hoje é quase sempre digital.",
+  "q": "O que é a flexibilização quantitativa?",
+  "a": "Compra de títulos pelo banco central com dinheiro novo, para estimular a economia.",
+  "x": null,
+  "d": [
+   "O BCE lançou um grande programa de compras em 2015.",
+   "Criar dinheiro em excesso, sem a economia crescer, pode alimentar a inflação.",
+   "A maior parte do dinheiro na economia é criada pelos bancos comerciais quando concedem crédito."
+  ],
+  "r": [
+   "Tema: crise de 2008",
+   "Tema: criação de moeda"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b08-bc4",
+  "k": "xmx682gq9u",
+  "s": "Economia · bancos centrais",
+  "t": "A independência dos bancos centrais protege a moeda",
+  "b": "Os bancos centrais costumam ser independentes dos governos, para que as decisões sobre juros não sigam o calendário eleitoral. A ideia é proteger a estabilidade dos preços.",
+  "p": "Repara como os governos às vezes criticam os bancos centrais quando os juros sobem.",
+  "q": "Porque são os bancos centrais independentes dos governos?",
+  "a": "Para que as decisões sobre a moeda não dependam de interesses eleitorais.",
+  "x": null,
+  "d": [
+   "A tentação política seria baixar juros antes das eleições, à custa de inflação depois.",
+   "O Tratado da União Europeia garante a independência do BCE.",
+   "A independência é criticada por quem acha que decisões tão importantes deviam ter mais controlo democrático."
+  ],
+  "r": [
+   "Tema: Tratado de Maastricht",
+   "Tema: estabilidade de preços"
+  ],
+  "m": "fence",
+  "ver": true
+ },
+ {
+  "id": "b08-ir1",
+  "k": "xmx682gq9u",
+  "s": "Economia · impostos em Portugal",
+  "t": "Mudar de escalão de IRS não te faz ganhar menos",
+  "b": "No IRS, cada taxa só se aplica à parte do rendimento dentro desse escalão. Passar para um escalão mais alto só aumenta o imposto sobre a parte que ultrapassa o limite.",
+  "p": "Se receberes um aumento, faz as contas: o rendimento líquido sobe sempre.",
+  "q": "Passar para um escalão de IRS mais alto pode reduzir o rendimento líquido?",
+  "a": "Não, a taxa mais alta só se aplica à parte que excede o limite do escalão.",
+  "x": null,
+  "d": [
+   "A taxa média que pagas é sempre mais baixa do que a taxa do teu escalão mais alto.",
+   "Os escalões e as taxas mudam com frequência nos orçamentos do Estado.",
+   "Em alguns apoios sociais com limites de rendimento, um aumento pode fazer perder o apoio, o que é outra questão."
+  ],
+  "r": [
+   "Tema: taxa marginal e taxa média",
+   "Tema: Orçamento do Estado"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b08-ir2",
+  "k": "xmx682gq9u",
+  "s": "Economia · impostos em Portugal",
+  "t": "O IVA normal em Portugal continental é 23%",
+  "b": "Em Portugal continental, a taxa normal do IVA é 23%, a intermédia 13% e a reduzida 6%. Nos Açores e na Madeira as taxas são mais baixas.",
+  "p": "Num talão, procura as linhas de IVA para veres quanto pagaste em imposto.",
+  "q": "Qual é a taxa normal do IVA em Portugal continental?",
+  "a": "23%.",
+  "x": null,
+  "d": [
+   "Bens essenciais, como muitos alimentos de base, pagam a taxa reduzida.",
+   "O IVA é pago pelo consumidor final; as empresas entregam ao Estado a diferença entre o que cobram e o que pagam.",
+   "Pedir fatura com NIF permite deduzir parte do IVA em algumas despesas no IRS."
+  ],
+  "r": [
+   "Tema: e-fatura",
+   "Tema: impostos indiretos"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b08-ir3",
+  "k": "xmx682gq9u",
+  "s": "Economia · impostos em Portugal",
+  "t": "Pedir fatura com NIF pode reduzir o teu IRS",
+  "b": "As faturas com o teu NIF entram no portal e-fatura e algumas despesas, como saúde, educação e habitação, dão deduções no IRS.",
+  "p": "Confirma em fevereiro, no e-fatura, se as despesas estão bem classificadas.",
+  "q": "Para que serve pedir fatura com NIF?",
+  "a": "Para que as despesas contem para deduções no IRS.",
+  "x": null,
+  "d": [
+   "As despesas gerais familiares também dão uma dedução, até um limite.",
+   "Faturas mal classificadas podem ser corrigidas no portal dentro do prazo.",
+   "O sistema também ajuda a combater a evasão fiscal, porque regista as vendas das empresas."
+  ],
+  "r": [
+   "Tema: Portal das Finanças",
+   "Tema: deduções à coleta"
+  ],
+  "m": "mail",
+  "ver": true
+ },
+ {
+  "id": "b08-ir4",
+  "k": "xmx682gq9u",
+  "s": "Economia · impostos em Portugal",
+  "t": "Os impostos sobre o consumo pesam mais em quem ganha menos",
+  "b": "O IVA é igual para todos, mas quem ganha menos gasta uma parte maior do rendimento em consumo. Por isso, em proporção do rendimento, paga mais IVA.",
+  "p": "Repara que um imposto pode ter a mesma taxa para todos e efeitos diferentes.",
+  "q": "Porque se diz que o IVA é regressivo?",
+  "a": "Porque pesa mais, em proporção do rendimento, em quem ganha menos.",
+  "x": null,
+  "d": [
+   "É por isso que muitos bens essenciais têm taxas reduzidas.",
+   "O IRS, com escalões, é progressivo: quem ganha mais paga uma percentagem maior.",
+   "Economistas discutem se é melhor baixar o IVA ou dar apoios diretos a quem precisa."
+  ],
+  "r": [
+   "Tema: progressividade fiscal",
+   "Tema: política fiscal"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b08-vp1",
+  "k": "xmx682gq9u",
+  "s": "Economia comportamental · viés do presente",
+  "t": "Valorizamos demasiado o agora",
+  "b": "O viés do presente faz-nos preferir uma recompensa pequena já a uma maior mais tarde. Explica porque é difícil poupar, fazer dieta ou começar a estudar cedo.",
+  "p": "Torna o futuro mais concreto: põe uma fotografia ou um objetivo junto à tua conta de poupança.",
+  "q": "O que é o viés do presente?",
+  "a": "A tendência para valorizar demasiado recompensas imediatas face a recompensas futuras.",
+  "x": null,
+  "d": [
+   "Os economistas chamam-lhe desconto hiperbólico: o valor cai muito depressa no curto prazo.",
+   "Preferimos 100 euros hoje a 110 amanhã, mas preferimos 110 daqui a um ano e um dia a 100 daqui a um ano.",
+   "Esta incoerência explica muitas boas intenções que adiamos."
+  ],
+  "r": [
+   "Livro: Nudge · Thaler e Sunstein",
+   "Tema: desconto hiperbólico"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b08-vp2",
+  "k": "xmx682gq9u",
+  "s": "Economia comportamental · viés do presente",
+  "t": "O teste do marshmallow mede mais do que força de vontade",
+  "b": "Nos anos 1960 e 1970, Walter Mischel deu a crianças a escolha entre um doce já ou dois mais tarde. Estudos posteriores sugeriram que o contexto familiar explica muito da diferença.",
+  "p": "Quando avaliares a paciência de alguém, considera também se pode confiar que a recompensa virá.",
+  "q": "O que mostrou a replicação de 2018 do teste do marshmallow?",
+  "a": "Que a ligação ao sucesso futuro era menor e dependia muito do contexto familiar.",
+  "x": null,
+  "d": [
+   "A replicação de 2018, com mais crianças, encontrou associações bem mais fracas do que os estudos originais.",
+   "Crianças que já tinham visto promessas não cumpridas esperavam menos, o que é racional.",
+   "Esperar depende também de estratégias, como distrair-se ou tapar o doce."
+  ],
+  "r": [
+   "Tema: autocontrolo",
+   "Livro: The Marshmallow Test · Walter Mischel"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b08-vp3",
+  "k": "xmx682gq9u",
+  "s": "Economia comportamental · viés do presente",
+  "t": "Poupar no dia do ordenado vence a força de vontade",
+  "b": "Transferir automaticamente uma parte do ordenado para a poupança, logo no dia em que entra, evita depender da força de vontade. Pagas-te a ti primeiro.",
+  "p": "Cria hoje uma transferência automática mensal para uma conta poupança.",
+  "q": "Porque ajudam as transferências automáticas a poupar?",
+  "a": "Porque eliminam a decisão mensal e o viés do presente.",
+  "x": null,
+  "d": [
+   "Richard Thaler e Shlomo Benartzi criaram o programa Save More Tomorrow, em que os trabalhadores aceitavam poupar parte dos aumentos futuros.",
+   "As empresas que inscrevem os trabalhadores por defeito num plano de poupança têm taxas de adesão muito maiores.",
+   "O mesmo princípio vale para pagar dívidas ou investir."
+  ],
+  "r": [
+   "Livro: Nudge · Thaler e Sunstein",
+   "Tema: opções por defeito"
+  ],
+  "m": "tray",
+  "ver": true
+ },
+ {
+  "id": "b08-vp4",
+  "k": "xmx682gq9u",
+  "s": "Economia comportamental · viés do presente",
+  "t": "Ulisses amarrou-se ao mastro para resistir",
+  "b": "Na Odisseia, Ulisses pede que o amarrem ao mastro para ouvir as sereias sem se lançar ao mar. Os economistas chamam a isto um mecanismo de compromisso.",
+  "p": "Escolhe uma tentação e cria uma barreira antecipada, como deixar o cartão de crédito em casa.",
+  "q": "O que é um mecanismo de compromisso?",
+  "a": "Uma decisão tomada antes para limitar as escolhas futuras e evitar tentações.",
+  "x": null,
+  "d": [
+   "Exemplos modernos são depósitos a prazo que penalizam levantamentos antecipados.",
+   "Algumas aplicações bloqueiam redes sociais durante horas escolhidas.",
+   "Funcionam melhor quando a pessoa reconhece que o seu eu futuro vai ser tentado."
+  ],
+  "r": [
+   "Livro: Odisseia · Homero",
+   "Tema: autocontrolo"
+  ],
+  "m": "fence",
+  "ver": true
+ },
+ {
+  "id": "b08-dg1",
+  "k": "xmx684bph9",
+  "s": "Corpo · digestão",
+  "t": "O intestino delgado tem vários metros",
+  "b": "O intestino delgado mede, num adulto, vários metros, e é lá que se absorve a maior parte dos nutrientes. As pregas e vilosidades aumentam muito a superfície.",
+  "p": "Mastiga bem: a digestão começa na boca.",
+  "q": "Onde se absorve a maior parte dos nutrientes?",
+  "a": "No intestino delgado.",
+  "x": null,
+  "d": [
+   "As vilosidades são pequenas saliências que multiplicam a área de absorção.",
+   "O intestino grosso absorve sobretudo água e sais e abriga a maior parte das bactérias.",
+   "Na doença celíaca, o glúten danifica as vilosidades e prejudica a absorção."
+  ],
+  "r": [
+   "Tema: doença celíaca",
+   "Livro: Gut · Giulia Enders"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b08-dg2",
+  "k": "xmx684bph9",
+  "s": "Corpo · digestão",
+  "t": "O estômago é muito ácido e protege-se a si próprio",
+  "b": "O suco gástrico é muito ácido, o suficiente para dissolver muitas substâncias. Uma camada de muco protege a parede do estômago.",
+  "p": "Se tiveres azia frequente, fala com o médico em vez de te automedicares durante muito tempo.",
+  "q": "Como se protege o estômago do próprio ácido?",
+  "a": "Com uma camada de muco que reveste a parede.",
+  "x": null,
+  "d": [
+   "O ácido ajuda a digerir proteínas e a matar muitos microrganismos.",
+   "Em 1982, Barry Marshall e Robin Warren mostraram que a bactéria Helicobacter pylori causa muitas úlceras.",
+   "Marshall chegou a beber uma cultura da bactéria para provar a ideia; ambos receberam o Nobel em 2005."
+  ],
+  "r": [
+   "Tema: Helicobacter pylori",
+   "Tema: úlceras"
+  ],
+  "m": "bug",
+  "ver": true
+ },
+ {
+  "id": "b08-dg3",
+  "k": "xmx684bph9",
+  "s": "Corpo · digestão",
+  "t": "A sensação de saciedade demora a chegar",
+  "b": "Os sinais de saciedade vêm do estômago e do intestino e levam algum tempo a chegar ao cérebro. Comer depressa pode levar a comer mais do que precisas.",
+  "p": "Pousa os talheres entre garfadas e repara se a fome muda a meio da refeição.",
+  "q": "Porque pode comer depressa levar a comer mais?",
+  "a": "Porque os sinais de saciedade demoram a chegar ao cérebro.",
+  "x": null,
+  "d": [
+   "Hormonas como a leptina e a grelina participam na regulação da fome.",
+   "Alimentos com fibra e proteína tendem a saciar mais.",
+   "Comer em frente a ecrãs reduz a atenção aos sinais do corpo."
+  ],
+  "r": [
+   "Tema: fome e saciedade",
+   "Tema: alimentação consciente"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b08-dg4",
+  "k": "xmx684bph9",
+  "s": "Corpo · digestão",
+  "t": "O apêndice pode ter uma função",
+  "b": "O apêndice foi durante muito tempo considerado inútil. Hoje há investigadores que pensam que serve de reservatório de bactérias úteis e tem tecido do sistema imunitário.",
+  "p": "Não ignores dor forte no lado direito da barriga: pode ser apendicite e exige urgência.",
+  "q": "Que função se pensa que o apêndice pode ter?",
+  "a": "Servir de reservatório de bactérias úteis e participar na defesa imunitária.",
+  "x": null,
+  "d": [
+   "Depois de uma diarreia forte, as bactérias guardadas no apêndice poderiam repovoar o intestino.",
+   "Pode-se viver bem sem apêndice; a remoção é uma das cirurgias mais comuns.",
+   "A apendicite trata-se geralmente com cirurgia, e em alguns casos com antibióticos."
+  ],
+  "r": [
+   "Tema: apendicite",
+   "Tema: sistema imunitário intestinal"
+  ],
+  "m": "iceberg",
+  "ver": true
+ },
+ {
+  "id": "b08-ef1",
+  "k": "xmx684bph9",
+  "s": "Corpo · exercício",
+  "t": "A OMS recomenda 150 minutos de exercício por semana",
+  "b": "A Organização Mundial de Saúde recomenda aos adultos 150 a 300 minutos por semana de atividade moderada, ou 75 a 150 de intensa, mais exercícios de força duas vezes por semana.",
+  "p": "Divide os 150 minutos: 30 minutos de caminhada rápida em cinco dias.",
+  "q": "Quanta atividade física moderada recomenda a OMS a um adulto por semana?",
+  "a": "150 a 300 minutos.",
+  "x": null,
+  "d": [
+   "Atividade moderada é aquela em que ainda consegues falar, mas não cantar.",
+   "Qualquer quantidade é melhor do que nenhuma, mesmo abaixo da recomendação.",
+   "Reduzir o tempo sentado também traz benefícios."
+  ],
+  "r": [
+   "Tema: sedentarismo",
+   "Tema: caminhada"
+  ],
+  "m": "target",
+  "ver": true
+ },
+ {
+  "id": "b08-ef2",
+  "k": "xmx684bph9",
+  "s": "Corpo · exercício",
+  "t": "Os músculos perdem-se com a idade, se não forem usados",
+  "b": "A partir dos 30 ou 40 anos, perde-se massa muscular aos poucos, e mais depressa sem exercício. O treino de força trava esta perda, mesmo em idosos.",
+  "p": "Inclui exercícios de força duas vezes por semana, como agachamentos ou elásticos.",
+  "q": "Como se pode travar a perda de massa muscular com a idade?",
+  "a": "Com treino de força regular.",
+  "x": null,
+  "d": [
+   "A perda de massa e força muscular na velhice chama-se sarcopenia.",
+   "Músculos fortes protegem contra quedas, uma causa importante de fraturas em idosos.",
+   "Estudos com pessoas acima dos 80 anos mostraram ganhos de força com treino adequado."
+  ],
+  "r": [
+   "Tema: sarcopenia",
+   "Tema: prevenção de quedas"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b08-ef3",
+  "k": "xmx684bph9",
+  "s": "Corpo · exercício",
+  "t": "O exercício melhora o humor",
+  "b": "O exercício regular está associado a menos sintomas de depressão e ansiedade. Em alguns estudos, o efeito em depressões ligeiras foi comparável ao de outros tratamentos.",
+  "p": "Numa tarde difícil, experimenta uma caminhada de 20 minutos ao ar livre.",
+  "q": "Que efeito tem o exercício regular na saúde mental?",
+  "a": "Está associado a menos sintomas de depressão e ansiedade.",
+  "x": null,
+  "d": [
+   "O exercício pode complementar, mas não deve substituir sem acompanhamento, o tratamento de uma depressão.",
+   "Exercício em grupo ou na natureza pode somar benefícios sociais e de bem-estar.",
+   "O efeito surge com várias formas de atividade, desde caminhar a dançar."
+  ],
+  "r": [
+   "Livro: Spark · John Ratey",
+   "Tema: saúde mental"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b08-ef4",
+  "k": "xmx684bph9",
+  "s": "Corpo · exercício",
+  "t": "Ficar sentado muito tempo tem riscos próprios",
+  "b": "Passar muitas horas sentado está associado a pior saúde, mesmo em quem faz exercício. Interromper o tempo sentado com pequenas pausas ajuda.",
+  "p": "A cada hora sentado, levanta-te e anda dois ou três minutos.",
+  "q": "Fazer exercício elimina os riscos de passar muitas horas sentado?",
+  "a": "Não totalmente; interromper o tempo sentado também ajuda.",
+  "x": null,
+  "d": [
+   "Um estudo clássico dos anos 1950 encontrou menos doença cardíaca nos cobradores de autocarros de Londres do que nos motoristas.",
+   "Secretárias de pé ajudam a variar a postura, mas o importante é mexer-se.",
+   "Estudos sugerem que muita atividade moderada compensa grande parte do risco."
+  ],
+  "r": [
+   "Tema: sedentarismo",
+   "Tema: ergonomia"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b08-ps1",
+  "k": "xmx684bph9",
+  "s": "Corpo · primeiros socorros",
+  "t": "Numa paragem cardíaca, cada minuto conta",
+  "b": "Se alguém não responde e não respira normalmente, liga 112 e começa compressões no centro do peito: fortes, rápidas, cerca de 100 a 120 por minuto.",
+  "p": "Faz um curso de suporte básico de vida: são poucas horas e podem salvar uma vida.",
+  "q": "O que fazer se alguém não responde e não respira normalmente?",
+  "a": "Ligar 112 e iniciar compressões torácicas.",
+  "x": null,
+  "d": [
+   "As compressões devem afundar o peito cerca de 5 a 6 centímetros num adulto.",
+   "Músicas com o ritmo certo, como Stayin' Alive, ajudam a manter a cadência.",
+   "Mesmo sem treino, fazer compressões é muito melhor do que não fazer nada."
+  ],
+  "r": [
+   "Tema: suporte básico de vida",
+   "Tema: INEM"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b08-ps2",
+  "k": "xmx684bph9",
+  "s": "Corpo · primeiros socorros",
+  "t": "Um desfibrilhador fala contigo",
+  "b": "Os desfibrilhadores automáticos externos dão instruções em voz e só dão choque se for necessário. Qualquer pessoa pode usá-los numa emergência.",
+  "p": "Repara onde há desfibrilhadores perto de casa e do trabalho.",
+  "q": "Pode alguém sem formação usar um desfibrilhador automático?",
+  "a": "Sim, o aparelho dá instruções e só dá choque se for necessário.",
+  "x": null,
+  "d": [
+   "Usar um desfibrilhador nos primeiros minutos aumenta muito as hipóteses de sobrevivência.",
+   "Em Portugal, muitos espaços públicos têm desfibrilhadores registados no INEM.",
+   "O aparelho analisa o ritmo cardíaco antes de decidir se dá choque."
+  ],
+  "r": [
+   "Tema: desfibrilhação",
+   "Tema: INEM"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b08-ps3",
+  "k": "xmx684bph9",
+  "s": "Corpo · primeiros socorros",
+  "t": "Engasgamento: palmadas nas costas e compressões abdominais",
+  "b": "Se um adulto se engasga e não consegue tossir nem falar, dá até cinco palmadas firmes nas costas, e depois até cinco compressões abdominais. Alterna até desobstruir ou a pessoa perder a consciência.",
+  "p": "Aprende a manobra num curso, sobretudo se tens crianças ou idosos em casa.",
+  "q": "O que fazer quando um adulto se engasga e não consegue tossir?",
+  "a": "Palmadas nas costas e compressões abdominais alternadas.",
+  "x": null,
+  "d": [
+   "As compressões abdominais são conhecidas como manobra de Heimlich, nome do médico que a divulgou nos anos 1970.",
+   "Se a pessoa ainda tosse com força, deve encorajar-se a tossir.",
+   "Em bebés, a técnica é diferente: palmadas nas costas e compressões no peito."
+  ],
+  "r": [
+   "Tema: manobra de Heimlich",
+   "Tema: primeiros socorros pediátricos"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b08-ps4",
+  "k": "xmx684bph9",
+  "s": "Corpo · primeiros socorros",
+  "t": "Numa queimadura, água corrente e nada de manteiga",
+  "b": "Arrefece a queimadura com água corrente fria, não gelada, durante cerca de 20 minutos. Não ponhas manteiga, pasta de dentes nem gelo.",
+  "p": "Se a queimadura for grande, no rosto ou nas mãos, procura ajuda médica.",
+  "q": "Como se deve arrefecer uma queimadura?",
+  "a": "Com água corrente fria durante cerca de 20 minutos.",
+  "x": null,
+  "d": [
+   "O arrefecimento é útil até várias horas depois da queimadura.",
+   "Não rebentes as bolhas: protegem contra infeções.",
+   "Tira anéis e relógios da zona, porque pode inchar."
+  ],
+  "r": [
+   "Tema: queimaduras",
+   "Tema: primeiros socorros"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b08-pr1",
+  "k": "xmx684f0rp",
+  "s": "Matemática · números primos",
+  "t": "Os números primos nunca acabam",
+  "b": "Euclides provou, há mais de dois mil anos, que existem infinitos números primos. A demonstração é curta e continua a ser ensinada.",
+  "p": "Tenta a ideia: multiplica todos os primos que conheces, soma 1 e vê porque o resultado não é divisível por nenhum deles.",
+  "q": "Quem provou que há infinitos números primos?",
+  "a": "Euclides.",
+  "x": null,
+  "d": [
+   "Um número primo só é divisível por 1 e por si próprio.",
+   "A demonstração parte da hipótese de que há um último primo e mostra que isso leva a uma contradição.",
+   "A forma como os primos se distribuem continua a ser um dos grandes problemas da matemática, como a hipótese de Riemann."
+  ],
+  "r": [
+   "Livro: Os Elementos · Euclides",
+   "Tema: hipótese de Riemann"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b08-pr2",
+  "k": "xmx684f0rp",
+  "s": "Matemática · números primos",
+  "t": "Os primos protegem as tuas compras online",
+  "b": "A criptografia RSA, usada na internet, assenta na dificuldade de descobrir os dois primos grandes que multiplicados dão um número enorme. Multiplicar é fácil; desfazer é muito difícil.",
+  "p": "Lembra-te dos primos quando vires o cadeado no navegador.",
+  "q": "Em que dificuldade assenta a criptografia RSA?",
+  "a": "Em fatorizar números enormes nos seus fatores primos.",
+  "x": null,
+  "d": [
+   "O RSA foi publicado em 1977 por Rivest, Shamir e Adleman.",
+   "Computadores quânticos suficientemente grandes poderiam quebrar o RSA, por isso já se preparam alternativas.",
+   "Hoje usa-se também criptografia baseada em curvas elípticas."
+  ],
+  "r": [
+   "Livro: O Livro dos Códigos · Simon Singh",
+   "Tema: criptografia pós-quântica"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b08-pr3",
+  "k": "xmx684f0rp",
+  "s": "Matemática · números primos",
+  "t": "O maior primo conhecido tem mais de 41 milhões de algarismos",
+  "b": "Em 2024 foi descoberto um primo de Mersenne com mais de 41 milhões de algarismos. Foi encontrado com computadores em rede.",
+  "p": "Pensa que escrever esse número ocuparia milhares de páginas.",
+  "q": "Como foi encontrado o maior primo conhecido, em 2024?",
+  "a": "Com uma rede de computadores, procurando primos de Mersenne.",
+  "x": null,
+  "d": [
+   "Os primos de Mersenne têm a forma 2 elevado a n, menos 1.",
+   "O projeto GIMPS reúne voluntários que emprestam o poder dos seus computadores.",
+   "O primo de 2024 foi encontrado por Luke Durant, usando placas gráficas na nuvem."
+  ],
+  "r": [
+   "Tema: primos de Mersenne",
+   "Tema: GIMPS"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b08-pr4",
+  "k": "xmx684f0rp",
+  "s": "Matemática · números primos",
+  "t": "Algumas cigarras usam ciclos de anos primos",
+  "b": "Certas cigarras da América do Norte passam 13 ou 17 anos debaixo da terra e emergem todas ao mesmo tempo. Uma hipótese é que ciclos primos dificultam a sincronização com predadores.",
+  "p": "Repara como a matemática aparece em sítios inesperados da natureza.",
+  "q": "Que ciclos de vida têm algumas cigarras norte-americanas?",
+  "a": "13 ou 17 anos.",
+  "x": null,
+  "d": [
+   "Ao emergirem aos milhões ao mesmo tempo, saturam os predadores.",
+   "Em 2024, duas ninhadas de 13 e 17 anos emergiram ao mesmo tempo, algo que não acontecia há mais de 200 anos.",
+   "A hipótese dos números primos é popular, mas não é a única explicação proposta."
+  ],
+  "r": [
+   "Tema: cigarras periódicas",
+   "Tema: matemática na natureza"
+  ],
+  "m": "honey",
+  "ver": true
+ },
+ {
+  "id": "b08-px1",
+  "k": "xmx684f0rp",
+  "s": "Matemática · paradoxos",
+  "t": "No problema de Monty Hall, trocar de porta dá mais hipóteses",
+  "b": "Num concurso, escolhes uma de três portas. O apresentador, que sabe onde está o prémio, abre outra porta vazia. Trocar dá dois terços de hipóteses de ganhar; ficar dá um terço.",
+  "p": "Faz a experiência com três cartas e um amigo, repetindo várias vezes.",
+  "q": "No problema de Monty Hall, qual é a probabilidade de ganhar se trocares de porta?",
+  "a": "Dois terços.",
+  "x": null,
+  "d": [
+   "Em 1990, Marilyn vos Savant explicou a resposta numa revista e recebeu milhares de cartas a dizer que estava errada, incluindo de matemáticos.",
+   "O segredo é que o apresentador nunca abre a porta com o prémio, o que dá informação.",
+   "Imaginar 100 portas, com 98 abertas, torna a resposta mais intuitiva."
+  ],
+  "r": [
+   "Livro: O Andar do Bêbado · Leonard Mlodinow",
+   "Tema: probabilidade condicional"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b08-px2",
+  "k": "xmx684f0rp",
+  "s": "Matemática · paradoxos",
+  "t": "Aquiles alcança a tartaruga, apesar de Zenão",
+  "b": "Zenão argumentou que Aquiles nunca alcançaria uma tartaruga, porque teria sempre de chegar primeiro onde ela estava. A matemática das séries infinitas mostra que infinitos passos podem somar uma distância finita.",
+  "p": "Soma 1/2 + 1/4 + 1/8 e repara que nunca passas de 1.",
+  "q": "Que ideia matemática resolve o paradoxo de Aquiles e da tartaruga?",
+  "a": "Uma soma de infinitos termos pode ter um resultado finito.",
+  "x": null,
+  "d": [
+   "Zenão de Eleia viveu no século V a.C. e criou vários paradoxos sobre movimento.",
+   "A solução rigorosa só veio com o cálculo e a noção de limite, muitos séculos depois.",
+   "Alguns filósofos ainda discutem se a matemática resolve totalmente o problema."
+  ],
+  "r": [
+   "Tema: séries infinitas",
+   "Tema: Zenão de Eleia"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b08-px3",
+  "k": "xmx684f0rp",
+  "s": "Matemática · paradoxos",
+  "t": "Num hotel infinito há sempre lugar para mais um",
+  "b": "O matemático David Hilbert imaginou um hotel com infinitos quartos, todos ocupados. Para receber um novo hóspede, basta mudar cada hóspede para o quarto seguinte.",
+  "p": "Usa esta história para explicar que o infinito não se comporta como um número grande.",
+  "q": "Como se arranja lugar no hotel de Hilbert, cheio, para um novo hóspede?",
+  "a": "Mudando cada hóspede do quarto n para o quarto n+1.",
+  "x": null,
+  "d": [
+   "Até infinitos hóspedes novos cabem, mudando cada um para o quarto com o dobro do número.",
+   "Georg Cantor mostrou que há infinitos de tamanhos diferentes: os números reais são mais do que os naturais.",
+   "O paradoxo mostra como a intuição falha perante o infinito."
+  ],
+  "r": [
+   "Tema: Georg Cantor",
+   "Tema: infinito"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b08-px4",
+  "k": "xmx684f0rp",
+  "s": "Matemática · paradoxos",
+  "t": "Um padrão pode inverter-se quando juntas os dados",
+  "b": "No paradoxo de Simpson, uma tendência que aparece em vários grupos inverte-se quando os grupos são juntos. Um tratamento pode parecer pior no total e melhor em cada grupo.",
+  "p": "Quando vires uma estatística agregada, pergunta como fica quando se separa por grupos.",
+  "q": "O que é o paradoxo de Simpson?",
+  "a": "Uma tendência que aparece em subgrupos e se inverte quando os dados são agregados.",
+  "x": null,
+  "d": [
+   "Um caso famoso envolveu admissões na Universidade de Berkeley em 1973, que pareciam desfavorecer mulheres no total.",
+   "Por departamento, a diferença desaparecia: as mulheres candidatavam-se mais a cursos com poucas vagas.",
+   "O paradoxo mostra a importância de perceber as causas e não só os números."
+  ],
+  "r": [
+   "Livro: The Book of Why · Judea Pearl",
+   "Tema: variáveis de confusão"
+  ],
+  "m": "duo",
+  "ver": true
+ }
+]

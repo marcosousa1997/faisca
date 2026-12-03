@@ -1,0 +1,794 @@
+[
+ {
+  "id": "b07-en1",
+  "k": "xmx682fava",
+  "s": "Geografia · fronteiras",
+  "t": "Em Baarle, a fronteira passa pelo meio das casas",
+  "b": "Baarle-Hertog, belga, e Baarle-Nassau, neerlandesa, formam uma manta de retalhos de enclaves. Em algumas casas, a fronteira atravessa a sala, e conta a porta de entrada para saber o país.",
+  "p": "Procura num mapa de satélite as cruzes pintadas no chão que marcam a fronteira em Baarle.",
+  "q": "Como se decide o país de uma casa atravessada pela fronteira em Baarle?",
+  "a": "Pela localização da porta de entrada.",
+  "x": null,
+  "d": [
+   "Os enclaves resultam de acordos feudais da Idade Média entre senhores locais.",
+   "Há enclaves belgas dentro dos Países Baixos e enclaves neerlandeses dentro desses enclaves belgas.",
+   "Com o espaço Schengen, a fronteira passou a ser quase só uma curiosidade."
+  ],
+  "r": [
+   "Tema: enclaves e exclaves",
+   "Tema: espaço Schengen"
+  ],
+  "m": "range",
+  "ver": true
+ },
+ {
+  "id": "b07-en2",
+  "k": "xmx682fava",
+  "s": "Geografia · fronteiras",
+  "t": "Olivença é uma fronteira ainda discutida",
+  "b": "Olivença, na margem esquerda do Guadiana, foi portuguesa até 1801 e passou para Espanha depois da Guerra das Laranjas. Portugal nunca reconheceu formalmente a soberania espanhola.",
+  "p": "Se visitares Olivença, repara na arquitetura manuelina e nos nomes portugueses das ruas.",
+  "q": "Desde quando Olivença é administrada por Espanha?",
+  "a": "Desde 1801, depois da Guerra das Laranjas.",
+  "x": null,
+  "d": [
+   "O Congresso de Viena, em 1815, previa a devolução de Olivença, mas não foi cumprido.",
+   "Desde 2014, os habitantes de Olivença podem pedir a nacionalidade portuguesa, e muitos fizeram-no.",
+   "A questão não impede a boa relação entre os dois países."
+  ],
+  "r": [
+   "Tema: Guerra das Laranjas",
+   "Tema: fronteira luso-espanhola"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b07-en3",
+  "k": "xmx682fava",
+  "s": "Geografia · fronteiras",
+  "t": "Três países estão rodeados por um só país",
+  "b": "O Lesoto está todo dentro da África do Sul, e São Marinho e o Vaticano estão dentro de Itália. São os únicos países totalmente rodeados por um único outro país.",
+  "p": "Num mapa de África, procura o Lesoto, no meio da África do Sul.",
+  "q": "Que países estão totalmente rodeados por um único outro país?",
+  "a": "O Lesoto, São Marinho e o Vaticano.",
+  "x": null,
+  "d": [
+   "O Lesoto é também o único país com todo o território acima dos mil metros de altitude.",
+   "O Vaticano é o país mais pequeno do mundo, com menos de meio quilómetro quadrado.",
+   "São Marinho afirma ser a república mais antiga do mundo ainda existente."
+  ],
+  "r": [
+   "Tema: microestados",
+   "Tema: Lesoto"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b07-en4",
+  "k": "xmx682fava",
+  "s": "Geografia · fronteiras",
+  "t": "Llívia é uma vila espanhola dentro de França",
+  "b": "Llívia, nos Pirenéus, ficou separada de Espanha por um pormenor do tratado de 1659: França recebia as aldeias da região, e Llívia era considerada uma vila, não uma aldeia.",
+  "p": "Repara como uma palavra num tratado pode decidir fronteiras durante séculos.",
+  "q": "Porque é que Llívia ficou espanhola, rodeada por França?",
+  "a": "Porque o tratado cedia aldeias e Llívia foi considerada uma vila.",
+  "x": null,
+  "d": [
+   "O Tratado dos Pirenéus, de 1659, pôs fim a uma guerra entre França e Espanha.",
+   "Uma estrada neutra liga Llívia a Espanha.",
+   "Llívia tem uma das farmácias mais antigas da Europa, hoje transformada em museu."
+  ],
+  "r": [
+   "Tema: Tratado dos Pirenéus",
+   "Tema: enclaves"
+  ],
+  "m": "fence",
+  "ver": true
+ },
+ {
+  "id": "b07-rp1",
+  "k": "xmx682fava",
+  "s": "Geografia · Portugal",
+  "t": "O ponto mais alto de Portugal fica nos Açores",
+  "b": "A montanha do Pico, na ilha do Pico, tem 2351 metros e é o ponto mais alto de Portugal. No continente, o ponto mais alto é a Torre, na Serra da Estrela, com 1993 metros.",
+  "p": "Se fores ao Pico, informa-te sobre a subida, que exige preparação e registo prévio.",
+  "q": "Qual é o ponto mais alto de Portugal?",
+  "a": "A montanha do Pico, nos Açores, com 2351 metros.",
+  "x": null,
+  "d": [
+   "O Pico é um vulcão e é também um dos pontos mais altos do Atlântico.",
+   "A Torre tem um marco que leva a altitude aos 2000 metros, colocado por iniciativa de D. João VI.",
+   "A paisagem da vinha do Pico é Património Mundial da UNESCO."
+  ],
+  "r": [
+   "Tema: ilha do Pico",
+   "Tema: Serra da Estrela"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b07-rp2",
+  "k": "xmx682fava",
+  "s": "Geografia · Portugal",
+  "t": "O Mondego é o maior rio só português",
+  "b": "O Tejo, o Douro e o Guadiana nascem em Espanha. O Mondego, que nasce na Serra da Estrela e desagua na Figueira da Foz, é o maior rio que corre só em Portugal.",
+  "p": "Num passeio a Coimbra, repara no Mondego e nas suas cheias históricas.",
+  "q": "Qual é o maior rio que nasce e corre só em território português?",
+  "a": "O Mondego.",
+  "x": null,
+  "d": [
+   "O Mondego tem cerca de 230 quilómetros.",
+   "Coimbra sofreu durante séculos com cheias do rio, que obrigaram a reconstruir parte do Mosteiro de Santa Clara-a-Velha.",
+   "O Tejo é o maior rio da Península Ibérica e desagua em Lisboa."
+  ],
+  "r": [
+   "Tema: Mosteiro de Santa Clara-a-Velha",
+   "Tema: rios de Portugal"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b07-rp3",
+  "k": "xmx682fava",
+  "s": "Geografia · Portugal",
+  "t": "O Douro tem uma das regiões vinícolas demarcadas mais antigas",
+  "b": "Em 1756, o Marquês de Pombal criou a Região Demarcada do Douro, para proteger a qualidade do vinho do Porto. É uma das regiões vinícolas regulamentadas mais antigas do mundo.",
+  "p": "Numa visita ao Douro, repara nos socalcos escavados nas encostas de xisto.",
+  "q": "Quando foi criada a Região Demarcada do Douro?",
+  "a": "Em 1756.",
+  "x": null,
+  "d": [
+   "Os socalcos foram construídos à mão ao longo de séculos.",
+   "O Alto Douro Vinhateiro é Património Mundial da UNESCO desde 2001.",
+   "O vinho era levado rio abaixo em barcos rabelos até Vila Nova de Gaia."
+  ],
+  "r": [
+   "Tema: vinho do Porto",
+   "Tema: barcos rabelos"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b07-rp4",
+  "k": "xmx682fava",
+  "s": "Geografia · Portugal",
+  "t": "Portugal é sobretudo mar",
+  "b": "Graças aos Açores e à Madeira, a zona económica exclusiva de Portugal é muito maior do que o território terrestre. Portugal pediu ainda o alargamento da plataforma continental.",
+  "p": "Procura um mapa da zona marítima portuguesa e compara-a com o continente.",
+  "q": "Porque é que Portugal tem uma zona marítima tão grande?",
+  "a": "Por causa dos arquipélagos dos Açores e da Madeira.",
+  "x": null,
+  "d": [
+   "A zona económica exclusiva estende-se até 200 milhas náuticas da costa.",
+   "O pedido de extensão da plataforma continental foi entregue às Nações Unidas em 2009.",
+   "O mar português guarda grande biodiversidade, incluindo fontes hidrotermais nos Açores."
+  ],
+  "r": [
+   "Tema: plataforma continental",
+   "Tema: economia do mar"
+  ],
+  "m": "octo",
+  "ver": true
+ },
+ {
+  "id": "b07-ds1",
+  "k": "xmx682fava",
+  "s": "Geografia · desertos",
+  "t": "O maior deserto do mundo é gelado",
+  "b": "Um deserto define-se pela pouca chuva, não pelo calor. Por isso o maior deserto do mundo é a Antártida, seguida do Ártico. O Saara é o maior deserto quente.",
+  "p": "Repara que «deserto» fala de água, não de temperatura.",
+  "q": "Qual é o maior deserto do mundo?",
+  "a": "A Antártida.",
+  "x": null,
+  "d": [
+   "Na Antártida, a maior parte da precipitação cai como neve em quantidades muito pequenas.",
+   "Os Vales Secos da Antártida não têm neve nem gelo há muito tempo.",
+   "Cerca de um terço da superfície terrestre é deserto ou semideserto."
+  ],
+  "r": [
+   "Tema: Antártida",
+   "Tema: clima"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b07-ds2",
+  "k": "xmx682fava",
+  "s": "Geografia · desertos",
+  "t": "No Atacama há zonas onde quase nunca chove",
+  "b": "O deserto do Atacama, no Chile, é o deserto não polar mais seco do mundo. Algumas estações meteorológicas registaram anos seguidos sem chuva.",
+  "p": "Repara nas imagens de telescópios do Atacama: o céu limpo é ideal para observar o universo.",
+  "q": "Qual é o deserto não polar mais seco do mundo?",
+  "a": "O Atacama, no Chile.",
+  "x": null,
+  "d": [
+   "A secura vem da corrente fria de Humboldt e das montanhas que bloqueiam a humidade.",
+   "O Atacama tem alguns dos maiores observatórios astronómicos do mundo.",
+   "A NASA testou lá equipamentos para Marte, pelo solo semelhante."
+  ],
+  "r": [
+   "Tema: observatórios no Chile",
+   "Tema: corrente de Humboldt"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b07-ds3",
+  "k": "xmx682fava",
+  "s": "Geografia · desertos",
+  "t": "O Saara já foi verde",
+  "b": "Há milhares de anos, o Saara tinha lagos, savana e animais como girafas e hipopótamos. Pinturas rupestres mostram essa paisagem. Mudanças na órbita da Terra secaram a região.",
+  "p": "Procura imagens das pinturas rupestres de Tassili n'Ajjer, na Argélia.",
+  "q": "O que mostram as pinturas rupestres do Saara?",
+  "a": "Uma paisagem verde, com animais que precisam de água.",
+  "x": null,
+  "d": [
+   "O período chamado Saara verde terminou há cerca de cinco mil anos.",
+   "A mudança foi causada por variações na inclinação e na órbita da Terra, que alteraram as monções.",
+   "A poeira do Saara fertiliza hoje a Amazónia, levada pelo vento através do Atlântico."
+  ],
+  "r": [
+   "Tema: Saara verde",
+   "Tema: ciclos de Milankovitch"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b07-ds4",
+  "k": "xmx682fava",
+  "s": "Geografia · desertos",
+  "t": "A maior parte do Saara não é areia",
+  "b": "As dunas de areia ocupam só uma parte do Saara, talvez um quarto. O resto são planícies de pedra e cascalho, montanhas e planaltos rochosos.",
+  "p": "Repara que as imagens de dunas mostram só uma parte dos desertos.",
+  "q": "Que parte do Saara é coberta por dunas de areia?",
+  "a": "Apenas uma parte, talvez um quarto.",
+  "x": null,
+  "d": [
+   "Os mares de dunas chamam-se ergs e as planícies pedregosas chamam-se regs.",
+   "O Saara tem montanhas com mais de 3000 metros, como o Emi Koussi, no Chade.",
+   "À noite, a temperatura no deserto pode descer muito, porque o ar seco não retém o calor."
+  ],
+  "r": [
+   "Tema: geomorfologia",
+   "Tema: Saara"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b07-fl1",
+  "k": "xmx682ftmj",
+  "s": "Natureza · floresta portuguesa",
+  "t": "Portugal é o maior produtor mundial de cortiça",
+  "b": "Portugal produz cerca de metade da cortiça do mundo. O sobreiro é descascado sem ser abatido, de nove em nove anos, e a árvore continua a viver.",
+  "p": "Quando abrires uma garrafa com rolha de cortiça, lembra-te do montado alentejano.",
+  "q": "Que país é o maior produtor mundial de cortiça?",
+  "a": "Portugal.",
+  "x": null,
+  "d": [
+   "O sobreiro é a árvore nacional de Portugal desde 2011.",
+   "O ano do descortiçamento costuma ser pintado no tronco.",
+   "O montado é um ecossistema rico, com aves raras como a águia-imperial."
+  ],
+  "r": [
+   "Tema: montado",
+   "Tema: sobreiro"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b07-fl2",
+  "k": "xmx682ftmj",
+  "s": "Natureza · floresta portuguesa",
+  "t": "Os incêndios de 2017 foram os mais mortíferos de Portugal",
+  "b": "Em junho de 2017, o incêndio de Pedrógão Grande matou 66 pessoas. Em outubro, outros grandes incêndios causaram mais dezenas de mortes.",
+  "p": "Informa-te sobre as regras de limpeza de terrenos e o que fazer em caso de incêndio.",
+  "q": "Quantas pessoas morreram no incêndio de Pedrógão Grande, em 2017?",
+  "a": "66.",
+  "x": null,
+  "d": [
+   "Muitas vítimas morreram em fuga, numa estrada nacional.",
+   "Os incêndios levaram a mudanças na proteção civil e na gestão da floresta.",
+   "Calor extremo, vento, floresta contínua e abandono rural contribuíram para a gravidade."
+  ],
+  "r": [
+   "Tema: gestão de combustíveis",
+   "Tema: proteção civil"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b07-fl3",
+  "k": "xmx682ftmj",
+  "s": "Natureza · floresta portuguesa",
+  "t": "Algumas plantas precisam do fogo",
+  "b": "Em ecossistemas mediterrânicos, algumas plantas rebentam depressa depois do fogo e certos pinheiros libertam sementes com o calor. O problema são os incêndios demasiado frequentes e intensos.",
+  "p": "Repara, depois de um incêndio, em como algumas plantas regressam em poucas semanas.",
+  "q": "Como reagem algumas plantas mediterrânicas ao fogo?",
+  "a": "Rebentam depressa ou libertam sementes com o calor.",
+  "x": null,
+  "d": [
+   "O sobreiro resiste melhor ao fogo graças à cortiça, que isola o tronco.",
+   "Incêndios muito frequentes impedem a recuperação e favorecem espécies invasoras.",
+   "O fogo controlado é usado em algumas zonas para reduzir o combustível."
+  ],
+  "r": [
+   "Tema: fogo controlado",
+   "Tema: ecologia mediterrânica"
+  ],
+  "m": "bounce",
+  "ver": true
+ },
+ {
+  "id": "b07-fl4",
+  "k": "xmx682ftmj",
+  "s": "Natureza · floresta portuguesa",
+  "t": "Uma floresta em mosaico arde menos",
+  "b": "Florestas contínuas de uma só espécie espalham o fogo depressa. Paisagens com mosaicos de campos, florestas variadas e zonas agrícolas travam a propagação.",
+  "p": "Se tens terreno, mantém as faixas de gestão de combustível à volta das casas.",
+  "q": "Porque é que uma paisagem em mosaico ajuda contra incêndios?",
+  "a": "Porque as descontinuidades travam a propagação do fogo.",
+  "x": null,
+  "d": [
+   "O abandono da agricultura deixou muitos campos cobertos de mato, o que aumenta o combustível.",
+   "Espécies como o carvalho e o castanheiro ardem menos facilmente do que o eucalipto e o pinheiro.",
+   "Pastoreio e agricultura ajudam a manter as descontinuidades."
+  ],
+  "r": [
+   "Tema: ordenamento do território",
+   "Tema: floresta autóctone"
+  ],
+  "m": "quad",
+  "ver": true
+ },
+ {
+  "id": "b07-mi1",
+  "k": "xmx682ftmj",
+  "s": "Natureza · migração das aves",
+  "t": "Muitas cegonhas deixaram de migrar",
+  "b": "As cegonhas-brancas migravam para África no inverno. Hoje muitas ficam em Portugal todo o ano, alimentando-se em aterros e arrozais.",
+  "p": "Repara nos ninhos de cegonha em torres e postes, mesmo no inverno.",
+  "q": "Porque é que muitas cegonhas deixaram de migrar?",
+  "a": "Porque encontram alimento todo o ano, por exemplo em aterros.",
+  "x": null,
+  "d": [
+   "O número de cegonhas em Portugal aumentou muito desde os anos 1990.",
+   "Estudos com emissores GPS seguiram as cegonhas para perceber estas mudanças.",
+   "O fecho de aterros a céu aberto pode voltar a mudar o comportamento."
+  ],
+  "r": [
+   "Tema: aves e alterações humanas",
+   "Tema: cegonha-branca"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b07-mi2",
+  "k": "xmx682ftmj",
+  "s": "Natureza · migração das aves",
+  "t": "A andorinha-do-mar-ártica vive num verão quase permanente",
+  "b": "A andorinha-do-mar-ártica viaja todos os anos entre o Ártico e a Antártida. É a maior migração conhecida de qualquer animal e passa grande parte do ano com luz do dia.",
+  "p": "Pensa na distância que uma ave de pouco mais de cem gramas consegue percorrer.",
+  "q": "Que ave faz a maior migração conhecida?",
+  "a": "A andorinha-do-mar-ártica.",
+  "x": null,
+  "d": [
+   "Ao longo da vida, a distância total equivale a várias viagens de ida e volta à Lua.",
+   "Estudos com geolocalizadores mostraram que não seguem uma linha reta, mas aproveitam os ventos.",
+   "Algumas passam pela costa portuguesa na migração."
+  ],
+  "r": [
+   "Tema: rotas migratórias",
+   "Tema: aves marinhas"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b07-mi3",
+  "k": "xmx682ftmj",
+  "s": "Natureza · migração das aves",
+  "t": "As aves orientam-se pelo campo magnético",
+  "b": "As aves migratórias usam o Sol, as estrelas, pontos de referência e o campo magnético da Terra para se orientarem. Como sentem o campo magnético ainda é estudado.",
+  "p": "Numa noite de outono, repara que muitas aves migram de noite.",
+  "q": "Que pistas usam as aves para se orientar na migração?",
+  "a": "O Sol, as estrelas, pontos de referência e o campo magnético.",
+  "x": null,
+  "d": [
+   "Uma das hipóteses envolve proteínas nos olhos sensíveis ao campo magnético.",
+   "Em experiências com planetários, aves jovens aprenderam a orientar-se pelas estrelas.",
+   "A poluição luminosa pode desorientar aves que migram de noite."
+  ],
+  "r": [
+   "Tema: magnetorreceção",
+   "Tema: poluição luminosa"
+  ],
+  "m": "range",
+  "ver": true
+ },
+ {
+  "id": "b07-mi4",
+  "k": "xmx682ftmj",
+  "s": "Natureza · migração das aves",
+  "t": "Uma ave voa mais de onze mil quilómetros sem parar",
+  "b": "O fuselo voa do Alasca à Nova Zelândia sem pousar, comer ou beber, durante mais de uma semana. Antes da viagem, engorda muito e encolhe órgãos de que não precisa.",
+  "p": "Procura no outono os fuselos nos estuários portugueses: alguns fazem escala cá.",
+  "q": "Que ave faz voos de mais de onze mil quilómetros sem parar?",
+  "a": "O fuselo.",
+  "x": null,
+  "d": [
+   "Em 2022, um fuselo seguido com emissor voou mais de 13 mil quilómetros sem parar.",
+   "As aves usam os ventos favoráveis para poupar energia.",
+   "As populações europeias passam por estuários como o do Tejo."
+  ],
+  "r": [
+   "Tema: aves limícolas",
+   "Tema: estuário do Tejo"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b07-cz1",
+  "k": "xmx682ftmj",
+  "s": "Natureza · oceanos e clima",
+  "t": "O oceano absorve parte do CO₂ que emitimos",
+  "b": "O oceano absorve cerca de um quarto do dióxido de carbono libertado pelas atividades humanas. Isso abranda o aquecimento, mas tem um custo.",
+  "p": "Lembra-te de que o oceano está a trabalhar como travão do clima.",
+  "q": "Que parte do CO₂ emitido pelos humanos é absorvida pelo oceano?",
+  "a": "Cerca de um quarto.",
+  "x": null,
+  "d": [
+   "O oceano também absorveu a maior parte do calor extra acumulado na Terra nas últimas décadas.",
+   "A água fria absorve mais CO₂ do que a quente, por isso o aquecimento reduz esta capacidade.",
+   "As medições contínuas de CO₂ no oceano começaram na segunda metade do século XX."
+  ],
+  "r": [
+   "Tema: ciclo do carbono",
+   "Relatórios do IPCC"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b07-cz2",
+  "k": "xmx682ftmj",
+  "s": "Natureza · oceanos e clima",
+  "t": "O CO₂ está a tornar o mar mais ácido",
+  "b": "Quando o CO₂ se dissolve, forma ácido carbónico. O oceano está mais ácido do que antes da Revolução Industrial, o que dificulta a vida de corais, moluscos e outros animais com conchas.",
+  "p": "Repara que os mexilhões e as ostras dependem de água com química estável.",
+  "q": "Porque está o oceano a ficar mais ácido?",
+  "a": "Porque absorve CO₂, que forma ácido carbónico na água.",
+  "x": null,
+  "d": [
+   "O pH médio da superfície do oceano desceu cerca de 0,1 desde o início da era industrial.",
+   "Como a escala de pH é logarítmica, isso corresponde a um aumento de cerca de 30% na acidez.",
+   "A acidificação junta-se ao aquecimento como ameaça aos recifes de coral."
+  ],
+  "r": [
+   "Tema: recifes de coral",
+   "Tema: acidificação dos oceanos"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b07-cz3",
+  "k": "xmx682ftmj",
+  "s": "Natureza · oceanos e clima",
+  "t": "As pradarias marinhas guardam muito carbono",
+  "b": "Plantas marinhas como as ervas marinhas e os sapais guardam carbono nos sedimentos durante séculos. Chama-se a isto carbono azul.",
+  "p": "Na Ria Formosa ou no Sado, procura as pradarias marinhas na maré baixa.",
+  "q": "O que é o carbono azul?",
+  "a": "O carbono guardado por ecossistemas costeiros e marinhos, como pradarias marinhas e sapais.",
+  "x": null,
+  "d": [
+   "As pradarias marinhas ocupam pouca área, mas guardam proporcionalmente muito carbono.",
+   "Também servem de berçário para peixes e cavalos-marinhos.",
+   "A Ria Formosa tem uma das maiores populações de cavalos-marinhos do mundo, embora tenha diminuído."
+  ],
+  "r": [
+   "Tema: Ria Formosa",
+   "Tema: cavalos-marinhos"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b07-cz4",
+  "k": "xmx682ftmj",
+  "s": "Natureza · oceanos e clima",
+  "t": "O plâncton leva carbono para o fundo do mar",
+  "b": "Quando o plâncton morre ou é comido, parte do carbono afunda em partículas e fezes. Esta bomba biológica retira carbono da superfície durante séculos.",
+  "p": "Pensa que organismos microscópicos ajudam a regular o clima do planeta.",
+  "q": "O que é a bomba biológica do oceano?",
+  "a": "O transporte de carbono para o fundo através do plâncton que afunda.",
+  "x": null,
+  "d": [
+   "Parte desse carbono fica guardada nos sedimentos durante milhares de anos.",
+   "Baleias também contribuem: as suas fezes fertilizam o plâncton à superfície.",
+   "Propostas de fertilizar o oceano com ferro para aumentar este efeito são controversas."
+  ],
+  "r": [
+   "Tema: plâncton",
+   "Tema: geoengenharia"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b07-li1",
+  "k": "xmx682g94v",
+  "s": "Tecnologia · baterias",
+  "t": "As baterias de lítio valeram um Nobel",
+  "b": "As baterias de iões de lítio, nos telemóveis e carros elétricos, valeram o Prémio Nobel da Química de 2019 a John Goodenough, Stanley Whittingham e Akira Yoshino.",
+  "p": "Repara quantos aparelhos à tua volta dependem destas baterias.",
+  "q": "Que invenção valeu o Nobel da Química de 2019?",
+  "a": "As baterias de iões de lítio.",
+  "x": null,
+  "d": [
+   "Goodenough tinha 97 anos quando recebeu o prémio, o mais velho de sempre.",
+   "A primeira bateria comercial de iões de lítio foi lançada pela Sony em 1991.",
+   "O lítio é o metal mais leve, o que permite guardar muita energia em pouco peso."
+  ],
+  "r": [
+   "Tema: carros elétricos",
+   "Tema: armazenamento de energia"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b07-li2",
+  "k": "xmx682g94v",
+  "s": "Tecnologia · baterias",
+  "t": "Carregar entre 20 e 80% ajuda a bateria a durar",
+  "b": "As baterias de lítio degradam-se mais quando passam muito tempo a 100% ou descem a zero, e com calor. Manter a carga numa faixa intermédia prolonga a vida.",
+  "p": "Ativa a carga otimizada do telemóvel e evita deixá-lo ao sol a carregar.",
+  "q": "Que hábitos prolongam a vida de uma bateria de lítio?",
+  "a": "Evitar extremos de carga e calor.",
+  "x": null,
+  "d": [
+   "Muitos telemóveis e carros têm opções para limitar a carga a 80% ou atrasar o fim da carga.",
+   "Os carregamentos rápidos aquecem mais a bateria, o que pode acelerar o desgaste.",
+   "Uma bateria perde capacidade aos poucos, mesmo sem uso."
+  ],
+  "r": [
+   "Tema: autonomia dos carros elétricos",
+   "Tema: carregamento rápido"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b07-li3",
+  "k": "xmx682g94v",
+  "s": "Tecnologia · baterias",
+  "t": "Dentro da bateria, iões viajam de um lado para o outro",
+  "b": "Ao carregar, os iões de lítio passam do elétrodo positivo para o negativo; ao usar, fazem o caminho inverso. É esse movimento que guarda e liberta energia.",
+  "p": "Pensa na bateria como dois armazéns entre os quais os iões vão e voltam.",
+  "q": "O que acontece aos iões de lítio quando a bateria é usada?",
+  "a": "Passam do elétrodo negativo para o positivo, libertando energia.",
+  "x": null,
+  "d": [
+   "Um separador fino impede que os elétrodos se toquem, o que causaria um curto-circuito.",
+   "Muitas baterias usam grafite no elétrodo negativo.",
+   "Investiga-se baterias de estado sólido, que podem ser mais seguras e guardar mais energia."
+  ],
+  "r": [
+   "Tema: baterias de estado sólido",
+   "Tema: eletroquímica"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b07-li4",
+  "k": "xmx682g94v",
+  "s": "Tecnologia · baterias",
+  "t": "Uma bateria danificada pode incendiar-se",
+  "b": "Se uma bateria de lítio for perfurada, esmagada ou sobreaquecer, pode entrar em fuga térmica: aquece cada vez mais e pode pegar fogo. Por isso há regras para transportá-las em aviões.",
+  "p": "Não uses baterias inchadas e entrega-as num ponto de recolha.",
+  "q": "O que é a fuga térmica numa bateria?",
+  "a": "Um aquecimento descontrolado que se alimenta a si próprio e pode causar fogo.",
+  "x": null,
+  "d": [
+   "As companhias aéreas exigem que as baterias de reserva viajem na bagagem de cabine.",
+   "Uma bateria inchada é sinal de que algo correu mal no interior.",
+   "As baterias usadas devem ser recicladas, também para recuperar materiais valiosos."
+  ],
+  "r": [
+   "Tema: reciclagem de baterias",
+   "Tema: segurança elétrica"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b07-pw1",
+  "k": "xmx682g94v",
+  "s": "Tecnologia · segurança digital",
+  "t": "Uma password longa vale mais do que uma complicada",
+  "b": "Uma frase-passe longa, com várias palavras ao acaso, é mais difícil de adivinhar do que uma palavra curta cheia de símbolos. E é mais fácil de lembrar.",
+  "p": "Troca a tua password mais importante por uma frase de quatro ou cinco palavras ao acaso.",
+  "q": "O que torna uma password mais segura: o comprimento ou os símbolos?",
+  "a": "Sobretudo o comprimento.",
+  "x": null,
+  "d": [
+   "As recomendações do instituto americano NIST deixaram de exigir trocas periódicas e regras de símbolos obrigatórias.",
+   "Frases óbvias, como versos de canções, são fáceis de adivinhar.",
+   "Uma tira de banda desenhada XKCD tornou famosa a ideia das frases-passe."
+  ],
+  "r": [
+   "Tema: gestores de passwords",
+   "Tema: NIST"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b07-pw2",
+  "k": "xmx682g94v",
+  "s": "Tecnologia · segurança digital",
+  "t": "Repetir passwords é o maior risco",
+  "b": "Quando um site é atacado, as passwords roubadas são testadas noutros serviços. Quem repete a mesma password fica exposto em todo o lado.",
+  "p": "Usa um gestor de passwords para teres uma diferente em cada site.",
+  "q": "Porque é perigoso repetir a mesma password?",
+  "a": "Porque, se um site for atacado, a password pode ser usada noutros serviços.",
+  "x": null,
+  "d": [
+   "Este tipo de ataque chama-se credential stuffing, preenchimento de credenciais.",
+   "Sites como Have I Been Pwned permitem ver se o teu email apareceu em fugas de dados.",
+   "Os gestores de passwords criam e guardam passwords únicas por ti."
+  ],
+  "r": [
+   "Tema: fugas de dados",
+   "Tema: Have I Been Pwned"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b07-pw3",
+  "k": "xmx682g94v",
+  "s": "Tecnologia · segurança digital",
+  "t": "A autenticação em dois passos trava a maioria dos ataques",
+  "b": "Pedir um segundo fator, como um código ou uma aplicação no telemóvel, impede o acesso mesmo que a password seja roubada.",
+  "p": "Ativa hoje a autenticação em dois passos no teu email principal.",
+  "q": "Para que serve a autenticação em dois passos?",
+  "a": "Para impedir o acesso mesmo que a password seja roubada.",
+  "x": null,
+  "d": [
+   "Os códigos por SMS são melhores do que nada, mas as aplicações de autenticação são mais seguras.",
+   "Os atacantes tentam enganar as pessoas para lhes darem o código: nunca o digas a ninguém.",
+   "O email principal é o mais importante, porque permite recuperar as outras contas."
+  ],
+  "r": [
+   "Tema: phishing",
+   "Tema: aplicações de autenticação"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b07-pw4",
+  "k": "xmx682g94v",
+  "s": "Tecnologia · segurança digital",
+  "t": "As chaves de acesso podem substituir as passwords",
+  "b": "As chaves de acesso, ou passkeys, usam o telemóvel ou o computador para provar quem és, com a impressão digital ou o rosto. Não há password para roubar.",
+  "p": "Experimenta criar uma chave de acesso numa conta que já o permita.",
+  "q": "O que são chaves de acesso, ou passkeys?",
+  "a": "Um método de autenticação sem password, que usa o dispositivo e a biometria.",
+  "x": null,
+  "d": [
+   "Assentam num padrão da aliança FIDO, apoiado por empresas como Apple, Google e Microsoft.",
+   "A biometria fica no teu dispositivo e não é enviada para o site.",
+   "São também resistentes ao phishing, porque só funcionam no site certo."
+  ],
+  "r": [
+   "Tema: aliança FIDO",
+   "Tema: biometria"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b07-fo1",
+  "k": "xmx682g94v",
+  "s": "Tecnologia · fibra ótica",
+  "t": "A fibra ótica transporta a internet em luz",
+  "b": "Numa fibra ótica, a luz viaja por um fio de vidro mais fino do que um cabelo, presa por reflexão interna total. Assim transporta enormes quantidades de dados.",
+  "p": "Se tens fibra em casa, repara no cabo fino que chega ao router.",
+  "q": "Que fenómeno mantém a luz dentro da fibra ótica?",
+  "a": "A reflexão interna total.",
+  "x": null,
+  "d": [
+   "Charles Kao recebeu o Nobel da Física de 2009 por mostrar que a fibra de vidro podia transmitir luz a longas distâncias.",
+   "A luz é ligada e desligada muito depressa para representar zeros e uns.",
+   "A fibra é menos afetada por interferências elétricas do que o cobre."
+  ],
+  "r": [
+   "Tema: Charles Kao",
+   "Tema: redes de telecomunicações"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b07-fo2",
+  "k": "xmx682g94v",
+  "s": "Tecnologia · fibra ótica",
+  "t": "Quase toda a internet entre continentes passa pelo fundo do mar",
+  "b": "Mais de 95% do tráfego internacional de internet passa por cabos submarinos de fibra ótica, não por satélites. Há centenas de cabos no fundo dos oceanos.",
+  "p": "Procura um mapa dos cabos submarinos e repara quantos chegam a Portugal.",
+  "q": "Por onde passa a maior parte do tráfego de internet entre continentes?",
+  "a": "Por cabos submarinos de fibra ótica.",
+  "x": null,
+  "d": [
+   "O primeiro cabo telegráfico transatlântico foi lançado em 1858 e funcionou poucas semanas.",
+   "Os cabos são por vezes danificados por âncoras de navios e por redes de pesca.",
+   "Os cabos modernos são grossos como uma mangueira de jardim, com proteção perto da costa."
+  ],
+  "r": [
+   "Tema: cabos submarinos",
+   "Tema: cabo transatlântico de 1858"
+  ],
+  "m": "link",
+  "ver": true
+ },
+ {
+  "id": "b07-fo3",
+  "k": "xmx682g94v",
+  "s": "Tecnologia · fibra ótica",
+  "t": "Portugal é uma porta de entrada da internet na Europa",
+  "b": "Pela posição atlântica, Portugal recebe vários cabos submarinos. O cabo EllaLink, inaugurado em 2021, liga Sines diretamente ao Brasil.",
+  "p": "Lembra-te de que a costa portuguesa é também uma infraestrutura digital.",
+  "q": "Que cabo submarino liga diretamente Portugal ao Brasil desde 2021?",
+  "a": "O EllaLink.",
+  "x": null,
+  "d": [
+   "Sines tem atraído centros de dados por causa dos cabos e da energia disponível.",
+   "Outros cabos ligam Portugal a África, à América do Norte e às ilhas.",
+   "Os Açores e a Madeira dependem de cabos submarinos para a ligação ao continente."
+  ],
+  "r": [
+   "Tema: centros de dados",
+   "Tema: Sines"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b07-fo4",
+  "k": "xmx682g94v",
+  "s": "Tecnologia · fibra ótica",
+  "t": "A luz na fibra é mais lenta do que no vácuo",
+  "b": "No vidro, a luz viaja cerca de um terço mais devagar do que no vácuo. Para negociações financeiras ultrarrápidas, até isso conta.",
+  "p": "Repara que a distância física continua a importar na internet.",
+  "q": "A luz viaja à mesma velocidade numa fibra ótica e no vácuo?",
+  "a": "Não, no vidro é cerca de um terço mais lenta.",
+  "x": null,
+  "d": [
+   "Um sinal entre Lisboa e Nova Iorque demora dezenas de milissegundos, só pela distância.",
+   "Empresas de negociação de alta frequência usaram ligações de micro-ondas, mais rápidas pelo ar.",
+   "Por isso os serviços na internet guardam cópias dos dados perto dos utilizadores."
+  ],
+  "r": [
+   "Tema: latência",
+   "Livro: Flash Boys · Michael Lewis"
+  ],
+  "m": "clock",
+  "ver": true
+ }
+]

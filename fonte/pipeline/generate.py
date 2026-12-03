@@ -145,7 +145,7 @@ def main():
     print(f"A usar: {ENGINE['motor']}" + (f" · modelo {args.modelo}" if args.modelo else ""), flush=True)
     CATS.clear()
     CATS.update(load_cats(args.cats))
-    cat = json.loads((HERE / "catalog.json").read_text(encoding="utf-8"))[: args.limit]
+    cat = [e for e in json.loads((HERE / "catalog.json").read_text(encoding="utf-8")) if not e.get("feito")][: args.limit]
     bad = sorted({e["k"] for e in cat if e["k"] not in CATS})
     if bad:
         sys.exit(f"Categorias desconhecidas no catalog.json: {', '.join(bad)}.\nDisponíveis: {', '.join(CATS)}.\nExporta o categorias.json na app (Definições) e põe-no ao lado do script.")

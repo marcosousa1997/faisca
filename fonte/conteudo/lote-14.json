@@ -1,0 +1,706 @@
+[
+ {
+  "id": "b14-pp1",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · preços",
+  "t": "Uma opção pior pode tornar outra irresistível",
+  "b": "Dan Ariely mostrou o efeito chamariz com assinaturas de uma revista: digital, papel, ou papel e digital pelo mesmo preço do papel. A opção só papel quase ninguém escolhia, mas fazia o pacote completo parecer ótimo.",
+  "p": "Quando vires três opções, pergunta se uma está lá só para empurrar outra.",
+  "q": "O que é o efeito chamariz?",
+  "a": "Uma opção pouco atraente que faz outra parecer melhor por comparação.",
+  "x": null,
+  "d": [
+   "Quando Ariely retirou a opção chamariz, mais pessoas escolheram a assinatura mais barata.",
+   "Os menus de restaurantes e os tamanhos de bebidas usam este efeito.",
+   "Também se chama efeito de dominância assimétrica."
+  ],
+  "r": [
+   "Livro: Previsivelmente Irracional · Dan Ariely",
+   "Tema: arquitetura de escolhas"
+  ],
+  "m": "quad",
+  "ver": true
+ },
+ {
+  "id": "b14-pp2",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · preços",
+  "t": "Há produtos que vendem mais por serem caros",
+  "b": "Os bens de Veblen são aqueles cuja procura sobe com o preço, porque o preço alto sinaliza estatuto. Malas de luxo e relógios caros são exemplos.",
+  "p": "Pergunta-te, numa compra cara, se estás a pagar pela qualidade ou pelo sinal.",
+  "q": "O que são bens de Veblen?",
+  "a": "Bens cuja procura aumenta quando o preço sobe, por sinalizarem estatuto.",
+  "x": null,
+  "d": [
+   "O nome vem do economista Thorstein Veblen, que falou de consumo conspícuo em 1899.",
+   "Baixar o preço destes produtos pode prejudicar as vendas.",
+   "Algumas marcas destroem stock por vender para não fazer descontos, uma prática criticada."
+  ],
+  "r": [
+   "Livro: A Teoria da Classe Ociosa · Thorstein Veblen",
+   "Tema: consumo conspícuo"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b14-pp3",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · preços",
+  "t": "O grátis é um preço muito poderoso",
+  "b": "Dan Ariely mostrou que a diferença entre um cêntimo e zero muda muito o comportamento. Os modelos freemium dão o básico grátis e cobram pelas funções extra.",
+  "p": "Repara no que pagas com dados ou atenção quando um serviço é grátis.",
+  "q": "O que é o modelo freemium?",
+  "a": "Oferecer o serviço básico grátis e cobrar pelas funções extra.",
+  "x": null,
+  "d": [
+   "Numa experiência, as pessoas trocavam um chocolate melhor e barato por um pior quando este passava a grátis.",
+   "Muitas aplicações conseguem que só uma pequena parte dos utilizadores pague, mas isso chega para o negócio.",
+   "Quando um produto é grátis, muitas vezes o produto és tu, através dos teus dados e atenção."
+  ],
+  "r": [
+   "Livro: Previsivelmente Irracional · Dan Ariely",
+   "Tema: economia da atenção"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b14-pp4",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · preços",
+  "t": "As subscrições tornam os pagamentos invisíveis",
+  "b": "Pagar todos os meses um valor pequeno custa menos psicologicamente do que pagar tudo de uma vez. Por isso muitos produtos passaram de compra única a subscrição.",
+  "p": "Soma as tuas subscrições num ano e compara com o que pagarias de uma vez.",
+  "q": "Porque preferem muitas empresas o modelo de subscrição?",
+  "a": "Porque dá receita regular e os pagamentos pequenos doem menos aos clientes.",
+  "x": null,
+  "d": [
+   "As empresas valorizam a receita recorrente, que é mais previsível.",
+   "Também ganham com a inércia de quem se esquece de cancelar.",
+   "Alguns clientes preferem pagar mais por uma compra única, sem compromissos."
+  ],
+  "r": [
+   "Tema: economia da subscrição",
+   "Tema: viés do status quo"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b14-ma1",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · marcas",
+  "t": "Às cegas, a marca deixa de mandar",
+  "b": "Nos anos 1970 e 1980, a Pepsi fez testes de sabor às cegas e muitas pessoas preferiram-na à Coca-Cola. Com as marcas à vista, a preferência mudava.",
+  "p": "Faz um teste cego em casa com duas marcas de algo que compras.",
+  "q": "O que mostrou o Desafio Pepsi?",
+  "a": "Que às cegas muitos preferiam Pepsi, mas com as marcas visíveis a preferência mudava.",
+  "x": null,
+  "d": [
+   "Um estudo de 2004 com ressonância magnética mostrou que saber a marca ativa zonas do cérebro ligadas à memória e às emoções.",
+   "A Coca-Cola reagiu em 1985 com a New Coke, que foi um fracasso e foi retirada em poucos meses.",
+   "Provas pequenas favorecem bebidas mais doces, o que pode ter ajudado a Pepsi."
+  ],
+  "r": [
+   "Tema: New Coke",
+   "Tema: neuromarketing"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b14-ma2",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · marcas",
+  "t": "As marcas próprias podem ser feitas pelos mesmos fabricantes",
+  "b": "Muitos produtos de marca própria de supermercados ou lojas são feitos por fabricantes que também produzem marcas conhecidas. A diferença de preço vem sobretudo do marketing e da distribuição.",
+  "p": "Lê o rótulo: às vezes indica o fabricante, e podes comparar ingredientes.",
+  "q": "Porque são as marcas próprias muitas vezes mais baratas?",
+  "a": "Porque poupam em marketing e distribuição, e nem sempre na produção.",
+  "x": null,
+  "d": [
+   "As marcas próprias ganharam quota de mercado na Europa, sobretudo em períodos de inflação.",
+   "Algumas lojas criam marcas próprias de gama alta, para competir pela qualidade e não só pelo preço.",
+   "Uma marca própria bem gerida dá à loja margem e fidelização dos clientes."
+  ],
+  "r": [
+   "Tema: marca própria",
+   "Tema: retalho"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b14-ma3",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · marcas",
+  "t": "A livraria mais antiga do mundo em funcionamento é portuguesa",
+  "b": "A Livraria Bertrand do Chiado, em Lisboa, funciona desde 1732 e é reconhecida pelo Guinness como a livraria mais antiga do mundo em funcionamento.",
+  "p": "Visita a Bertrand do Chiado e procura o certificado do Guinness.",
+  "q": "Desde quando funciona a Livraria Bertrand do Chiado?",
+  "a": "Desde 1732.",
+  "x": null,
+  "d": [
+   "A livraria mudou de local depois do terramoto de 1755, para a Rua Garrett.",
+   "A Bertrand tornou-se também uma editora e uma cadeia de livrarias.",
+   "Por lá passaram escritores como Eça de Queirós e Fernando Pessoa."
+  ],
+  "r": [
+   "Tema: Chiado",
+   "Tema: empresas centenárias"
+  ],
+  "m": "book",
+  "ver": true
+ },
+ {
+  "id": "b14-ma4",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · marcas",
+  "t": "A Vista Alegre faz porcelana desde 1824",
+  "b": "A Vista Alegre, em Ílhavo, foi fundada em 1824 e foi a primeira fábrica de porcelana em Portugal. Uma marca com história ganha valor com o tempo.",
+  "p": "Repara nas marcas portuguesas antigas que ainda usas.",
+  "q": "Quando foi fundada a Vista Alegre?",
+  "a": "Em 1824.",
+  "x": null,
+  "d": [
+   "A fábrica tinha bairro operário, escola e teatro para os trabalhadores.",
+   "Tem um museu em Ílhavo dedicado à história da porcelana.",
+   "Hoje faz parte do grupo Visabeira e exporta para muitos países."
+  ],
+  "r": [
+   "Tema: empresas centenárias",
+   "Tema: Ílhavo"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b14-es1",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · estratégia",
+  "t": "Às vezes o melhor é criar um mercado novo",
+  "b": "A estratégia do oceano azul, de Kim e Mauborgne, propõe criar espaços de mercado sem concorrência, em vez de lutar num oceano vermelho cheio de rivais. O Cirque du Soleil é o exemplo clássico.",
+  "p": "Pergunta o que poderias eliminar e acrescentar ao teu produto para servir um público novo.",
+  "q": "O que propõe a estratégia do oceano azul?",
+  "a": "Criar um mercado novo sem concorrência, em vez de disputar um mercado saturado.",
+  "x": null,
+  "d": [
+   "O Cirque du Soleil tirou os animais e as estrelas caras do circo e juntou teatro e música.",
+   "A ideia é reduzir custos e aumentar valor ao mesmo tempo.",
+   "Os críticos notam que os oceanos azuis atraem concorrentes depressa."
+  ],
+  "r": [
+   "Livro: A Estratégia do Oceano Azul · Kim e Mauborgne",
+   "Tema: diferenciação"
+  ],
+  "m": "octo",
+  "ver": true
+ },
+ {
+  "id": "b14-es2",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · estratégia",
+  "t": "Um bom negócio tem um fosso à volta",
+  "b": "Warren Buffett procura empresas com um fosso económico: vantagens difíceis de copiar, como marca forte, custos baixos, rede de utilizadores ou custos de mudança altos.",
+  "p": "Pergunta-te o que impede um concorrente de copiar o teu trabalho ou negócio.",
+  "q": "O que é um fosso económico?",
+  "a": "Uma vantagem duradoura que protege uma empresa da concorrência.",
+  "x": null,
+  "d": [
+   "Buffett compara a empresa a um castelo e a vantagem ao fosso que o protege.",
+   "Redes como a de uma rede social valem mais quanto mais utilizadores têm, o que é difícil de copiar.",
+   "Os fossos podem secar: novas tecnologias derrubam vantagens antigas."
+  ],
+  "r": [
+   "Tema: efeitos de rede",
+   "Tema: cartas de Warren Buffett"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b14-es3",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · estratégia",
+  "t": "A Kodak inventou a câmara digital e não a aproveitou",
+  "b": "Em 1975, o engenheiro da Kodak Steven Sasson construiu a primeira câmara digital. A empresa temeu prejudicar o negócio do filme e demorou a apostar. Em 2012 entrou em insolvência.",
+  "p": "Pergunta se estás a proteger o que tens à custa do que vem a seguir.",
+  "q": "Quem construiu a primeira câmara digital?",
+  "a": "Steven Sasson, engenheiro da Kodak, em 1975.",
+  "x": null,
+  "d": [
+   "A câmara pesava vários quilos e gravava imagens a preto e branco numa cassete.",
+   "A Kodak chegou a ter muitas patentes digitais e ganhou dinheiro com elas, mas perdeu o mercado.",
+   "O caso é usado como exemplo de inovação disruptiva e de medo de canibalizar o negócio."
+  ],
+  "r": [
+   "Livro: O Dilema da Inovação · Clayton Christensen",
+   "Tema: inovação disruptiva"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b14-es4",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · estratégia",
+  "t": "Os clientes contratam produtos para fazer um trabalho",
+  "b": "Clayton Christensen propôs perguntar que trabalho o cliente quer fazer quando compra algo. Uma cadeia de restaurantes descobriu que muitos batidos eram comprados de manhã para tornar a viagem de carro menos aborrecida.",
+  "p": "Pergunta aos teus clientes que problema estão a tentar resolver.",
+  "q": "Que pergunta propõe a teoria dos trabalhos a fazer?",
+  "a": "Que trabalho o cliente quer fazer quando compra um produto.",
+  "x": null,
+  "d": [
+   "No exemplo dos batidos, a concorrência não eram outros batidos, mas bananas, donuts e o tédio.",
+   "A teoria ajuda a perceber porque clientes diferentes compram o mesmo produto por razões diferentes.",
+   "Muda o foco das características do cliente para a situação em que ele está."
+  ],
+  "r": [
+   "Livro: Competing Against Luck · Clayton Christensen",
+   "Tema: inovação centrada no cliente"
+  ],
+  "m": "target",
+  "ver": true
+ },
+ {
+  "id": "b14-he1",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · histórias de empresas",
+  "t": "O nome IKEA são iniciais",
+  "b": "IKEA junta as iniciais do fundador, Ingvar Kamprad, da quinta onde cresceu, Elmtaryd, e da aldeia, Agunnaryd. A empresa começou em 1943 a vender pequenos objetos por correio.",
+  "p": "Repara como muitas marcas nascem de nomes e lugares pessoais.",
+  "q": "De onde vem o nome IKEA?",
+  "a": "Das iniciais de Ingvar Kamprad, Elmtaryd e Agunnaryd.",
+  "x": null,
+  "d": [
+   "Os móveis desmontáveis em embalagens planas reduziram os custos de transporte e armazenamento.",
+   "Os nomes dos produtos seguem regras, com nomes de lugares, pessoas e palavras suecas.",
+   "A primeira loja IKEA em Portugal abriu em 2004, em Alfragide."
+  ],
+  "r": [
+   "Tema: design escandinavo",
+   "Tema: logística"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b14-he2",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · histórias de empresas",
+  "t": "A Toyota produzia só o necessário, quando era necessário",
+  "b": "O sistema de produção da Toyota, com o just-in-time, reduz stocks e produz à medida da procura. Qualquer trabalhador pode parar a linha se vir um problema.",
+  "p": "Aplica a ideia em casa: compra o que precisas quando precisas, sem grandes stocks.",
+  "q": "O que é o just-in-time?",
+  "a": "Produzir e receber materiais só quando são necessários, reduzindo stocks.",
+  "x": null,
+  "d": [
+   "O sistema foi desenvolvido por Taiichi Ohno nas décadas a seguir à Segunda Guerra.",
+   "A ideia de melhoria contínua chama-se kaizen.",
+   "Na pandemia, cadeias muito ajustadas mostraram fragilidade quando faltaram peças."
+  ],
+  "r": [
+   "Livro: O Modelo Toyota · Jeffrey Liker",
+   "Tema: kaizen"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b14-he3",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · histórias de empresas",
+  "t": "A Zara pôs a moda a mudar em semanas",
+  "b": "A Zara, do grupo Inditex, ficou conhecida por levar uma peça do desenho à loja em poucas semanas, produzindo perto, em pequenas quantidades, e repondo depressa o que vende.",
+  "p": "Repara quantas vezes muda a coleção nas lojas de moda rápida.",
+  "q": "O que distingue o modelo da Zara?",
+  "a": "Produzir depressa e em pequenas quantidades, repondo o que vende.",
+  "x": null,
+  "d": [
+   "Parte da produção da Inditex é feita em Espanha, Portugal e Marrocos, perto das lojas.",
+   "Lojas recebem novidades várias vezes por semana, o que cria sensação de escassez.",
+   "O modelo é criticado pelo impacto ambiental da moda rápida."
+  ],
+  "r": [
+   "Tema: moda rápida",
+   "Tema: cadeias de abastecimento"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b14-he4",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · histórias de empresas",
+  "t": "A Lego esteve perto da falência",
+  "b": "No início dos anos 2000, a Lego tinha perdido o foco, com demasiados produtos e peças. Voltou ao essencial, reduziu a variedade e tornou-se uma das marcas de brinquedos mais valiosas.",
+  "p": "Pergunta se o teu projeto se está a dispersar em demasiadas direções.",
+  "q": "O que salvou a Lego da crise no início dos anos 2000?",
+  "a": "Voltar ao essencial e reduzir a variedade de produtos.",
+  "x": null,
+  "d": [
+   "Em 2003 e 2004, a empresa teve grandes prejuízos.",
+   "Reduziu muito o número de peças diferentes que fabricava.",
+   "Mais tarde, filmes e parcerias com franquias ajudaram a crescer."
+  ],
+  "r": [
+   "Livro: Brick by Brick · David Robertson",
+   "Tema: foco estratégico"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b14-li1",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · linguagem",
+  "t": "Falar com o bebé, mesmo antes de ele falar, ajuda",
+  "b": "Os bebés aprendem a língua ouvindo e interagindo. Conversar com eles, descrever o que se está a fazer e responder aos sons que fazem ajuda o desenvolvimento da linguagem.",
+  "p": "Descreve em voz alta o que estás a fazer enquanto cuidas do bebé.",
+  "q": "O que ajuda o desenvolvimento da linguagem nos bebés?",
+  "a": "Conversar com eles e responder aos seus sons e gestos.",
+  "x": null,
+  "d": [
+   "A voz mais aguda e cantada que os adultos usam com bebés chama-se fala dirigida à criança e ajuda a captar a atenção.",
+   "A conversa a dois, com vez para cada um, parece contar mais do que ouvir muitas palavras.",
+   "Ecrãs com voz não substituem a interação com uma pessoa."
+  ],
+  "r": [
+   "Tema: fala dirigida à criança",
+   "Livro: Thirty Million Words · Dana Suskind"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b14-li2",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · linguagem",
+  "t": "O famoso fosso dos 30 milhões de palavras é discutido",
+  "b": "Um estudo de 1995 concluiu que crianças de famílias pobres ouviam milhões de palavras a menos até aos três anos. O estudo era pequeno e repetições encontraram diferenças menores, mas a importância da conversa mantém-se.",
+  "p": "Foca-te em conversar com a criança, mais do que em contar palavras.",
+  "q": "Que crítica se faz ao estudo dos 30 milhões de palavras?",
+  "a": "Que tinha poucas famílias e repetições encontraram diferenças menores.",
+  "x": null,
+  "d": [
+   "O estudo de Betty Hart e Todd Risley acompanhou 42 famílias.",
+   "Estudos posteriores com gravações mais longas encontraram diferenças menores entre classes sociais.",
+   "A ideia de que a interação conta muito na linguagem tem apoio sólido."
+  ],
+  "r": [
+   "Tema: Hart e Risley",
+   "Livro: Thirty Million Words · Dana Suskind"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b14-li3",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · linguagem",
+  "t": "Crescer com duas línguas não atrasa a fala",
+  "b": "Crianças bilingues podem misturar línguas no início e ter um vocabulário menor em cada uma, mas o total de palavras é semelhante. Não há atraso real por aprender duas línguas.",
+  "p": "Se em casa se falam duas línguas, fala com o bebé na tua língua mais natural.",
+  "q": "Aprender duas línguas desde bebé atrasa a fala?",
+  "a": "Não, o desenvolvimento total é semelhante.",
+  "x": null,
+  "d": [
+   "Misturar línguas na mesma frase é normal e não é sinal de confusão.",
+   "Muitas famílias usam a estratégia de cada pai falar sempre a sua língua.",
+   "Os benefícios cognitivos do bilinguismo são discutidos, mas os culturais e práticos são claros."
+  ],
+  "r": [
+   "Tema: bilinguismo",
+   "Tema: aquisição da linguagem"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b14-li4",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · linguagem",
+  "t": "Ler em voz alta desde cedo faz diferença",
+  "b": "Ler com as crianças desde bebés aumenta o vocabulário e a ligação aos livros. A Sociedade Americana de Pediatria recomenda ler com os bebés desde o nascimento.",
+  "p": "Escolhe um livro de cartão e lê dez minutos por dia ao bebé.",
+  "q": "Desde quando se recomenda ler com os bebés?",
+  "a": "Desde o nascimento.",
+  "x": null,
+  "d": [
+   "Os livros têm palavras que raramente usamos na conversa do dia a dia.",
+   "Apontar para as imagens e fazer perguntas torna a leitura mais interativa.",
+   "O Plano Nacional de Leitura tem listas de livros recomendados por idade."
+  ],
+  "r": [
+   "Tema: Plano Nacional de Leitura",
+   "Tema: literacia emergente"
+  ],
+  "m": "book",
+  "ver": true
+ },
+ {
+  "id": "b14-sb1",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · sono do bebé",
+  "t": "Os bebés devem dormir de barriga para cima",
+  "b": "Deitar o bebé de costas para dormir reduz muito o risco de morte súbita. A campanha internacional que o recomendou, nos anos 1990, fez cair os casos de forma acentuada.",
+  "p": "Deita sempre o bebé de costas, num colchão firme, sem almofadas nem peluches.",
+  "q": "Em que posição se recomenda deitar o bebé para dormir?",
+  "a": "De barriga para cima.",
+  "x": null,
+  "d": [
+   "Antes, recomendava-se muitas vezes deitar os bebés de barriga para baixo.",
+   "A campanha americana Back to Sleep começou em 1994.",
+   "Partilhar o quarto, mas não a cama, nos primeiros meses é a recomendação de muitas entidades de saúde."
+  ],
+  "r": [
+   "Tema: morte súbita do lactente",
+   "Tema: sono seguro"
+  ],
+  "m": "sleep",
+  "ver": true
+ },
+ {
+  "id": "b14-sb2",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · sono do bebé",
+  "t": "Os recém-nascidos dormem muito, mas aos bocados",
+  "b": "Um recém-nascido dorme muitas horas por dia, mas em períodos curtos, porque precisa de comer com frequência. Os ciclos de sono dos bebés são também mais curtos do que os dos adultos.",
+  "p": "Aproveita para descansar quando o bebé dorme, sempre que possível.",
+  "q": "Porque dormem os recém-nascidos em períodos curtos?",
+  "a": "Porque precisam de comer com frequência e têm ciclos de sono curtos.",
+  "x": null,
+  "d": [
+   "As recomendações apontam para cerca de 14 a 17 horas de sono por dia nos recém-nascidos.",
+   "Acordar várias vezes à noite é normal nos primeiros meses.",
+   "Cada bebé é diferente; as médias escondem muita variação."
+  ],
+  "r": [
+   "Tema: sono infantil",
+   "Tema: amamentação"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b14-sb3",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · sono do bebé",
+  "t": "O relógio interno do bebé demora meses a formar-se",
+  "b": "Os recém-nascidos ainda não distinguem bem o dia da noite. O ritmo circadiano desenvolve-se ao longo dos primeiros meses, com a ajuda da luz e das rotinas.",
+  "p": "De dia, deixa entrar luz e barulho normal; à noite, mantém o ambiente escuro e calmo.",
+  "q": "Porque não distinguem os recém-nascidos o dia da noite?",
+  "a": "Porque o ritmo circadiano ainda se está a desenvolver.",
+  "x": null,
+  "d": [
+   "A produção de melatonina pelo bebé começa a aumentar nos primeiros meses.",
+   "Mudar fraldas e alimentar à noite com pouca luz ajuda a reforçar a diferença.",
+   "A partir dos três ou quatro meses, muitos bebés começam a dormir períodos mais longos à noite."
+  ],
+  "r": [
+   "Tema: ritmo circadiano",
+   "Tema: rotinas infantis"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b14-sb4",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · sono do bebé",
+  "t": "Uma rotina de deitar ajuda o bebé a adormecer",
+  "b": "Repetir os mesmos passos todas as noites, como banho, pijama, leitura e cantiga, ajuda o bebé a perceber que vem aí o sono. Estudos associam rotinas a melhor sono.",
+  "p": "Escolhe três ou quatro passos simples e repete-os pela mesma ordem todas as noites.",
+  "q": "Que efeito tem uma rotina de deitar no sono do bebé?",
+  "a": "Ajuda-o a antecipar o sono e está associada a dormir melhor.",
+  "x": null,
+  "d": [
+   "As rotinas funcionam também para os pais, que ganham previsibilidade.",
+   "Ecrãs antes de dormir podem atrasar o sono, também nas crianças.",
+   "Uma rotina não precisa de ser longa: 20 a 30 minutos chegam."
+  ],
+  "r": [
+   "Tema: higiene do sono infantil",
+   "Tema: rotinas familiares"
+  ],
+  "m": "tray",
+  "ver": true
+ },
+ {
+  "id": "b14-db1",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · desenvolvimento",
+  "t": "Brincar livremente é aprender",
+  "b": "Na brincadeira livre, as crianças treinam a criatividade, a resolução de problemas e as relações sociais. A Sociedade Americana de Pediatria considera-a essencial para o desenvolvimento.",
+  "p": "Deixa tempo livre para brincar sem instruções nem ecrãs.",
+  "q": "Porque é importante a brincadeira livre?",
+  "a": "Porque desenvolve criatividade, resolução de problemas e competências sociais.",
+  "x": null,
+  "d": [
+   "Objetos simples, como caixas e blocos, estimulam mais a imaginação do que brinquedos que fazem tudo sozinhos.",
+   "Brincar ao ar livre está associado a melhor saúde física e menos miopia.",
+   "Os adultos podem acompanhar, seguindo a iniciativa da criança."
+  ],
+  "r": [
+   "Tema: brincadeira ao ar livre",
+   "Livro: Free to Learn · Peter Gray"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b14-db2",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · desenvolvimento",
+  "t": "A OMS recomenda nenhum ecrã antes de um ano",
+  "b": "As orientações da Organização Mundial de Saúde, de 2019, recomendam que os bebés com menos de um ano não passem tempo em ecrãs, e que entre os dois e os quatro anos não passem mais de uma hora por dia.",
+  "p": "Guarda o telemóvel durante as refeições e as brincadeiras com o bebé.",
+  "q": "Que tempo de ecrã recomenda a OMS para bebés com menos de um ano?",
+  "a": "Nenhum.",
+  "x": null,
+  "d": [
+   "As videochamadas com familiares são muitas vezes consideradas uma exceção pelos pediatras.",
+   "O tempo de ecrã dos pais também afeta a interação com os filhos.",
+   "Conteúdos de qualidade, vistos com um adulto, são melhores do que ver sozinho."
+  ],
+  "r": [
+   "Tema: crianças e ecrãs",
+   "Tema: Organização Mundial de Saúde"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b14-db3",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · desenvolvimento",
+  "t": "O contacto pele com pele acalma o recém-nascido",
+  "b": "Pôr o recém-nascido nu sobre o peito da mãe ou do pai ajuda a regular a temperatura, o ritmo cardíaco e a respiração, e favorece a amamentação.",
+  "p": "Pergunta na maternidade como fazer contacto pele com pele logo após o parto.",
+  "q": "Que benefícios tem o contacto pele com pele com o recém-nascido?",
+  "a": "Ajuda a regular temperatura, coração e respiração, e favorece a amamentação.",
+  "x": null,
+  "d": [
+   "O método canguru começou na Colômbia, nos anos 1970, para bebés prematuros.",
+   "A Organização Mundial de Saúde recomenda-o para bebés de baixo peso.",
+   "Os pais também podem fazer pele com pele, com benefícios para a ligação."
+  ],
+  "r": [
+   "Tema: método canguru",
+   "Tema: vinculação"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b14-db4",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · desenvolvimento",
+  "t": "Cada criança tem o seu ritmo",
+  "b": "Os marcos do desenvolvimento, como sentar, andar ou falar, acontecem num intervalo de idades. Comparar com outras crianças cria ansiedade; o que importa é a evolução ao longo do tempo.",
+  "p": "Leva as dúvidas ao pediatra nas consultas de rotina, em vez de comparar com outros bebés.",
+  "q": "Os marcos do desenvolvimento acontecem na mesma idade para todas as crianças?",
+  "a": "Não, acontecem num intervalo de idades.",
+  "x": null,
+  "d": [
+   "Muitas crianças começam a andar entre os 9 e os 18 meses.",
+   "O Boletim de Saúde Infantil e Juvenil tem os marcos esperados por idade.",
+   "Se houver perda de capacidades já adquiridas, deve falar-se logo com o médico."
+  ],
+  "r": [
+   "Tema: marcos do desenvolvimento",
+   "Tema: saúde infantil"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b14-cb1",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · cérebro",
+  "t": "Nos primeiros anos, o cérebro faz um milhão de ligações por segundo",
+  "b": "Segundo o Centro para o Desenvolvimento da Criança, da Universidade de Harvard, nos primeiros anos de vida formam-se mais de um milhão de novas ligações entre neurónios por segundo.",
+  "p": "Lembra-te de que as interações do dia a dia constroem o cérebro do bebé.",
+  "q": "Quantas novas ligações entre neurónios se formam por segundo nos primeiros anos?",
+  "a": "Mais de um milhão.",
+  "x": null,
+  "d": [
+   "Depois, as ligações pouco usadas são eliminadas, num processo chamado poda sináptica.",
+   "As experiências moldam quais ligações se mantêm.",
+   "Isto não significa que tudo se decide nos primeiros anos: o cérebro continua a mudar toda a vida."
+  ],
+  "r": [
+   "Tema: poda sináptica",
+   "Tema: Center on the Developing Child"
+  ],
+  "m": "brain",
+  "ver": true
+ },
+ {
+  "id": "b14-cb2",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · cérebro",
+  "t": "Responder ao bebé constrói o cérebro",
+  "b": "Os investigadores de Harvard chamam servir e devolver às trocas entre bebé e adulto: o bebé olha, aponta ou balbucia, e o adulto responde. Estas trocas ajudam a construir as ligações do cérebro.",
+  "p": "Quando o bebé apontar ou fizer um som, responde e dá nome ao que ele vê.",
+  "q": "O que é a interação de servir e devolver?",
+  "a": "Trocas em que o bebé inicia algo e o adulto responde, como num jogo de ténis.",
+  "x": null,
+  "d": [
+   "A ideia é comparada a um jogo de ténis, com vez para cada um.",
+   "Não exige brinquedos especiais, só atenção.",
+   "Quando o adulto está distraído com frequência, há menos destas trocas."
+  ],
+  "r": [
+   "Tema: Center on the Developing Child",
+   "Tema: vinculação"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b14-cb3",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · cérebro",
+  "t": "O stress constante prejudica o desenvolvimento",
+  "b": "O stress tolerável, com apoio de um adulto, faz parte da vida. Mas o stress tóxico, prolongado e sem apoio, pode afetar o desenvolvimento do cérebro e a saúde.",
+  "p": "Lembra-te de que a presença calma de um adulto protege a criança em momentos difíceis.",
+  "q": "Que tipo de stress pode prejudicar o desenvolvimento das crianças?",
+  "a": "O stress tóxico, prolongado e sem apoio de adultos.",
+  "x": null,
+  "d": [
+   "Os investigadores distinguem stress positivo, tolerável e tóxico.",
+   "A relação com um adulto atento é o principal fator de proteção.",
+   "Apoios às famílias, como licenças parentais e creches de qualidade, ajudam a reduzir o stress tóxico."
+  ],
+  "r": [
+   "Tema: Center on the Developing Child",
+   "Tema: licenças parentais"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b14-cb4",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · cérebro",
+  "t": "Os recém-nascidos já reconhecem a voz da mãe",
+  "b": "Os bebés ouvem a partir do útero, nos últimos meses de gravidez. Ao nascer, preferem a voz da mãe e até sons da língua que ouviram antes de nascer.",
+  "p": "Fala e canta para o bebé, mesmo antes de nascer.",
+  "q": "Desde quando ouvem os bebés?",
+  "a": "A partir dos últimos meses de gravidez, ainda no útero.",
+  "x": null,
+  "d": [
+   "Numa experiência clássica, recém-nascidos preferiam ouvir uma história que a mãe lera em voz alta durante a gravidez.",
+   "Os bebés também choram com padrões que imitam a melodia da língua materna.",
+   "A audição dos recém-nascidos é testada nas maternidades portuguesas."
+  ],
+  "r": [
+   "Tema: rastreio auditivo neonatal",
+   "Tema: desenvolvimento pré-natal"
+  ],
+  "m": "hello",
+  "ver": true
+ }
+]

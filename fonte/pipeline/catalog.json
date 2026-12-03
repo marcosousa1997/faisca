@@ -497,5 +497,173 @@
 "k": "xmx685sor1",
 "cat": "Vieses Cognitivos",
 "title": "Viés de otimismo"
+},
+{
+"k": "energia-e-mobilidade",
+"cat": "Energia e Mobilidade",
+"title": "Rede elétrica",
+"feito": true
+},
+{
+"k": "energia-e-mobilidade",
+"cat": "Energia e Mobilidade",
+"title": "Carros elétricos",
+"feito": true
+},
+{
+"k": "energia-e-mobilidade",
+"cat": "Energia e Mobilidade",
+"title": "Energia solar",
+"feito": true
+},
+{
+"k": "energia-e-mobilidade",
+"cat": "Energia e Mobilidade",
+"title": "Hidrogénio, vento e eficiência",
+"feito": true
+},
+{
+"k": "engenharia-do-quotidiano",
+"cat": "Engenharia do Quotidiano",
+"title": "Elevadores",
+"feito": true
+},
+{
+"k": "engenharia-do-quotidiano",
+"cat": "Engenharia do Quotidiano",
+"title": "Frigoríficos",
+"feito": true
+},
+{
+"k": "engenharia-do-quotidiano",
+"cat": "Engenharia do Quotidiano",
+"title": "Pontes",
+"feito": true
+},
+{
+"k": "engenharia-do-quotidiano",
+"cat": "Engenharia do Quotidiano",
+"title": "Motores de combustão",
+"feito": true
+},
+{
+"k": "negocios-e-empresas",
+"cat": "Negócios e Empresas",
+"title": "Psicologia dos preços",
+"feito": true
+},
+{
+"k": "negocios-e-empresas",
+"cat": "Negócios e Empresas",
+"title": "Marcas",
+"feito": true
+},
+{
+"k": "negocios-e-empresas",
+"cat": "Negócios e Empresas",
+"title": "Estratégia",
+"feito": true
+},
+{
+"k": "negocios-e-empresas",
+"cat": "Negócios e Empresas",
+"title": "Histórias de empresas",
+"feito": true
+},
+{
+"k": "pais-e-criancas",
+"cat": "Pais e Crianças",
+"title": "Linguagem",
+"feito": true
+},
+{
+"k": "pais-e-criancas",
+"cat": "Pais e Crianças",
+"title": "Sono do bebé",
+"feito": true
+},
+{
+"k": "pais-e-criancas",
+"cat": "Pais e Crianças",
+"title": "Desenvolvimento e brincadeira",
+"feito": true
+},
+{
+"k": "pais-e-criancas",
+"cat": "Pais e Crianças",
+"title": "Cérebro em crescimento",
+"feito": true
+},
+{
+"k": "ciencia-na-cozinha",
+"cat": "Ciência na Cozinha",
+"title": "Reação de Maillard",
+"feito": true
+},
+{
+"k": "ciencia-na-cozinha",
+"cat": "Ciência na Cozinha",
+"title": "Pão e fermentação",
+"feito": true
+},
+{
+"k": "ciencia-na-cozinha",
+"cat": "Ciência na Cozinha",
+"title": "Conservação e segurança",
+"feito": true
+},
+{
+"k": "ciencia-na-cozinha",
+"cat": "Ciência na Cozinha",
+"title": "Química curiosa na cozinha",
+"feito": true
+},
+{
+"k": "mitos-e-lendas",
+"cat": "Mitos e Lendas",
+"title": "Mitologia grega",
+"feito": true
+},
+{
+"k": "mitos-e-lendas",
+"cat": "Mitos e Lendas",
+"title": "Mitologia nórdica",
+"feito": true
+},
+{
+"k": "mitos-e-lendas",
+"cat": "Mitos e Lendas",
+"title": "Lendas portuguesas",
+"feito": true
+},
+{
+"k": "mitos-e-lendas",
+"cat": "Mitos e Lendas",
+"title": "Lendas portuguesas (2)",
+"feito": true
+},
+{
+"k": "arquitetura-e-cidades",
+"cat": "Arquitetura e Cidades",
+"title": "Arquitetura portuguesa",
+"feito": true
+},
+{
+"k": "arquitetura-e-cidades",
+"cat": "Arquitetura e Cidades",
+"title": "Urbanismo",
+"feito": true
+},
+{
+"k": "arquitetura-e-cidades",
+"cat": "Arquitetura e Cidades",
+"title": "Cidades modernas",
+"feito": true
+},
+{
+"k": "arquitetura-e-cidades",
+"cat": "Arquitetura e Cidades",
+"title": "Arquitetos e movimentos",
+"feito": true
 }
 ]

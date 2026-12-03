@@ -10481,5 +10481,1413 @@
   ],
   "m": "sprout",
   "ver": true
+ },
+ {
+  "id": "b13-re1",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · rede elétrica",
+  "t": "A rede elétrica tem de equilibrar tudo a cada segundo",
+  "b": "A eletricidade produzida tem de igualar a consumida em cada instante. Na Europa, a rede funciona a 50 hertz, e desvios grandes nessa frequência obrigam a desligar centrais ou consumidores para proteger o sistema.",
+  "p": "Repara que, quando ligas um aparelho, algures uma central ajusta a produção.",
+  "q": "Porque tem a produção de eletricidade de igualar o consumo em cada instante?",
+  "a": "Porque a rede não guarda energia e a frequência tem de se manter estável.",
+  "x": null,
+  "d": [
+   "A frequência funciona como um termómetro do equilíbrio: desce quando falta produção e sobe quando sobra.",
+   "As redes europeias estão interligadas, o que ajuda a compensar falhas locais.",
+   "Grandes centrais com turbinas pesadas dão inércia à rede, que ajuda a resistir a variações bruscas."
+  ],
+  "r": [
+   "Tema: frequência da rede",
+   "Tema: rede europeia"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b13-re2",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · rede elétrica",
+  "t": "O apagão ibérico de 2025 mostrou como a rede é frágil",
+  "b": "A 28 de abril de 2025, Portugal e Espanha ficaram quase totalmente sem eletricidade durante horas. A recuperação exigiu religar a rede aos poucos, a partir de centrais capazes de arrancar sozinhas.",
+  "p": "Tem em casa uma lanterna, um rádio a pilhas e água para emergências.",
+  "q": "O que aconteceu a 28 de abril de 2025 na Península Ibérica?",
+  "a": "Um apagão quase total da eletricidade em Portugal e Espanha.",
+  "x": null,
+  "d": [
+   "Arrancar uma rede do zero chama-se arranque autónomo, e só algumas centrais o conseguem fazer.",
+   "Em Portugal, centrais hidroelétricas tiveram um papel importante na reposição.",
+   "As investigações apontaram para problemas no controlo da tensão na rede espanhola."
+  ],
+  "r": [
+   "Tema: arranque autónomo",
+   "Tema: segurança energética"
+  ],
+  "m": "risks",
+  "ver": true
+ },
+ {
+  "id": "b13-re3",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · rede elétrica",
+  "t": "As barragens também servem de baterias gigantes",
+  "b": "Nas barragens com bombagem, quando há eletricidade a mais, bombeia-se água para cima; quando falta, deixa-se descer pelas turbinas. É a forma de armazenamento de energia mais usada no mundo.",
+  "p": "Visita uma barragem e procura saber se tem bombagem.",
+  "q": "Como funcionam as barragens com bombagem?",
+  "a": "Bombeiam água para cima quando sobra eletricidade e produzem energia ao deixá-la descer.",
+  "x": null,
+  "d": [
+   "O Alqueva e outras barragens portuguesas têm grupos reversíveis, que bombeiam e turbinam.",
+   "Perde-se parte da energia no processo, mas guarda-se eletricidade barata para usar mais tarde.",
+   "As baterias de grande escala estão a crescer, mas guardam energia por menos horas."
+  ],
+  "r": [
+   "Tema: armazenamento de energia",
+   "Tema: Alqueva"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b13-re4",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · rede elétrica",
+  "t": "Portugal produz mais de metade da eletricidade com renováveis",
+  "b": "Nos últimos anos, a maior parte da eletricidade consumida em Portugal veio de fontes renováveis, como água, vento e sol. Em alguns dias, as renováveis cobriram todo o consumo.",
+  "p": "Consulta os dados da REN para veres de onde vem a eletricidade a cada hora.",
+  "q": "De onde vem a maior parte da eletricidade consumida em Portugal nos últimos anos?",
+  "a": "De fontes renováveis, como água, vento e sol.",
+  "x": null,
+  "d": [
+   "Portugal fechou a última central a carvão em 2021.",
+   "A produção hídrica varia muito conforme os anos são secos ou chuvosos.",
+   "Ainda é preciso gás natural para equilibrar a rede quando há pouco vento, sol ou água."
+  ],
+  "r": [
+   "Tema: REN",
+   "Tema: transição energética"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b13-ce1",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · carros elétricos",
+  "t": "Um motor elétrico desperdiça muito menos energia",
+  "b": "Um motor elétrico converte a maior parte da energia em movimento, enquanto um motor a combustão perde a maior parte como calor. Por isso os elétricos gastam menos energia por quilómetro.",
+  "p": "Compara o consumo em kWh por 100 km de um elétrico com a energia de um depósito de gasóleo.",
+  "q": "Porque gastam os carros elétricos menos energia por quilómetro?",
+  "a": "Porque o motor elétrico perde muito menos energia em calor.",
+  "x": null,
+  "d": [
+   "Os motores elétricos têm eficiências muito altas; os de combustão aproveitam, em média, bem menos de metade.",
+   "Os elétricos não gastam energia parados no trânsito.",
+   "A eficiência total depende também de como a eletricidade foi produzida."
+  ],
+  "r": [
+   "Tema: eficiência energética",
+   "Tema: mobilidade elétrica"
+  ],
+  "m": "target",
+  "ver": true
+ },
+ {
+  "id": "b13-ce2",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · carros elétricos",
+  "t": "A travar, um carro elétrico carrega a bateria",
+  "b": "Na travagem regenerativa, o motor funciona como gerador e transforma parte do movimento em eletricidade. Em cidade, isso recupera energia que noutros carros se perderia nos travões.",
+  "p": "Se conduzires um elétrico, experimenta conduzir só com o acelerador, deixando o motor travar.",
+  "q": "O que é a travagem regenerativa?",
+  "a": "Usar o motor como gerador para recuperar energia ao travar.",
+  "x": null,
+  "d": [
+   "Os travões mecânicos gastam-se muito menos nos elétricos.",
+   "Em descidas longas, a regeneração pode recuperar bastante autonomia.",
+   "Os híbridos também usam este sistema."
+  ],
+  "r": [
+   "Tema: híbridos",
+   "Tema: condução eficiente"
+  ],
+  "m": "bounce",
+  "ver": true
+ },
+ {
+  "id": "b13-ce3",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · carros elétricos",
+  "t": "Um elétrico polui menos ao longo da vida",
+  "b": "Fabricar a bateria emite mais CO₂, mas um carro elétrico compensa essa diferença depois de algum uso, sobretudo em países com eletricidade limpa. Ao longo da vida, emite bastante menos.",
+  "p": "Ao comparar carros, pergunta pelas emissões de toda a vida, não só do escape.",
+  "q": "Porque é que um elétrico polui menos ao longo da vida, apesar da bateria?",
+  "a": "Porque as emissões da bateria são compensadas pelo menor consumo de energia no uso.",
+  "x": null,
+  "d": [
+   "O ponto de equilíbrio depende do país e da eletricidade usada para carregar.",
+   "Em Portugal, com muita eletricidade renovável, o ponto de equilíbrio chega mais cedo.",
+   "A reciclagem das baterias pode reduzir ainda mais o impacto."
+  ],
+  "r": [
+   "Tema: análise de ciclo de vida",
+   "Tema: reciclagem de baterias"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b13-ce4",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · carros elétricos",
+  "t": "O frio reduz a autonomia dos elétricos",
+  "b": "Com frio, as baterias rendem menos e o aquecimento do habitáculo gasta energia. No inverno, a autonomia pode baixar bastante.",
+  "p": "No inverno, pré-aquece o carro enquanto está ligado ao carregador.",
+  "q": "Porque diminui a autonomia dos elétricos no inverno?",
+  "a": "Porque as baterias rendem menos com frio e o aquecimento consome energia.",
+  "x": null,
+  "d": [
+   "As bombas de calor nos carros reduzem muito o consumo do aquecimento.",
+   "Aquecer os bancos e o volante gasta menos do que aquecer o ar todo.",
+   "A autonomia anunciada é medida em ciclos de teste que nem sempre refletem o inverno."
+  ],
+  "r": [
+   "Tema: bombas de calor",
+   "Tema: ciclo WLTP"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b13-so1",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · energia solar",
+  "t": "Os painéis solares ficaram muito mais baratos",
+  "b": "O preço dos painéis solares caiu a pique nas últimas décadas, com a produção em massa. Em sítios com muito sol, como Portugal, são hoje das formas mais baratas de produzir eletricidade.",
+  "p": "Pede um orçamento de autoconsumo e calcula em quantos anos o investimento se paga.",
+  "q": "O que aconteceu ao preço dos painéis solares nas últimas décadas?",
+  "a": "Caiu muito, tornando-os uma das formas mais baratas de produzir eletricidade.",
+  "x": null,
+  "d": [
+   "A descida segue uma curva de aprendizagem: cada duplicação da produção reduz o custo.",
+   "A China domina a produção mundial de painéis.",
+   "Em Portugal, o sul tem mais horas de sol do que quase toda a Europa."
+  ],
+  "r": [
+   "Tema: lei de Swanson",
+   "Tema: autoconsumo"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b13-so2",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · energia solar",
+  "t": "Vizinhos podem partilhar a energia solar",
+  "b": "Nas comunidades de energia renovável, vizinhos, empresas ou autarquias partilham a eletricidade produzida por painéis. Quem não tem telhado próprio também pode beneficiar.",
+  "p": "Pergunta no teu condomínio ou junta de freguesia se há comunidades de energia.",
+  "q": "O que é uma comunidade de energia renovável?",
+  "a": "Um grupo que produz e partilha eletricidade renovável entre os membros.",
+  "x": null,
+  "d": [
+   "A legislação portuguesa permite o autoconsumo coletivo e as comunidades de energia.",
+   "Escolas e pavilhões são bons locais para painéis partilhados.",
+   "A energia partilhada viaja pela rede pública, que cobra uma tarifa pelo uso."
+  ],
+  "r": [
+   "Tema: autoconsumo coletivo",
+   "Tema: transição energética"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b13-so3",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · energia solar",
+  "t": "Os painéis perdem pouco rendimento por ano",
+  "b": "Os painéis solares perdem, em média, cerca de meio por cento de rendimento por ano. Ao fim de 25 anos, muitos ainda produzem mais de 80% do valor inicial.",
+  "p": "Mantém os painéis limpos e sem sombras para aproveitar o máximo.",
+  "q": "Quanto rendimento perdem, em média, os painéis solares por ano?",
+  "a": "Cerca de meio por cento.",
+  "x": null,
+  "d": [
+   "Os fabricantes costumam dar garantias de rendimento de 25 anos ou mais.",
+   "O calor reduz o rendimento: os painéis produzem melhor em dias frios e soalheiros.",
+   "Os inversores costumam precisar de substituição antes dos painéis."
+  ],
+  "r": [
+   "Tema: inversores",
+   "Tema: manutenção solar"
+  ],
+  "m": "hourglass",
+  "ver": true
+ },
+ {
+  "id": "b13-so4",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · energia solar",
+  "t": "O sol não está lá à noite, e isso importa",
+  "b": "A energia solar produz muito ao meio-dia e nada à noite. Em redes com muito solar, os preços caem a meio do dia e sobem ao fim da tarde, quando o consumo aumenta.",
+  "p": "Se tens tarifa bi-horária ou dinâmica, muda para o meio do dia os consumos que puderes.",
+  "q": "Que problema cria a energia solar na rede?",
+  "a": "Produz muito a meio do dia e nada à noite, desencontrando-se do consumo.",
+  "x": null,
+  "d": [
+   "O gráfico de consumo líquido com muito solar ficou conhecido como curva do pato.",
+   "Baterias e tarifas dinâmicas ajudam a deslocar o consumo.",
+   "Por vezes, os preços da eletricidade no mercado chegam a zero ou ficam negativos a meio do dia."
+  ],
+  "r": [
+   "Tema: curva do pato",
+   "Tema: tarifas dinâmicas"
+  ],
+  "m": "sun",
+  "ver": true
+ },
+ {
+  "id": "b13-hv1",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · hidrogénio",
+  "t": "O hidrogénio verde faz-se com eletricidade e água",
+  "b": "O hidrogénio verde produz-se separando a água em hidrogénio e oxigénio com eletricidade renovável, num eletrolisador. Quase todo o hidrogénio usado hoje ainda vem do gás natural.",
+  "p": "Quando ouvires falar de hidrogénio, pergunta de onde veio a energia para o produzir.",
+  "q": "Como se produz o hidrogénio verde?",
+  "a": "Por eletrólise da água, com eletricidade renovável.",
+  "x": null,
+  "d": [
+   "O processo perde uma parte significativa da energia.",
+   "Por isso faz mais sentido em usos difíceis de eletrificar, como a siderurgia, os fertilizantes e o transporte marítimo.",
+   "Sines tem projetos anunciados de hidrogénio verde."
+  ],
+  "r": [
+   "Tema: eletrólise",
+   "Tema: indústria pesada"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b13-hv2",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · hidrogénio",
+  "t": "Guardar hidrogénio é difícil",
+  "b": "O hidrogénio é o elemento mais leve e ocupa muito espaço. Para o guardar, é preciso comprimi-lo a alta pressão ou arrefecê-lo a 253 graus negativos.",
+  "p": "Repara que um combustível bom nem sempre é fácil de transportar.",
+  "q": "Porque é difícil guardar hidrogénio?",
+  "a": "Porque é muito leve e ocupa muito espaço, exigindo alta pressão ou frio extremo.",
+  "x": null,
+  "d": [
+   "As moléculas pequenas escapam por fissuras e podem tornar alguns metais frágeis.",
+   "Converter hidrogénio em amoníaco ou metanol é uma forma de o transportar.",
+   "Para carros, as baterias elétricas ganharam a corrida ao hidrogénio na maioria dos mercados."
+  ],
+  "r": [
+   "Tema: amoníaco verde",
+   "Tema: pilhas de combustível"
+  ],
+  "m": "layers",
+  "ver": true
+ },
+ {
+  "id": "b13-hv3",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · vento",
+  "t": "Portugal tem eólicas a flutuar no mar",
+  "b": "Ao largo de Viana do Castelo, o parque WindFloat Atlantic usa turbinas eólicas montadas em plataformas flutuantes, presas ao fundo do mar por cabos. Começou a produzir em 2020.",
+  "p": "Se fores a Viana do Castelo, procura as turbinas no horizonte.",
+  "q": "O que tem de especial o parque eólico WindFloat Atlantic?",
+  "a": "As turbinas flutuam no mar, presas ao fundo por cabos.",
+  "x": null,
+  "d": [
+   "As eólicas flutuantes permitem aproveitar o vento em águas fundas, onde não é possível fixar as torres.",
+   "A costa portuguesa tem águas fundas perto da costa, o que torna esta tecnologia interessante.",
+   "No mar, o vento é mais forte e constante do que em terra."
+  ],
+  "r": [
+   "Tema: eólica offshore",
+   "Tema: Viana do Castelo"
+  ],
+  "m": "octo",
+  "ver": true
+ },
+ {
+  "id": "b13-hv4",
+  "k": "energia-e-mobilidade",
+  "s": "Energia · eficiência",
+  "t": "Uma bomba de calor dá mais calor do que a eletricidade que gasta",
+  "b": "Uma bomba de calor não produz calor: tira-o do ar ou do solo e leva-o para dentro de casa. Por cada unidade de eletricidade, pode fornecer três ou quatro de calor.",
+  "p": "Se precisas de substituir o aquecimento, pede orçamento para uma bomba de calor.",
+  "q": "Porque é tão eficiente uma bomba de calor?",
+  "a": "Porque transporta calor do exterior em vez de o produzir, fornecendo várias vezes a energia que gasta.",
+  "x": null,
+  "d": [
+   "Funciona como um frigorífico ao contrário.",
+   "Os aparelhos de ar condicionado reversíveis são bombas de calor.",
+   "Mesmo com frio, as bombas de calor modernas continuam a funcionar bem."
+  ],
+  "r": [
+   "Tema: aquecimento eficiente",
+   "Tema: isolamento térmico"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b13-el1",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · elevadores",
+  "t": "O elevador seguro nasceu de uma demonstração arriscada",
+  "b": "Em 1854, Elisha Otis subiu a uma plataforma numa feira de Nova Iorque e mandou cortar o cabo. O travão de segurança que inventou parou a queda, e os elevadores passaram a ser confiáveis.",
+  "p": "Lembra-te de que os elevadores modernos têm vários sistemas de travagem independentes.",
+  "q": "Que invenção apresentou Elisha Otis em 1854?",
+  "a": "Um travão de segurança que impede a queda do elevador se o cabo partir.",
+  "x": null,
+  "d": [
+   "O travão usa molas e dentes que se prendem às guias quando o cabo deixa de puxar.",
+   "Os elevadores seguros tornaram possíveis os arranha-céus.",
+   "Os elevadores modernos usam vários cabos, cada um capaz de aguentar o peso sozinho."
+  ],
+  "r": [
+   "Tema: arranha-céus",
+   "Tema: Elisha Otis"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b13-el2",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · elevadores",
+  "t": "O contrapeso faz o motor trabalhar menos",
+  "b": "Um elevador tem um contrapeso que pesa mais ou menos o mesmo que a cabina com metade da carga. Assim, o motor só precisa de vencer a diferença.",
+  "p": "Pensa no contrapeso como o outro lado de uma balança.",
+  "q": "Para que serve o contrapeso de um elevador?",
+  "a": "Para equilibrar a cabina e o motor só ter de vencer a diferença de peso.",
+  "x": null,
+  "d": [
+   "Graças ao contrapeso, o elevador gasta pouca energia.",
+   "Alguns elevadores modernos recuperam energia na descida.",
+   "Os elevadores hidráulicos, usados em prédios baixos, funcionam de outra forma, com um pistão."
+  ],
+  "r": [
+   "Tema: alavancas e equilíbrio",
+   "Tema: eficiência energética"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b13-el3",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · elevadores",
+  "t": "O Elevador de Santa Justa liga a Baixa ao Carmo desde 1902",
+  "b": "O Elevador de Santa Justa, em Lisboa, foi projetado por Raoul Mesnier du Ponsard e inaugurado em 1902. Funcionou primeiro a vapor e depois foi eletrificado.",
+  "p": "Sobe ao topo do Elevador de Santa Justa para ver a Baixa de cima.",
+  "q": "Quem projetou o Elevador de Santa Justa?",
+  "a": "Raoul Mesnier du Ponsard.",
+  "x": null,
+  "d": [
+   "Mesnier du Ponsard era um engenheiro nascido no Porto, de família francesa.",
+   "A estrutura de ferro lembra a arquitetura de ferro do fim do século XIX.",
+   "Lisboa tem também ascensores, como o da Bica e o da Glória, que são funiculares."
+  ],
+  "r": [
+   "Tema: ascensores de Lisboa",
+   "Tema: arquitetura do ferro"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b13-el4",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · elevadores",
+  "t": "O botão de fechar a porta às vezes não faz nada",
+  "b": "Em muitos elevadores, sobretudo nos EUA, o botão de fechar as portas está desativado em uso normal e só funciona para técnicos ou bombeiros. Carregar nele dá apenas uma sensação de controlo.",
+  "p": "Repara nos botões que carregas sem saber se fazem alguma coisa.",
+  "q": "O botão de fechar a porta do elevador funciona sempre?",
+  "a": "Não, em muitos elevadores está desativado em uso normal.",
+  "x": null,
+  "d": [
+   "Nos EUA, regras de acessibilidade exigem que as portas fiquem abertas tempo suficiente.",
+   "Botões que não fazem nada chamam-se botões placebo.",
+   "Alguns botões de passadeiras também funcionam assim em certas horas."
+  ],
+  "r": [
+   "Tema: ilusão de controlo",
+   "Tema: design de interfaces"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b13-fg1",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · frigoríficos",
+  "t": "O frigorífico não produz frio: tira calor",
+  "b": "Um líquido especial evapora dentro do frigorífico e absorve o calor dos alimentos. Depois, um compressor leva-o para trás do aparelho, onde liberta esse calor.",
+  "p": "Toca na grelha atrás do frigorífico: está quente porque é lá que sai o calor.",
+  "q": "Como arrefece um frigorífico?",
+  "a": "Retirando calor do interior e libertando-o atrás do aparelho.",
+  "x": null,
+  "d": [
+   "O mesmo princípio está nas bombas de calor e no ar condicionado.",
+   "Deixar espaço atrás do frigorífico ajuda-o a libertar calor e a gastar menos.",
+   "Abrir a porta muitas vezes obriga-o a trabalhar mais."
+  ],
+  "r": [
+   "Tema: termodinâmica",
+   "Tema: bombas de calor"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b13-fg2",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · frigoríficos",
+  "t": "Os gases dos frigoríficos abriram um buraco no ozono",
+  "b": "Os CFC, usados em frigoríficos e sprays, destruíam a camada de ozono. O Protocolo de Montreal, de 1987, proibiu-os, e a camada está a recuperar.",
+  "p": "Entrega os frigoríficos velhos em pontos de recolha próprios.",
+  "q": "Que acordo proibiu os CFC que destruíam a camada de ozono?",
+  "a": "O Protocolo de Montreal, de 1987.",
+  "x": null,
+  "d": [
+   "É considerado um dos acordos ambientais mais bem-sucedidos.",
+   "Os cientistas estimam que a camada de ozono recupere por completo nas próximas décadas.",
+   "Alguns gases que substituíram os CFC aquecem o clima, e também estão a ser reduzidos."
+  ],
+  "r": [
+   "Tema: camada de ozono",
+   "Tema: Protocolo de Montreal"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b13-fg3",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · frigoríficos",
+  "t": "Einstein inventou um frigorífico",
+  "b": "Em 1930, Albert Einstein e Leó Szilárd patentearam um frigorífico sem peças móveis. Queriam evitar acidentes com gases tóxicos que matavam famílias.",
+  "p": "Lembra-te de que até os grandes físicos se interessavam por problemas práticos.",
+  "q": "Que invenção patentearam Einstein e Szilárd em 1930?",
+  "a": "Um frigorífico sem peças móveis.",
+  "x": null,
+  "d": [
+   "O frigorífico funcionava por absorção, com calor em vez de compressor.",
+   "Nunca chegou a ser produzido em massa, porque os compressores melhoraram.",
+   "Einstein tinha trabalhado num gabinete de patentes na Suíça."
+  ],
+  "r": [
+   "Tema: Leó Szilárd",
+   "Livro: Einstein · Walter Isaacson"
+  ],
+  "m": "bug",
+  "ver": true
+ },
+ {
+  "id": "b13-fg4",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · frigoríficos",
+  "t": "O frigorífico mudou o que comemos",
+  "b": "Antes dos frigoríficos, conservava-se com sal, fumo, açúcar ou gelo cortado no inverno. A refrigeração em casa espalhou-se ao longo do século XX e mudou a alimentação e as compras.",
+  "p": "Pensa no que mudaria na tua alimentação sem frigorífico.",
+  "q": "Como se conservavam alimentos antes do frigorífico?",
+  "a": "Com sal, fumo, açúcar ou gelo natural.",
+  "x": null,
+  "d": [
+   "Havia um comércio internacional de gelo natural no século XIX.",
+   "Em Portugal, a Real Fábrica do Gelo, na Serra de Montejunto, produzia gelo natural para Lisboa.",
+   "A refrigeração também permitiu transportar alimentos por longas distâncias."
+  ],
+  "r": [
+   "Tema: Real Fábrica do Gelo de Montejunto",
+   "Tema: conservação de alimentos"
+  ],
+  "m": "timeline",
+  "ver": true
+ },
+ {
+  "id": "b13-po1",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · pontes",
+  "t": "A Ponte 25 de Abril ganhou o comboio 33 anos depois",
+  "b": "Inaugurada em 1966, a ponte sobre o Tejo foi projetada já a pensar num tabuleiro ferroviário, que só abriu em 1999.",
+  "p": "Atravessa a ponte de comboio e repara no tabuleiro por baixo da estrada.",
+  "q": "Quando passou o comboio a atravessar a Ponte 25 de Abril?",
+  "a": "Em 1999.",
+  "x": null,
+  "d": [
+   "A ponte chamava-se Ponte Salazar e mudou de nome depois da revolução.",
+   "Foi construída pela mesma empresa americana que fez a Ponte da Baía de São Francisco.",
+   "É uma ponte suspensa, com o tabuleiro preso a cabos que descem das torres."
+  ],
+  "r": [
+   "Tema: pontes suspensas",
+   "Tema: história de Lisboa"
+  ],
+  "m": "tower",
+  "ver": true
+ },
+ {
+  "id": "b13-po2",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · pontes",
+  "t": "A Ponte Vasco da Gama tem mais de 12 quilómetros",
+  "b": "Inaugurada em 1998, a Ponte Vasco da Gama tem cerca de 12 quilómetros, contando os viadutos. Foi construída para resistir a sismos fortes e ao vento.",
+  "p": "Repara, ao atravessá-la, como a ponte faz curvas sobre o estuário.",
+  "q": "Quantos quilómetros tem a Ponte Vasco da Gama?",
+  "a": "Cerca de 12.",
+  "x": null,
+  "d": [
+   "A parte principal é uma ponte de tirantes, com cabos ligados diretamente às torres.",
+   "As fundações vão a grande profundidade no leito do Tejo.",
+   "Foi inaugurada para a Expo 98, no ano em que se assinalaram 500 anos da chegada de Vasco da Gama à Índia."
+  ],
+  "r": [
+   "Tema: pontes de tirantes",
+   "Tema: Expo 98"
+  ],
+  "m": "way",
+  "ver": true
+ },
+ {
+  "id": "b13-po3",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · pontes",
+  "t": "As pontes têm juntas para se poderem esticar",
+  "b": "Os materiais dilatam com o calor e encolhem com o frio. As pontes têm juntas de dilatação, aquelas ranhuras metálicas que sentes ao passar, para não rachar.",
+  "p": "Ao atravessar uma ponte, repara no ruído ao passar nas juntas.",
+  "q": "Para que servem as juntas de dilatação nas pontes?",
+  "a": "Para permitir que a estrutura dilate e encolha com a temperatura.",
+  "x": null,
+  "d": [
+   "A Torre Eiffel cresce alguns centímetros no verão pelo mesmo motivo.",
+   "Os carris do comboio também precisam de folgas ou de técnicas especiais para lidar com a dilatação.",
+   "Em pontes longas, a variação total pode chegar a vários decímetros."
+  ],
+  "r": [
+   "Tema: dilatação térmica",
+   "Tema: carris"
+  ],
+  "m": "range",
+  "ver": true
+ },
+ {
+  "id": "b13-po4",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · pontes",
+  "t": "Os arcos aguentam peso há milhares de anos",
+  "b": "Num arco, o peso empurra as pedras umas contra as outras, transformando-se em compressão. Por isso os romanos fizeram pontes de pedra que ainda estão de pé.",
+  "p": "Procura pontes romanas perto de ti, como a de Chaves ou a de Vila Formosa.",
+  "q": "Porque são os arcos tão resistentes?",
+  "a": "Porque transformam o peso em compressão entre as pedras.",
+  "x": null,
+  "d": [
+   "A Ponte de Trajano, em Chaves, tem quase dois mil anos e continua a ser usada por peões.",
+   "A pedra resiste muito bem à compressão, mas mal à tração.",
+   "O betão armado e o aço permitiram vãos muito maiores do que a pedra."
+  ],
+  "r": [
+   "Tema: pontes romanas",
+   "Tema: betão armado"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b13-mo1",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · motores",
+  "t": "O motor a gasolina trabalha em quatro tempos",
+  "b": "Admissão, compressão, explosão e escape: é o ciclo de quatro tempos inventado por Nikolaus Otto em 1876. Repete-se milhares de vezes por minuto em cada cilindro.",
+  "p": "Da próxima vez que ouvires um motor, pensa nas explosões a acontecer lá dentro.",
+  "q": "Quais são os quatro tempos do motor de Otto?",
+  "a": "Admissão, compressão, explosão e escape.",
+  "x": null,
+  "d": [
+   "Na explosão, uma vela faz faísca e queima a mistura de ar e combustível.",
+   "O movimento dos pistões é convertido em rotação pela cambota.",
+   "Os motores de dois tempos, como em algumas motas, juntam fases num só movimento."
+  ],
+  "r": [
+   "Tema: Nikolaus Otto",
+   "Tema: termodinâmica"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b13-mo2",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · motores",
+  "t": "O motor diesel não precisa de faísca",
+  "b": "No motor diesel, o ar é comprimido até ficar tão quente que o gasóleo pega fogo sozinho quando é injetado. Por isso não tem velas de ignição.",
+  "p": "Repara nas velas de incandescência dos diesel antigos: só servem para aquecer no arranque a frio.",
+  "q": "Porque não precisa o motor diesel de velas de ignição?",
+  "a": "Porque a compressão aquece o ar o suficiente para o gasóleo se inflamar.",
+  "x": null,
+  "d": [
+   "Rudolf Diesel patenteou o motor na década de 1890.",
+   "Os motores diesel são, em geral, mais eficientes do que os a gasolina.",
+   "Emitem mais óxidos de azoto e partículas, o que levou a filtros e regras mais apertadas."
+  ],
+  "r": [
+   "Tema: Rudolf Diesel",
+   "Tema: emissões automóveis"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b13-mo3",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · motores",
+  "t": "O turbo usa os gases de escape para meter mais ar",
+  "b": "Um turbocompressor aproveita a energia dos gases de escape para rodar uma turbina que empurra mais ar para o motor. Mais ar permite queimar mais combustível e ter mais potência.",
+  "p": "Repara que muitos carros pequenos de hoje usam motores pequenos com turbo.",
+  "q": "Que energia usa o turbo para funcionar?",
+  "a": "A energia dos gases de escape.",
+  "x": null,
+  "d": [
+   "O turbo permite motores mais pequenos com a mesma potência.",
+   "O atraso na resposta do turbo chama-se turbo lag.",
+   "Os turbos foram usados primeiro em aviões, para compensar o ar rarefeito em altitude."
+  ],
+  "r": [
+   "Tema: aviação",
+   "Tema: downsizing de motores"
+  ],
+  "m": "curve",
+  "ver": true
+ },
+ {
+  "id": "b13-mo4",
+  "k": "engenharia-do-quotidiano",
+  "s": "Engenharia · motores",
+  "t": "A maior parte do combustível vira calor",
+  "b": "Num carro a combustão, só uma parte da energia do combustível chega às rodas. O resto perde-se em calor no escape, no radiador e em atritos.",
+  "p": "Lembra-te disto ao comparar carros a combustão com elétricos.",
+  "q": "Para onde vai a maior parte da energia do combustível num carro a combustão?",
+  "a": "Perde-se em calor.",
+  "x": null,
+  "d": [
+   "É por isso que os carros precisam de radiador e líquido de arrefecimento.",
+   "No inverno, parte desse calor aproveita-se para aquecer o habitáculo.",
+   "Os limites vêm da termodinâmica: nenhuma máquina térmica aproveita toda a energia."
+  ],
+  "r": [
+   "Tema: segunda lei da termodinâmica",
+   "Tema: carros elétricos"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b14-pp1",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · preços",
+  "t": "Uma opção pior pode tornar outra irresistível",
+  "b": "Dan Ariely mostrou o efeito chamariz com assinaturas de uma revista: digital, papel, ou papel e digital pelo mesmo preço do papel. A opção só papel quase ninguém escolhia, mas fazia o pacote completo parecer ótimo.",
+  "p": "Quando vires três opções, pergunta se uma está lá só para empurrar outra.",
+  "q": "O que é o efeito chamariz?",
+  "a": "Uma opção pouco atraente que faz outra parecer melhor por comparação.",
+  "x": null,
+  "d": [
+   "Quando Ariely retirou a opção chamariz, mais pessoas escolheram a assinatura mais barata.",
+   "Os menus de restaurantes e os tamanhos de bebidas usam este efeito.",
+   "Também se chama efeito de dominância assimétrica."
+  ],
+  "r": [
+   "Livro: Previsivelmente Irracional · Dan Ariely",
+   "Tema: arquitetura de escolhas"
+  ],
+  "m": "quad",
+  "ver": true
+ },
+ {
+  "id": "b14-pp2",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · preços",
+  "t": "Há produtos que vendem mais por serem caros",
+  "b": "Os bens de Veblen são aqueles cuja procura sobe com o preço, porque o preço alto sinaliza estatuto. Malas de luxo e relógios caros são exemplos.",
+  "p": "Pergunta-te, numa compra cara, se estás a pagar pela qualidade ou pelo sinal.",
+  "q": "O que são bens de Veblen?",
+  "a": "Bens cuja procura aumenta quando o preço sobe, por sinalizarem estatuto.",
+  "x": null,
+  "d": [
+   "O nome vem do economista Thorstein Veblen, que falou de consumo conspícuo em 1899.",
+   "Baixar o preço destes produtos pode prejudicar as vendas.",
+   "Algumas marcas destroem stock por vender para não fazer descontos, uma prática criticada."
+  ],
+  "r": [
+   "Livro: A Teoria da Classe Ociosa · Thorstein Veblen",
+   "Tema: consumo conspícuo"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b14-pp3",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · preços",
+  "t": "O grátis é um preço muito poderoso",
+  "b": "Dan Ariely mostrou que a diferença entre um cêntimo e zero muda muito o comportamento. Os modelos freemium dão o básico grátis e cobram pelas funções extra.",
+  "p": "Repara no que pagas com dados ou atenção quando um serviço é grátis.",
+  "q": "O que é o modelo freemium?",
+  "a": "Oferecer o serviço básico grátis e cobrar pelas funções extra.",
+  "x": null,
+  "d": [
+   "Numa experiência, as pessoas trocavam um chocolate melhor e barato por um pior quando este passava a grátis.",
+   "Muitas aplicações conseguem que só uma pequena parte dos utilizadores pague, mas isso chega para o negócio.",
+   "Quando um produto é grátis, muitas vezes o produto és tu, através dos teus dados e atenção."
+  ],
+  "r": [
+   "Livro: Previsivelmente Irracional · Dan Ariely",
+   "Tema: economia da atenção"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b14-pp4",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · preços",
+  "t": "As subscrições tornam os pagamentos invisíveis",
+  "b": "Pagar todos os meses um valor pequeno custa menos psicologicamente do que pagar tudo de uma vez. Por isso muitos produtos passaram de compra única a subscrição.",
+  "p": "Soma as tuas subscrições num ano e compara com o que pagarias de uma vez.",
+  "q": "Porque preferem muitas empresas o modelo de subscrição?",
+  "a": "Porque dá receita regular e os pagamentos pequenos doem menos aos clientes.",
+  "x": null,
+  "d": [
+   "As empresas valorizam a receita recorrente, que é mais previsível.",
+   "Também ganham com a inércia de quem se esquece de cancelar.",
+   "Alguns clientes preferem pagar mais por uma compra única, sem compromissos."
+  ],
+  "r": [
+   "Tema: economia da subscrição",
+   "Tema: viés do status quo"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b14-ma1",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · marcas",
+  "t": "Às cegas, a marca deixa de mandar",
+  "b": "Nos anos 1970 e 1980, a Pepsi fez testes de sabor às cegas e muitas pessoas preferiram-na à Coca-Cola. Com as marcas à vista, a preferência mudava.",
+  "p": "Faz um teste cego em casa com duas marcas de algo que compras.",
+  "q": "O que mostrou o Desafio Pepsi?",
+  "a": "Que às cegas muitos preferiam Pepsi, mas com as marcas visíveis a preferência mudava.",
+  "x": null,
+  "d": [
+   "Um estudo de 2004 com ressonância magnética mostrou que saber a marca ativa zonas do cérebro ligadas à memória e às emoções.",
+   "A Coca-Cola reagiu em 1985 com a New Coke, que foi um fracasso e foi retirada em poucos meses.",
+   "Provas pequenas favorecem bebidas mais doces, o que pode ter ajudado a Pepsi."
+  ],
+  "r": [
+   "Tema: New Coke",
+   "Tema: neuromarketing"
+  ],
+  "m": "quiz",
+  "ver": true
+ },
+ {
+  "id": "b14-ma2",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · marcas",
+  "t": "As marcas próprias podem ser feitas pelos mesmos fabricantes",
+  "b": "Muitos produtos de marca própria de supermercados ou lojas são feitos por fabricantes que também produzem marcas conhecidas. A diferença de preço vem sobretudo do marketing e da distribuição.",
+  "p": "Lê o rótulo: às vezes indica o fabricante, e podes comparar ingredientes.",
+  "q": "Porque são as marcas próprias muitas vezes mais baratas?",
+  "a": "Porque poupam em marketing e distribuição, e nem sempre na produção.",
+  "x": null,
+  "d": [
+   "As marcas próprias ganharam quota de mercado na Europa, sobretudo em períodos de inflação.",
+   "Algumas lojas criam marcas próprias de gama alta, para competir pela qualidade e não só pelo preço.",
+   "Uma marca própria bem gerida dá à loja margem e fidelização dos clientes."
+  ],
+  "r": [
+   "Tema: marca própria",
+   "Tema: retalho"
+  ],
+  "m": "scales",
+  "ver": true
+ },
+ {
+  "id": "b14-ma3",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · marcas",
+  "t": "A livraria mais antiga do mundo em funcionamento é portuguesa",
+  "b": "A Livraria Bertrand do Chiado, em Lisboa, funciona desde 1732 e é reconhecida pelo Guinness como a livraria mais antiga do mundo em funcionamento.",
+  "p": "Visita a Bertrand do Chiado e procura o certificado do Guinness.",
+  "q": "Desde quando funciona a Livraria Bertrand do Chiado?",
+  "a": "Desde 1732.",
+  "x": null,
+  "d": [
+   "A livraria mudou de local depois do terramoto de 1755, para a Rua Garrett.",
+   "A Bertrand tornou-se também uma editora e uma cadeia de livrarias.",
+   "Por lá passaram escritores como Eça de Queirós e Fernando Pessoa."
+  ],
+  "r": [
+   "Tema: Chiado",
+   "Tema: empresas centenárias"
+  ],
+  "m": "book",
+  "ver": true
+ },
+ {
+  "id": "b14-ma4",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · marcas",
+  "t": "A Vista Alegre faz porcelana desde 1824",
+  "b": "A Vista Alegre, em Ílhavo, foi fundada em 1824 e foi a primeira fábrica de porcelana em Portugal. Uma marca com história ganha valor com o tempo.",
+  "p": "Repara nas marcas portuguesas antigas que ainda usas.",
+  "q": "Quando foi fundada a Vista Alegre?",
+  "a": "Em 1824.",
+  "x": null,
+  "d": [
+   "A fábrica tinha bairro operário, escola e teatro para os trabalhadores.",
+   "Tem um museu em Ílhavo dedicado à história da porcelana.",
+   "Hoje faz parte do grupo Visabeira e exporta para muitos países."
+  ],
+  "r": [
+   "Tema: empresas centenárias",
+   "Tema: Ílhavo"
+  ],
+  "m": "gift",
+  "ver": true
+ },
+ {
+  "id": "b14-es1",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · estratégia",
+  "t": "Às vezes o melhor é criar um mercado novo",
+  "b": "A estratégia do oceano azul, de Kim e Mauborgne, propõe criar espaços de mercado sem concorrência, em vez de lutar num oceano vermelho cheio de rivais. O Cirque du Soleil é o exemplo clássico.",
+  "p": "Pergunta o que poderias eliminar e acrescentar ao teu produto para servir um público novo.",
+  "q": "O que propõe a estratégia do oceano azul?",
+  "a": "Criar um mercado novo sem concorrência, em vez de disputar um mercado saturado.",
+  "x": null,
+  "d": [
+   "O Cirque du Soleil tirou os animais e as estrelas caras do circo e juntou teatro e música.",
+   "A ideia é reduzir custos e aumentar valor ao mesmo tempo.",
+   "Os críticos notam que os oceanos azuis atraem concorrentes depressa."
+  ],
+  "r": [
+   "Livro: A Estratégia do Oceano Azul · Kim e Mauborgne",
+   "Tema: diferenciação"
+  ],
+  "m": "octo",
+  "ver": true
+ },
+ {
+  "id": "b14-es2",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · estratégia",
+  "t": "Um bom negócio tem um fosso à volta",
+  "b": "Warren Buffett procura empresas com um fosso económico: vantagens difíceis de copiar, como marca forte, custos baixos, rede de utilizadores ou custos de mudança altos.",
+  "p": "Pergunta-te o que impede um concorrente de copiar o teu trabalho ou negócio.",
+  "q": "O que é um fosso económico?",
+  "a": "Uma vantagem duradoura que protege uma empresa da concorrência.",
+  "x": null,
+  "d": [
+   "Buffett compara a empresa a um castelo e a vantagem ao fosso que o protege.",
+   "Redes como a de uma rede social valem mais quanto mais utilizadores têm, o que é difícil de copiar.",
+   "Os fossos podem secar: novas tecnologias derrubam vantagens antigas."
+  ],
+  "r": [
+   "Tema: efeitos de rede",
+   "Tema: cartas de Warren Buffett"
+  ],
+  "m": "castle",
+  "ver": true
+ },
+ {
+  "id": "b14-es3",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · estratégia",
+  "t": "A Kodak inventou a câmara digital e não a aproveitou",
+  "b": "Em 1975, o engenheiro da Kodak Steven Sasson construiu a primeira câmara digital. A empresa temeu prejudicar o negócio do filme e demorou a apostar. Em 2012 entrou em insolvência.",
+  "p": "Pergunta se estás a proteger o que tens à custa do que vem a seguir.",
+  "q": "Quem construiu a primeira câmara digital?",
+  "a": "Steven Sasson, engenheiro da Kodak, em 1975.",
+  "x": null,
+  "d": [
+   "A câmara pesava vários quilos e gravava imagens a preto e branco numa cassete.",
+   "A Kodak chegou a ter muitas patentes digitais e ganhou dinheiro com elas, mas perdeu o mercado.",
+   "O caso é usado como exemplo de inovação disruptiva e de medo de canibalizar o negócio."
+  ],
+  "r": [
+   "Livro: O Dilema da Inovação · Clayton Christensen",
+   "Tema: inovação disruptiva"
+  ],
+  "m": "ray",
+  "ver": true
+ },
+ {
+  "id": "b14-es4",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · estratégia",
+  "t": "Os clientes contratam produtos para fazer um trabalho",
+  "b": "Clayton Christensen propôs perguntar que trabalho o cliente quer fazer quando compra algo. Uma cadeia de restaurantes descobriu que muitos batidos eram comprados de manhã para tornar a viagem de carro menos aborrecida.",
+  "p": "Pergunta aos teus clientes que problema estão a tentar resolver.",
+  "q": "Que pergunta propõe a teoria dos trabalhos a fazer?",
+  "a": "Que trabalho o cliente quer fazer quando compra um produto.",
+  "x": null,
+  "d": [
+   "No exemplo dos batidos, a concorrência não eram outros batidos, mas bananas, donuts e o tédio.",
+   "A teoria ajuda a perceber porque clientes diferentes compram o mesmo produto por razões diferentes.",
+   "Muda o foco das características do cliente para a situação em que ele está."
+  ],
+  "r": [
+   "Livro: Competing Against Luck · Clayton Christensen",
+   "Tema: inovação centrada no cliente"
+  ],
+  "m": "target",
+  "ver": true
+ },
+ {
+  "id": "b14-he1",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · histórias de empresas",
+  "t": "O nome IKEA são iniciais",
+  "b": "IKEA junta as iniciais do fundador, Ingvar Kamprad, da quinta onde cresceu, Elmtaryd, e da aldeia, Agunnaryd. A empresa começou em 1943 a vender pequenos objetos por correio.",
+  "p": "Repara como muitas marcas nascem de nomes e lugares pessoais.",
+  "q": "De onde vem o nome IKEA?",
+  "a": "Das iniciais de Ingvar Kamprad, Elmtaryd e Agunnaryd.",
+  "x": null,
+  "d": [
+   "Os móveis desmontáveis em embalagens planas reduziram os custos de transporte e armazenamento.",
+   "Os nomes dos produtos seguem regras, com nomes de lugares, pessoas e palavras suecas.",
+   "A primeira loja IKEA em Portugal abriu em 2004, em Alfragide."
+  ],
+  "r": [
+   "Tema: design escandinavo",
+   "Tema: logística"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b14-he2",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · histórias de empresas",
+  "t": "A Toyota produzia só o necessário, quando era necessário",
+  "b": "O sistema de produção da Toyota, com o just-in-time, reduz stocks e produz à medida da procura. Qualquer trabalhador pode parar a linha se vir um problema.",
+  "p": "Aplica a ideia em casa: compra o que precisas quando precisas, sem grandes stocks.",
+  "q": "O que é o just-in-time?",
+  "a": "Produzir e receber materiais só quando são necessários, reduzindo stocks.",
+  "x": null,
+  "d": [
+   "O sistema foi desenvolvido por Taiichi Ohno nas décadas a seguir à Segunda Guerra.",
+   "A ideia de melhoria contínua chama-se kaizen.",
+   "Na pandemia, cadeias muito ajustadas mostraram fragilidade quando faltaram peças."
+  ],
+  "r": [
+   "Livro: O Modelo Toyota · Jeffrey Liker",
+   "Tema: kaizen"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b14-he3",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · histórias de empresas",
+  "t": "A Zara pôs a moda a mudar em semanas",
+  "b": "A Zara, do grupo Inditex, ficou conhecida por levar uma peça do desenho à loja em poucas semanas, produzindo perto, em pequenas quantidades, e repondo depressa o que vende.",
+  "p": "Repara quantas vezes muda a coleção nas lojas de moda rápida.",
+  "q": "O que distingue o modelo da Zara?",
+  "a": "Produzir depressa e em pequenas quantidades, repondo o que vende.",
+  "x": null,
+  "d": [
+   "Parte da produção da Inditex é feita em Espanha, Portugal e Marrocos, perto das lojas.",
+   "Lojas recebem novidades várias vezes por semana, o que cria sensação de escassez.",
+   "O modelo é criticado pelo impacto ambiental da moda rápida."
+  ],
+  "r": [
+   "Tema: moda rápida",
+   "Tema: cadeias de abastecimento"
+  ],
+  "m": "loop",
+  "ver": true
+ },
+ {
+  "id": "b14-he4",
+  "k": "negocios-e-empresas",
+  "s": "Negócios · histórias de empresas",
+  "t": "A Lego esteve perto da falência",
+  "b": "No início dos anos 2000, a Lego tinha perdido o foco, com demasiados produtos e peças. Voltou ao essencial, reduziu a variedade e tornou-se uma das marcas de brinquedos mais valiosas.",
+  "p": "Pergunta se o teu projeto se está a dispersar em demasiadas direções.",
+  "q": "O que salvou a Lego da crise no início dos anos 2000?",
+  "a": "Voltar ao essencial e reduzir a variedade de produtos.",
+  "x": null,
+  "d": [
+   "Em 2003 e 2004, a empresa teve grandes prejuízos.",
+   "Reduziu muito o número de peças diferentes que fabricava.",
+   "Mais tarde, filmes e parcerias com franquias ajudaram a crescer."
+  ],
+  "r": [
+   "Livro: Brick by Brick · David Robertson",
+   "Tema: foco estratégico"
+  ],
+  "m": "cubes",
+  "ver": true
+ },
+ {
+  "id": "b14-li1",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · linguagem",
+  "t": "Falar com o bebé, mesmo antes de ele falar, ajuda",
+  "b": "Os bebés aprendem a língua ouvindo e interagindo. Conversar com eles, descrever o que se está a fazer e responder aos sons que fazem ajuda o desenvolvimento da linguagem.",
+  "p": "Descreve em voz alta o que estás a fazer enquanto cuidas do bebé.",
+  "q": "O que ajuda o desenvolvimento da linguagem nos bebés?",
+  "a": "Conversar com eles e responder aos seus sons e gestos.",
+  "x": null,
+  "d": [
+   "A voz mais aguda e cantada que os adultos usam com bebés chama-se fala dirigida à criança e ajuda a captar a atenção.",
+   "A conversa a dois, com vez para cada um, parece contar mais do que ouvir muitas palavras.",
+   "Ecrãs com voz não substituem a interação com uma pessoa."
+  ],
+  "r": [
+   "Tema: fala dirigida à criança",
+   "Livro: Thirty Million Words · Dana Suskind"
+  ],
+  "m": "hello",
+  "ver": true
+ },
+ {
+  "id": "b14-li2",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · linguagem",
+  "t": "O famoso fosso dos 30 milhões de palavras é discutido",
+  "b": "Um estudo de 1995 concluiu que crianças de famílias pobres ouviam milhões de palavras a menos até aos três anos. O estudo era pequeno e repetições encontraram diferenças menores, mas a importância da conversa mantém-se.",
+  "p": "Foca-te em conversar com a criança, mais do que em contar palavras.",
+  "q": "Que crítica se faz ao estudo dos 30 milhões de palavras?",
+  "a": "Que tinha poucas famílias e repetições encontraram diferenças menores.",
+  "x": null,
+  "d": [
+   "O estudo de Betty Hart e Todd Risley acompanhou 42 famílias.",
+   "Estudos posteriores com gravações mais longas encontraram diferenças menores entre classes sociais.",
+   "A ideia de que a interação conta muito na linguagem tem apoio sólido."
+  ],
+  "r": [
+   "Tema: Hart e Risley",
+   "Livro: Thirty Million Words · Dana Suskind"
+  ],
+  "m": "nums",
+  "ver": true
+ },
+ {
+  "id": "b14-li3",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · linguagem",
+  "t": "Crescer com duas línguas não atrasa a fala",
+  "b": "Crianças bilingues podem misturar línguas no início e ter um vocabulário menor em cada uma, mas o total de palavras é semelhante. Não há atraso real por aprender duas línguas.",
+  "p": "Se em casa se falam duas línguas, fala com o bebé na tua língua mais natural.",
+  "q": "Aprender duas línguas desde bebé atrasa a fala?",
+  "a": "Não, o desenvolvimento total é semelhante.",
+  "x": null,
+  "d": [
+   "Misturar línguas na mesma frase é normal e não é sinal de confusão.",
+   "Muitas famílias usam a estratégia de cada pai falar sempre a sua língua.",
+   "Os benefícios cognitivos do bilinguismo são discutidos, mas os culturais e práticos são claros."
+  ],
+  "r": [
+   "Tema: bilinguismo",
+   "Tema: aquisição da linguagem"
+  ],
+  "m": "duo",
+  "ver": true
+ },
+ {
+  "id": "b14-li4",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · linguagem",
+  "t": "Ler em voz alta desde cedo faz diferença",
+  "b": "Ler com as crianças desde bebés aumenta o vocabulário e a ligação aos livros. A Sociedade Americana de Pediatria recomenda ler com os bebés desde o nascimento.",
+  "p": "Escolhe um livro de cartão e lê dez minutos por dia ao bebé.",
+  "q": "Desde quando se recomenda ler com os bebés?",
+  "a": "Desde o nascimento.",
+  "x": null,
+  "d": [
+   "Os livros têm palavras que raramente usamos na conversa do dia a dia.",
+   "Apontar para as imagens e fazer perguntas torna a leitura mais interativa.",
+   "O Plano Nacional de Leitura tem listas de livros recomendados por idade."
+  ],
+  "r": [
+   "Tema: Plano Nacional de Leitura",
+   "Tema: literacia emergente"
+  ],
+  "m": "book",
+  "ver": true
+ },
+ {
+  "id": "b14-sb1",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · sono do bebé",
+  "t": "Os bebés devem dormir de barriga para cima",
+  "b": "Deitar o bebé de costas para dormir reduz muito o risco de morte súbita. A campanha internacional que o recomendou, nos anos 1990, fez cair os casos de forma acentuada.",
+  "p": "Deita sempre o bebé de costas, num colchão firme, sem almofadas nem peluches.",
+  "q": "Em que posição se recomenda deitar o bebé para dormir?",
+  "a": "De barriga para cima.",
+  "x": null,
+  "d": [
+   "Antes, recomendava-se muitas vezes deitar os bebés de barriga para baixo.",
+   "A campanha americana Back to Sleep começou em 1994.",
+   "Partilhar o quarto, mas não a cama, nos primeiros meses é a recomendação de muitas entidades de saúde."
+  ],
+  "r": [
+   "Tema: morte súbita do lactente",
+   "Tema: sono seguro"
+  ],
+  "m": "sleep",
+  "ver": true
+ },
+ {
+  "id": "b14-sb2",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · sono do bebé",
+  "t": "Os recém-nascidos dormem muito, mas aos bocados",
+  "b": "Um recém-nascido dorme muitas horas por dia, mas em períodos curtos, porque precisa de comer com frequência. Os ciclos de sono dos bebés são também mais curtos do que os dos adultos.",
+  "p": "Aproveita para descansar quando o bebé dorme, sempre que possível.",
+  "q": "Porque dormem os recém-nascidos em períodos curtos?",
+  "a": "Porque precisam de comer com frequência e têm ciclos de sono curtos.",
+  "x": null,
+  "d": [
+   "As recomendações apontam para cerca de 14 a 17 horas de sono por dia nos recém-nascidos.",
+   "Acordar várias vezes à noite é normal nos primeiros meses.",
+   "Cada bebé é diferente; as médias escondem muita variação."
+  ],
+  "r": [
+   "Tema: sono infantil",
+   "Tema: amamentação"
+  ],
+  "m": "clock",
+  "ver": true
+ },
+ {
+  "id": "b14-sb3",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · sono do bebé",
+  "t": "O relógio interno do bebé demora meses a formar-se",
+  "b": "Os recém-nascidos ainda não distinguem bem o dia da noite. O ritmo circadiano desenvolve-se ao longo dos primeiros meses, com a ajuda da luz e das rotinas.",
+  "p": "De dia, deixa entrar luz e barulho normal; à noite, mantém o ambiente escuro e calmo.",
+  "q": "Porque não distinguem os recém-nascidos o dia da noite?",
+  "a": "Porque o ritmo circadiano ainda se está a desenvolver.",
+  "x": null,
+  "d": [
+   "A produção de melatonina pelo bebé começa a aumentar nos primeiros meses.",
+   "Mudar fraldas e alimentar à noite com pouca luz ajuda a reforçar a diferença.",
+   "A partir dos três ou quatro meses, muitos bebés começam a dormir períodos mais longos à noite."
+  ],
+  "r": [
+   "Tema: ritmo circadiano",
+   "Tema: rotinas infantis"
+  ],
+  "m": "moon",
+  "ver": true
+ },
+ {
+  "id": "b14-sb4",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · sono do bebé",
+  "t": "Uma rotina de deitar ajuda o bebé a adormecer",
+  "b": "Repetir os mesmos passos todas as noites, como banho, pijama, leitura e cantiga, ajuda o bebé a perceber que vem aí o sono. Estudos associam rotinas a melhor sono.",
+  "p": "Escolhe três ou quatro passos simples e repete-os pela mesma ordem todas as noites.",
+  "q": "Que efeito tem uma rotina de deitar no sono do bebé?",
+  "a": "Ajuda-o a antecipar o sono e está associada a dormir melhor.",
+  "x": null,
+  "d": [
+   "As rotinas funcionam também para os pais, que ganham previsibilidade.",
+   "Ecrãs antes de dormir podem atrasar o sono, também nas crianças.",
+   "Uma rotina não precisa de ser longa: 20 a 30 minutos chegam."
+  ],
+  "r": [
+   "Tema: higiene do sono infantil",
+   "Tema: rotinas familiares"
+  ],
+  "m": "tray",
+  "ver": true
+ },
+ {
+  "id": "b14-db1",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · desenvolvimento",
+  "t": "Brincar livremente é aprender",
+  "b": "Na brincadeira livre, as crianças treinam a criatividade, a resolução de problemas e as relações sociais. A Sociedade Americana de Pediatria considera-a essencial para o desenvolvimento.",
+  "p": "Deixa tempo livre para brincar sem instruções nem ecrãs.",
+  "q": "Porque é importante a brincadeira livre?",
+  "a": "Porque desenvolve criatividade, resolução de problemas e competências sociais.",
+  "x": null,
+  "d": [
+   "Objetos simples, como caixas e blocos, estimulam mais a imaginação do que brinquedos que fazem tudo sozinhos.",
+   "Brincar ao ar livre está associado a melhor saúde física e menos miopia.",
+   "Os adultos podem acompanhar, seguindo a iniciativa da criança."
+  ],
+  "r": [
+   "Tema: brincadeira ao ar livre",
+   "Livro: Free to Learn · Peter Gray"
+  ],
+  "m": "sprout",
+  "ver": true
+ },
+ {
+  "id": "b14-db2",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · desenvolvimento",
+  "t": "A OMS recomenda nenhum ecrã antes de um ano",
+  "b": "As orientações da Organização Mundial de Saúde, de 2019, recomendam que os bebés com menos de um ano não passem tempo em ecrãs, e que entre os dois e os quatro anos não passem mais de uma hora por dia.",
+  "p": "Guarda o telemóvel durante as refeições e as brincadeiras com o bebé.",
+  "q": "Que tempo de ecrã recomenda a OMS para bebés com menos de um ano?",
+  "a": "Nenhum.",
+  "x": null,
+  "d": [
+   "As videochamadas com familiares são muitas vezes consideradas uma exceção pelos pediatras.",
+   "O tempo de ecrã dos pais também afeta a interação com os filhos.",
+   "Conteúdos de qualidade, vistos com um adulto, são melhores do que ver sozinho."
+  ],
+  "r": [
+   "Tema: crianças e ecrãs",
+   "Tema: Organização Mundial de Saúde"
+  ],
+  "m": "window",
+  "ver": true
+ },
+ {
+  "id": "b14-db3",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · desenvolvimento",
+  "t": "O contacto pele com pele acalma o recém-nascido",
+  "b": "Pôr o recém-nascido nu sobre o peito da mãe ou do pai ajuda a regular a temperatura, o ritmo cardíaco e a respiração, e favorece a amamentação.",
+  "p": "Pergunta na maternidade como fazer contacto pele com pele logo após o parto.",
+  "q": "Que benefícios tem o contacto pele com pele com o recém-nascido?",
+  "a": "Ajuda a regular temperatura, coração e respiração, e favorece a amamentação.",
+  "x": null,
+  "d": [
+   "O método canguru começou na Colômbia, nos anos 1970, para bebés prematuros.",
+   "A Organização Mundial de Saúde recomenda-o para bebés de baixo peso.",
+   "Os pais também podem fazer pele com pele, com benefícios para a ligação."
+  ],
+  "r": [
+   "Tema: método canguru",
+   "Tema: vinculação"
+  ],
+  "m": "hub",
+  "ver": true
+ },
+ {
+  "id": "b14-db4",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · desenvolvimento",
+  "t": "Cada criança tem o seu ritmo",
+  "b": "Os marcos do desenvolvimento, como sentar, andar ou falar, acontecem num intervalo de idades. Comparar com outras crianças cria ansiedade; o que importa é a evolução ao longo do tempo.",
+  "p": "Leva as dúvidas ao pediatra nas consultas de rotina, em vez de comparar com outros bebés.",
+  "q": "Os marcos do desenvolvimento acontecem na mesma idade para todas as crianças?",
+  "a": "Não, acontecem num intervalo de idades.",
+  "x": null,
+  "d": [
+   "Muitas crianças começam a andar entre os 9 e os 18 meses.",
+   "O Boletim de Saúde Infantil e Juvenil tem os marcos esperados por idade.",
+   "Se houver perda de capacidades já adquiridas, deve falar-se logo com o médico."
+  ],
+  "r": [
+   "Tema: marcos do desenvolvimento",
+   "Tema: saúde infantil"
+  ],
+  "m": "stairs",
+  "ver": true
+ },
+ {
+  "id": "b14-cb1",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · cérebro",
+  "t": "Nos primeiros anos, o cérebro faz um milhão de ligações por segundo",
+  "b": "Segundo o Centro para o Desenvolvimento da Criança, da Universidade de Harvard, nos primeiros anos de vida formam-se mais de um milhão de novas ligações entre neurónios por segundo.",
+  "p": "Lembra-te de que as interações do dia a dia constroem o cérebro do bebé.",
+  "q": "Quantas novas ligações entre neurónios se formam por segundo nos primeiros anos?",
+  "a": "Mais de um milhão.",
+  "x": null,
+  "d": [
+   "Depois, as ligações pouco usadas são eliminadas, num processo chamado poda sináptica.",
+   "As experiências moldam quais ligações se mantêm.",
+   "Isto não significa que tudo se decide nos primeiros anos: o cérebro continua a mudar toda a vida."
+  ],
+  "r": [
+   "Tema: poda sináptica",
+   "Tema: Center on the Developing Child"
+  ],
+  "m": "brain",
+  "ver": true
+ },
+ {
+  "id": "b14-cb2",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · cérebro",
+  "t": "Responder ao bebé constrói o cérebro",
+  "b": "Os investigadores de Harvard chamam servir e devolver às trocas entre bebé e adulto: o bebé olha, aponta ou balbucia, e o adulto responde. Estas trocas ajudam a construir as ligações do cérebro.",
+  "p": "Quando o bebé apontar ou fizer um som, responde e dá nome ao que ele vê.",
+  "q": "O que é a interação de servir e devolver?",
+  "a": "Trocas em que o bebé inicia algo e o adulto responde, como num jogo de ténis.",
+  "x": null,
+  "d": [
+   "A ideia é comparada a um jogo de ténis, com vez para cada um.",
+   "Não exige brinquedos especiais, só atenção.",
+   "Quando o adulto está distraído com frequência, há menos destas trocas."
+  ],
+  "r": [
+   "Tema: Center on the Developing Child",
+   "Tema: vinculação"
+  ],
+  "m": "echo",
+  "ver": true
+ },
+ {
+  "id": "b14-cb3",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · cérebro",
+  "t": "O stress constante prejudica o desenvolvimento",
+  "b": "O stress tolerável, com apoio de um adulto, faz parte da vida. Mas o stress tóxico, prolongado e sem apoio, pode afetar o desenvolvimento do cérebro e a saúde.",
+  "p": "Lembra-te de que a presença calma de um adulto protege a criança em momentos difíceis.",
+  "q": "Que tipo de stress pode prejudicar o desenvolvimento das crianças?",
+  "a": "O stress tóxico, prolongado e sem apoio de adultos.",
+  "x": null,
+  "d": [
+   "Os investigadores distinguem stress positivo, tolerável e tóxico.",
+   "A relação com um adulto atento é o principal fator de proteção.",
+   "Apoios às famílias, como licenças parentais e creches de qualidade, ajudam a reduzir o stress tóxico."
+  ],
+  "r": [
+   "Tema: Center on the Developing Child",
+   "Tema: licenças parentais"
+  ],
+  "m": "control",
+  "ver": true
+ },
+ {
+  "id": "b14-cb4",
+  "k": "pais-e-criancas",
+  "s": "Pais e crianças · cérebro",
+  "t": "Os recém-nascidos já reconhecem a voz da mãe",
+  "b": "Os bebés ouvem a partir do útero, nos últimos meses de gravidez. Ao nascer, preferem a voz da mãe e até sons da língua que ouviram antes de nascer.",
+  "p": "Fala e canta para o bebé, mesmo antes de nascer.",
+  "q": "Desde quando ouvem os bebés?",
+  "a": "A partir dos últimos meses de gravidez, ainda no útero.",
+  "x": null,
+  "d": [
+   "Numa experiência clássica, recém-nascidos preferiam ouvir uma história que a mãe lera em voz alta durante a gravidez.",
+   "Os bebés também choram com padrões que imitam a melodia da língua materna.",
+   "A audição dos recém-nascidos é testada nas maternidades portuguesas."
+  ],
+  "r": [
+   "Tema: rastreio auditivo neonatal",
+   "Tema: desenvolvimento pré-natal"
+  ],
+  "m": "hello",
+  "ver": true
  }
 ]

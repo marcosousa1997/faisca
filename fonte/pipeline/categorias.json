@@ -178,5 +178,69 @@
   "bg": "#0b7f8a",
   "bgd": "#0a2327",
   "i": "cie"
+ },
+ {
+  "k": "energia-e-mobilidade",
+  "n": "Energia e Mobilidade",
+  "d": "Rede elétrica, renováveis, carros elétricos e o futuro da energia.",
+  "c": "#ffc531",
+  "bg": "#f2b400",
+  "bgd": "#2a2208",
+  "i": "chip",
+  "dark": true
+ },
+ {
+  "k": "engenharia-do-quotidiano",
+  "n": "Engenharia do Quotidiano",
+  "d": "Como funcionam as máquinas e estruturas que usamos todos os dias.",
+  "c": "#a9b7c9",
+  "bg": "#3d4f66",
+  "bgd": "#141b24",
+  "i": "mod"
+ },
+ {
+  "k": "negocios-e-empresas",
+  "n": "Negócios e Empresas",
+  "d": "Preços, marcas, estratégia e histórias de empresas.",
+  "c": "#3ccf91",
+  "bg": "#0f7a56",
+  "bgd": "#0c2219",
+  "i": "coin"
+ },
+ {
+  "k": "pais-e-criancas",
+  "n": "Pais e Crianças",
+  "d": "Desenvolvimento infantil explicado com base em evidência.",
+  "c": "#ff8fc0",
+  "bg": "#a82d6a",
+  "bgd": "#2a1020",
+  "i": "heart"
+ },
+ {
+  "k": "ciencia-na-cozinha",
+  "n": "Ciência na Cozinha",
+  "d": "A química e a física por trás do que cozinhamos.",
+  "c": "#ef4b2b",
+  "bg": "#d63a1b",
+  "bgd": "#2a130e",
+  "i": "leaf"
+ },
+ {
+  "k": "mitos-e-lendas",
+  "n": "Mitos e Lendas",
+  "d": "Mitologia grega e nórdica e lendas portuguesas.",
+  "c": "#b79bff",
+  "bg": "#5b3fc4",
+  "bgd": "#1a1433",
+  "i": "his"
+ },
+ {
+  "k": "arquitetura-e-cidades",
+  "n": "Arquitetura e Cidades",
+  "d": "Estilos, arquitetos e porque as cidades são como são.",
+  "c": "#4fd8e0",
+  "bg": "#0b7f8a",
+  "bgd": "#0a2327",
+  "i": "globe"
  }
 ]
